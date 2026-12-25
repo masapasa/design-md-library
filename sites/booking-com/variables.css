@@ -1,0 +1,99 @@
+/* Design tokens of booking.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+:root {
+  color-scheme: light;
+
+  --color-background: #ffffff;
+  --color-surface: #f5f5f5;
+  --color-inverse: #003b95;
+  --color-text: #1a1a1a;
+  --color-muted: #595959;
+  --color-border: #e7e7e7;
+  --color-primary: #006ce4;
+  --color-on-primary: #ffffff;
+  --color-accent-1: #003b95;
+  --color-accent-2: #ffb700;
+
+  --font-heading: "Avenir Next", "Nunito Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  --text-display: clamp(32px, 1.629rem + 1.524vw, 48px);
+  --text-h2: 24px;
+  --text-h3: 16px;
+  --text-h4: 14px;
+  --text-body: 14px;
+  --text-small: 12px;
+  --text-nav: 14px;
+  --text-button: 20px;
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-full: 9999px;
+  --shadow-md: 0 2px 8px rgba(26, 26, 26, 0.16);
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 11px;
+  --space-lg: 16px;
+  --space-xl: 24px;
+  --space-2xl: 32px;
+}
+
+/* The page in these tokens. Take what you need. */
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font: 400 var(--text-body)/1.43 var(--font-body);
+}
+h1 {
+  font: 700 var(--text-display)/1.29 var(--font-heading);
+  text-wrap: balance;
+}
+h2 {
+  font: 700 var(--text-h2)/1.33 var(--font-heading);
+  text-wrap: balance;
+}
+h3 {
+  font: 700 var(--text-h3)/1.5 var(--font-body);
+  text-wrap: balance;
+}
+h4 {
+  font: 700 var(--text-h4)/1.43 var(--font-body);
+  text-wrap: balance;
+}
+small {
+  color: var(--color-muted);
+  font: 400 var(--text-small)/1.5 var(--font-body);
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 50px;
+  padding: 4px 24px;
+  border: 1px solid #006ce4;
+  border-radius: var(--radius-sm);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font: 500 20px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  cursor: pointer;
+}
+.button-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 36px;
+  padding: 4px 12px;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: #ffffff;
+  color: #006ce4;
+  font: 500 14px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  cursor: pointer;
+}
+.card {
+  padding: 8px;
+  border: 0;
+  border-radius: var(--radius-md);
+  background: var(--color-background);
+  box-shadow: 0 2px 8px rgba(26, 26, 26, 0.16);
+}

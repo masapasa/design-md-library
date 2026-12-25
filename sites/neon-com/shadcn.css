@@ -1,0 +1,74 @@
+/* shadcn/ui theme of neon.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0rem;
+  --background: #000000;
+  --foreground: #ffffff;
+  --card: #000000;
+  --card-foreground: #ffffff;
+  --popover: #000000;
+  --popover-foreground: #ffffff;
+  --primary: #ffffff;
+  --primary-foreground: #1a1a1a;
+  --secondary: #0a0a0a;
+  --secondary-foreground: #ffffff;
+  --muted: #0a0a0a;
+  --muted-foreground: #797d86;
+  --accent: #0a0a0a;
+  --accent-foreground: #ffffff;
+  --destructive: #f87171;
+  --border: #0d0d0d;
+  --input: #0d0d0d;
+  --ring: #ffffff;
+  --chart-1: #ffffff;
+  --chart-2: #bfbfbf;
+  --chart-3: #8c8c8c;
+  --chart-4: #666666;
+  --chart-5: #404040;
+  --sidebar: #0a0a0a;
+  --sidebar-foreground: #ffffff;
+  --sidebar-primary: #ffffff;
+  --sidebar-primary-foreground: #1a1a1a;
+  --sidebar-accent: #141414;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #0d0d0d;
+  --sidebar-ring: #ffffff;
+}
+
+.dark {
+  --background: #000000;
+  --foreground: #ffffff;
+  --card: #000000;
+  --card-foreground: #ffffff;
+  --popover: #000000;
+  --popover-foreground: #ffffff;
+  --primary: #ffffff;
+  --primary-foreground: #1a1a1a;
+  --secondary: #0a0a0a;
+  --secondary-foreground: #ffffff;
+  --muted: #0a0a0a;
+  --muted-foreground: #797d86;
+  --accent: #0a0a0a;
+  --accent-foreground: #ffffff;
+  --destructive: #f87171;
+  --border: #0d0d0d;
+  --input: #0d0d0d;
+  --ring: #ffffff;
+  --chart-1: #ffffff;
+  --chart-2: #bfbfbf;
+  --chart-3: #8c8c8c;
+  --chart-4: #666666;
+  --chart-5: #404040;
+  --sidebar: #0a0a0a;
+  --sidebar-foreground: #ffffff;
+  --sidebar-primary: #ffffff;
+  --sidebar-primary-foreground: #1a1a1a;
+  --sidebar-accent: #141414;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #0d0d0d;
+  --sidebar-ring: #ffffff;
+}
+
+@theme inline {
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

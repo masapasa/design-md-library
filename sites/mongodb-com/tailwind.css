@@ -1,0 +1,53 @@
+/* Tailwind CSS v4 theme of mongodb.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #fdfeec;
+  --color-surface: #f3f5e6;
+  --color-inverse: #001e2b;
+  --color-text: #061621;
+  --color-muted: #3d4f58;
+  --color-border: #b8c4c2;
+  --color-primary: #00ed64;
+  --color-on-primary: #001e2b;
+  --color-accent-1: #014e3d;
+  --color-accent-2: #00d2ff;
+  --color-accent-3: #e9ff99;
+  --color-accent-4: #00684a;
+
+  --font-sans: "Söhne", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Söhne Condensed", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(41px, 1.04rem + 6.248vw, 106.6px);
+  --text-display--line-height: 0.9;
+  --text-display--letter-spacing: -0.01em;
+  --text-display--font-weight: 700;
+  --text-h2: 24px;
+  --text-h2--line-height: 0.95;
+  --text-h2--font-weight: 700;
+  --text-h3: clamp(18px, 1.079rem + 0.19vw, 20px);
+  --text-h3--line-height: 1.6;
+  --text-h3--font-weight: 500;
+  --text-body: clamp(14px, 0.829rem + 0.19vw, 16px);
+  --text-body--line-height: 1.5;
+  --text-body--font-weight: 400;
+  --text-small: 14px;
+  --text-small--line-height: 2.29;
+  --text-small--font-weight: 400;
+  --text-nav: 16px;
+  --text-nav--line-height: 2;
+  --text-nav--font-weight: 400;
+  --text-button: 16px;
+  --text-button--line-height: 1;
+  --text-button--font-weight: 500;
+
+  --radius-sm: 4px;
+  --radius-md: 16px;
+  --radius-lg: 48px;
+  --radius-full: 9999px;
+  --shadow-sm: 0 7px 12px rgba(0, 0, 0, 0.13);
+  --shadow-md: 0 26px 44px rgba(0, 30, 43, 0.12), 0 7px 13px rgba(0, 0, 0, 0.13);
+  --spacing: 4px;
+}
+
+/* Example: <a class="inline-flex items-center rounded-sm bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

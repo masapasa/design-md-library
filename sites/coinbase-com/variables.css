@@ -1,0 +1,101 @@
+/* Design tokens of coinbase.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+:root {
+  color-scheme: light;
+
+  --color-background: #ffffff;
+  --color-surface: #eef0f3;
+  --color-inverse: #0a0b0d;
+  --color-text: #0a0b0d;
+  --color-muted: #5b616e;
+  --color-border: #dedfe2;
+  --color-primary: #0052ff;
+  --color-on-primary: #ffffff;
+  --color-link: #5b616e;
+  --color-accent-1: #f0616d;
+  --color-accent-2: #27ad75;
+  --color-accent-3: #11206b;
+
+  --font-heading: "Coinbase Display", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "Coinbase Text", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(52px, 2.6rem + 2.667vw, 80px);
+  --text-h2: clamp(36px, 2.064rem + 0.762vw, 44px);
+  --text-h3: 20px;
+  --text-body: 16px;
+  --text-small: 13px;
+  --text-nav: 16px;
+  --text-button: 18px;
+
+  --radius-sm: 40px;
+  --radius-md: 56px;
+  --radius-full: 9999px;
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+  --space-3xl: 80px;
+  --container: 1200px;
+  --transition: 200ms ease-in-out;
+}
+
+/* The page in these tokens. Take what you need. */
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font: 400 var(--text-body)/1.5 var(--font-body);
+}
+h1 {
+  font: 400 var(--text-display)/1 var(--font-heading);
+  text-wrap: balance;
+}
+h2 {
+  font: 400 var(--text-h2)/1.09 var(--font-heading);
+  text-wrap: balance;
+}
+h3 {
+  font: 600 var(--text-h3)/1.4 var(--font-body);
+  text-wrap: balance;
+}
+a {
+  color: var(--color-link);
+}
+small {
+  color: var(--color-muted);
+  font: 400 var(--text-small)/1.54 var(--font-body);
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 56px;
+  padding: 16px 32px;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font: 600 18px "Coinbase Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.button-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 56px;
+  padding: 16px 32px;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: #0a0b0d;
+  color: #ffffff;
+  font: 600 18px "Coinbase Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.card {
+  padding: 32px;
+  border: 0;
+  border-radius: var(--radius-md);
+  background: #f7f8f9;
+}

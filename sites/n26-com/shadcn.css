@@ -1,0 +1,75 @@
+/* shadcn/ui theme of n26.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.625rem;
+  --background: #003b39;
+  --foreground: #ffffff;
+  --card: #003b39;
+  --card-foreground: #ffffff;
+  --popover: #003b39;
+  --popover-foreground: #ffffff;
+  --primary: #ffffff;
+  --primary-foreground: #1b1b1b;
+  --secondary: #ede7e0;
+  --secondary-foreground: #003b39;
+  --muted: #0a4341;
+  --muted-foreground: #a6baba;
+  --accent: #0a4341;
+  --accent-foreground: #ffffff;
+  --destructive: #f87171;
+  --border: #1f5351;
+  --input: #1f5351;
+  --ring: #ffffff;
+  --chart-1: #ffffff;
+  --chart-2: #bfcece;
+  --chart-3: #8ca7a6;
+  --chart-4: #668988;
+  --chart-5: #406c6b;
+  --sidebar: #0a4341;
+  --sidebar-foreground: #ffffff;
+  --sidebar-primary: #ffffff;
+  --sidebar-primary-foreground: #1b1b1b;
+  --sidebar-accent: #144b49;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #1f5351;
+  --sidebar-ring: #ffffff;
+}
+
+.dark {
+  --background: #003b39;
+  --foreground: #ffffff;
+  --card: #003b39;
+  --card-foreground: #ffffff;
+  --popover: #003b39;
+  --popover-foreground: #ffffff;
+  --primary: #ffffff;
+  --primary-foreground: #1b1b1b;
+  --secondary: #ede7e0;
+  --secondary-foreground: #003b39;
+  --muted: #0a4341;
+  --muted-foreground: #a6baba;
+  --accent: #0a4341;
+  --accent-foreground: #ffffff;
+  --destructive: #f87171;
+  --border: #1f5351;
+  --input: #1f5351;
+  --ring: #ffffff;
+  --chart-1: #ffffff;
+  --chart-2: #bfcece;
+  --chart-3: #8ca7a6;
+  --chart-4: #668988;
+  --chart-5: #406c6b;
+  --sidebar: #0a4341;
+  --sidebar-foreground: #ffffff;
+  --sidebar-primary: #ffffff;
+  --sidebar-primary-foreground: #1b1b1b;
+  --sidebar-accent: #144b49;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #1f5351;
+  --sidebar-ring: #ffffff;
+}
+
+@theme inline {
+  --font-sans: "N26", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "N26 Extended", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

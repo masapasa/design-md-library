@@ -1,0 +1,41 @@
+/* shadcn/ui theme of cohere.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 1.375rem;
+  --background: #ffffff;
+  --foreground: #17171c;
+  --card: #f0eee9;
+  --card-foreground: #17171c;
+  --popover: #f0eee9;
+  --popover-foreground: #17171c;
+  --primary: #17171c;
+  --primary-foreground: #ffffff;
+  --secondary: #f0eee9;
+  --secondary-foreground: #17171c;
+  --muted: #f0eee9;
+  --muted-foreground: #73738a;
+  --accent: #f0eee9;
+  --accent-foreground: #17171c;
+  --destructive: #dc2626;
+  --border: #e5e7eb;
+  --input: #e5e7eb;
+  --ring: #17171c;
+  --chart-1: #17171c;
+  --chart-2: #515155;
+  --chart-3: #7f7f82;
+  --chart-4: #a2a2a4;
+  --chart-5: #c5c5c6;
+  --sidebar: #f0eee9;
+  --sidebar-foreground: #17171c;
+  --sidebar-primary: #17171c;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #ececed;
+  --sidebar-accent-foreground: #17171c;
+  --sidebar-border: #e5e7eb;
+  --sidebar-ring: #17171c;
+}
+
+@theme inline {
+  --font-sans: "Unica77", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Cohere Text", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

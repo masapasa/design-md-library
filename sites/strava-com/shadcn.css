@@ -1,0 +1,40 @@
+/* shadcn/ui theme of strava.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.25rem;
+  --background: #ffffff;
+  --foreground: #000000;
+  --card: #ffffff;
+  --card-foreground: #000000;
+  --popover: #ffffff;
+  --popover-foreground: #000000;
+  --primary: #fc5200;
+  --primary-foreground: #ffffff;
+  --secondary: #fafafa;
+  --secondary-foreground: #21211f;
+  --muted: #fafafa;
+  --muted-foreground: #43423f;
+  --accent: #fafafa;
+  --accent-foreground: #000000;
+  --destructive: #dc2626;
+  --border: #fafafa;
+  --input: #fafafa;
+  --ring: #fc5200;
+  --chart-1: #fc5200;
+  --chart-2: #fd7d40;
+  --chart-3: #fda073;
+  --chart-4: #feba99;
+  --chart-5: #fed4bf;
+  --sidebar: #fafafa;
+  --sidebar-foreground: #000000;
+  --sidebar-primary: #fc5200;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #ebebeb;
+  --sidebar-accent-foreground: #000000;
+  --sidebar-border: #fafafa;
+  --sidebar-ring: #fc5200;
+}
+
+@theme inline {
+  --font-sans: "Boathouse", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

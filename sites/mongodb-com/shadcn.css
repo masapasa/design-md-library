@@ -1,0 +1,41 @@
+/* shadcn/ui theme of mongodb.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.25rem;
+  --background: #fdfeec;
+  --foreground: #061621;
+  --card: #f3f5e6;
+  --card-foreground: #061621;
+  --popover: #f3f5e6;
+  --popover-foreground: #061621;
+  --primary: #00ed64;
+  --primary-foreground: #001e2b;
+  --secondary: #172631;
+  --secondary-foreground: #b8c4c2;
+  --muted: #f3f5e6;
+  --muted-foreground: #3d4f58;
+  --accent: #f3f5e6;
+  --accent-foreground: #061621;
+  --destructive: #dc2626;
+  --border: #b8c4c2;
+  --input: #b8c4c2;
+  --ring: #00ed64;
+  --chart-1: #00ed64;
+  --chart-2: #014e3d;
+  --chart-3: #00d2ff;
+  --chart-4: #e9ff99;
+  --chart-5: #00684a;
+  --sidebar: #f3f5e6;
+  --sidebar-foreground: #061621;
+  --sidebar-primary: #00ed64;
+  --sidebar-primary-foreground: #001e2b;
+  --sidebar-accent: #e9ebdc;
+  --sidebar-accent-foreground: #061621;
+  --sidebar-border: #b8c4c2;
+  --sidebar-ring: #00ed64;
+}
+
+@theme inline {
+  --font-sans: "Söhne", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Söhne Condensed", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

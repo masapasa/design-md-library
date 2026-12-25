@@ -1,0 +1,75 @@
+/* shadcn/ui theme of calendly.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 1rem;
+  --background: #fcfbf8;
+  --foreground: #071a31;
+  --card: #ffffff;
+  --card-foreground: #071a31;
+  --popover: #ffffff;
+  --popover-foreground: #071a31;
+  --primary: #071a31;
+  --primary-foreground: #fcfbf8;
+  --secondary: #e4e6e9;
+  --secondary-foreground: #071a31;
+  --muted: #e4e6e9;
+  --muted-foreground: #5f6d77;
+  --accent: #e4e6e9;
+  --accent-foreground: #071a31;
+  --destructive: #dc2626;
+  --border: #d8dce0;
+  --input: #d8dce0;
+  --ring: #071a31;
+  --chart-1: #071a31;
+  --chart-2: #6bb1ff;
+  --chart-3: #445263;
+  --chart-4: #757f8b;
+  --chart-5: #9aa1a8;
+  --sidebar: #e4e6e9;
+  --sidebar-foreground: #071a31;
+  --sidebar-primary: #071a31;
+  --sidebar-primary-foreground: #fcfbf8;
+  --sidebar-accent: #e8e9e8;
+  --sidebar-accent-foreground: #071a31;
+  --sidebar-border: #d8dce0;
+  --sidebar-ring: #071a31;
+}
+
+.dark {
+  --background: #071a31;
+  --foreground: #fcfbf8;
+  --card: #13253b;
+  --card-foreground: #fcfbf8;
+  --popover: #13253b;
+  --popover-foreground: #fcfbf8;
+  --primary: #fcfbf8;
+  --primary-foreground: #071a31;
+  --secondary: #13253b;
+  --secondary-foreground: #fcfbf8;
+  --muted: #13253b;
+  --muted-foreground: #5f6d77;
+  --accent: #13253b;
+  --accent-foreground: #fcfbf8;
+  --destructive: #f87171;
+  --border: #243549;
+  --input: #243549;
+  --ring: #fcfbf8;
+  --chart-1: #fcfbf8;
+  --chart-2: #0e396a;
+  --chart-3: #6bb1ff;
+  --chart-4: #bfc3c6;
+  --chart-5: #8e969e;
+  --sidebar: #13253b;
+  --sidebar-foreground: #fcfbf8;
+  --sidebar-primary: #fcfbf8;
+  --sidebar-primary-foreground: #071a31;
+  --sidebar-accent: #1b2c41;
+  --sidebar-accent-foreground: #fcfbf8;
+  --sidebar-border: #243549;
+  --sidebar-ring: #fcfbf8;
+}
+
+@theme inline {
+  --font-sans: "Geist", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Calendly Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

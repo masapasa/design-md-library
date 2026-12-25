@@ -1,0 +1,76 @@
+/* Design tokens of wired.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+:root {
+  color-scheme: light;
+
+  --color-background: #ffffff;
+  --color-surface: #f3f3f3;
+  --color-text: #000000;
+  --color-muted: #333333;
+  --color-border: #e5e5e5;
+  --color-primary: #000000;
+  --color-on-primary: #ffffff;
+
+  --font-heading: "Wired Display", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "Breve Text", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: 44px;
+  --text-h2: 26px;
+  --text-h3: 17px;
+  --text-body: 16px;
+  --text-small: 12px;
+  --text-nav: 13px;
+  --text-button: 12px;
+
+  --radius-none: 0px;
+  --radius-md: 4px;
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 10px;
+  --space-lg: 14px;
+  --space-xl: 24px;
+  --space-2xl: 32px;
+  --space-3xl: 64px;
+  --transition: 200ms ease-in-out;
+}
+
+/* The page in these tokens. Take what you need. */
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font: 400 var(--text-body)/1.5 var(--font-body);
+  letter-spacing: 0.006em;
+}
+h1 {
+  font: 400 var(--text-display)/0.93 var(--font-heading);
+  letter-spacing: -0.011em;
+  text-wrap: balance;
+}
+h2 {
+  font: 400 var(--text-h2)/1.08 var(--font-heading);
+  text-wrap: balance;
+}
+h3 {
+  font: 400 var(--text-h3)/1.18 var(--font-body);
+  text-wrap: balance;
+}
+small {
+  color: var(--color-muted);
+  font: 400 var(--text-small)/1.33 var(--font-body);
+  letter-spacing: 0.092em;
+  text-transform: uppercase;
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 32px;
+  padding: 8px 8px;
+  border: 0;
+  border-radius: var(--radius-none);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font: 400 12px "WIRED Mono", ui-monospace, Menlo, Consolas, monospace;
+  text-transform: uppercase;
+  cursor: pointer;
+}

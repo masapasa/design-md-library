@@ -1,0 +1,100 @@
+/* Design tokens of grammarly.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+:root {
+  color-scheme: light;
+
+  --color-background: #ffffff;
+  --color-inverse: #027e6f;
+  --color-text: #1f243c;
+  --color-muted: #545454;
+  --color-border: #d9d9d9;
+  --color-primary: #027e6f;
+  --color-on-primary: #ffffff;
+  --color-primary-hover: #014c43;
+
+  --font-heading: "Matter", "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "Glyph", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(30px, 1.504rem + 1.524vw, 46px);
+  --text-h2: clamp(28px, 1.564rem + 0.762vw, 36px);
+  --text-h4: 20px;
+  --text-body: clamp(18px, 1.079rem + 0.19vw, 20px);
+  --text-small: 14px;
+  --text-nav: 46px;
+  --text-button: 14px;
+
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 10px;
+  --radius-full: 9999px;
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 40px;
+  --space-3xl: 80px;
+  --transition: 200ms ease;
+}
+
+/* The page in these tokens. Take what you need. */
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font: 400 var(--text-body)/1.5 var(--font-body);
+}
+h1 {
+  font: 670 var(--text-display)/1.09 var(--font-heading);
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+h2 {
+  font: 670 var(--text-h2)/1.11 var(--font-heading);
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+h4 {
+  font: 600 var(--text-h4)/1.2 var(--font-heading);
+  text-wrap: balance;
+}
+small {
+  color: var(--color-muted);
+  font: 400 var(--text-small)/1.25 var(--font-body);
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 60px;
+  padding: 16px 24px;
+  border: 0;
+  border-radius: var(--radius-md);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font: 400 14px "Glyph", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.button:hover {
+  background: var(--color-primary-hover);
+}
+.button-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 60px;
+  padding: 16px 24px;
+  border: 0;
+  border-radius: var(--radius-md);
+  background: #1c1c1c;
+  color: #f5f5f5;
+  font: 400 14px "Glyph", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.card {
+  padding: 32px;
+  border: 0;
+  border-radius: var(--radius-lg);
+  background: var(--color-background);
+}

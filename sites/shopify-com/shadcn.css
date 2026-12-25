@@ -1,0 +1,74 @@
+/* shadcn/ui theme of shopify.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0rem;
+  --background: #02090a;
+  --foreground: #ffffff;
+  --card: #041e18;
+  --card-foreground: #ffffff;
+  --popover: #041e18;
+  --popover-foreground: #ffffff;
+  --primary: #ffffff;
+  --primary-foreground: #000000;
+  --secondary: #343850;
+  --secondary-foreground: #ffffff;
+  --muted: #041e18;
+  --muted-foreground: #9797a2;
+  --accent: #041e18;
+  --accent-foreground: #ffffff;
+  --destructive: #f87171;
+  --border: #141414;
+  --input: #141414;
+  --ring: #ffffff;
+  --chart-1: #ffffff;
+  --chart-2: #36f4a4;
+  --chart-3: #7126ff;
+  --chart-4: #c0c2c2;
+  --chart-5: #8d9091;
+  --sidebar: #041e18;
+  --sidebar-foreground: #ffffff;
+  --sidebar-primary: #ffffff;
+  --sidebar-primary-foreground: #000000;
+  --sidebar-accent: #161d1e;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #141414;
+  --sidebar-ring: #ffffff;
+}
+
+.dark {
+  --background: #02090a;
+  --foreground: #ffffff;
+  --card: #041e18;
+  --card-foreground: #ffffff;
+  --popover: #041e18;
+  --popover-foreground: #ffffff;
+  --primary: #ffffff;
+  --primary-foreground: #000000;
+  --secondary: #343850;
+  --secondary-foreground: #ffffff;
+  --muted: #041e18;
+  --muted-foreground: #9797a2;
+  --accent: #041e18;
+  --accent-foreground: #ffffff;
+  --destructive: #f87171;
+  --border: #141414;
+  --input: #141414;
+  --ring: #ffffff;
+  --chart-1: #ffffff;
+  --chart-2: #36f4a4;
+  --chart-3: #7126ff;
+  --chart-4: #c0c2c2;
+  --chart-5: #8d9091;
+  --sidebar: #041e18;
+  --sidebar-foreground: #ffffff;
+  --sidebar-primary: #ffffff;
+  --sidebar-primary-foreground: #000000;
+  --sidebar-accent: #161d1e;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #141414;
+  --sidebar-ring: #ffffff;
+}
+
+@theme inline {
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

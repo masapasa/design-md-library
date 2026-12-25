@@ -1,0 +1,48 @@
+/* Tailwind CSS v4 theme of airbnb.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #ffffff;
+  --color-surface: #f8f8f8;
+  --color-inverse: #282828;
+  --color-text: #222222;
+  --color-muted: #6c6c6c;
+  --color-border: #dddddd;
+  --color-primary: #da1249;
+  --color-on-primary: #ffffff;
+
+  --font-sans: "Airbnb Cereal", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Airbnb Cereal", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(18px, 1.079rem + 0.19vw, 20px);
+  --text-display--line-height: 1.2;
+  --text-display--letter-spacing: -0.009em;
+  --text-display--font-weight: 600;
+  --text-h2: clamp(18px, 1.079rem + 0.19vw, 20px);
+  --text-h2--line-height: 1.2;
+  --text-h2--letter-spacing: -0.009em;
+  --text-h2--font-weight: 600;
+  --text-h3: clamp(14px, 0.782rem + 0.381vw, 18px);
+  --text-h3--line-height: 1.33;
+  --text-h3--letter-spacing: -0.01em;
+  --text-h3--font-weight: 600;
+  --text-body: 13px;
+  --text-body--line-height: 1.23;
+  --text-body--font-weight: 500;
+  --text-small: 12px;
+  --text-small--line-height: 1.33;
+  --text-small--font-weight: 400;
+  --text-nav: 14px;
+  --text-nav--line-height: 1.29;
+  --text-nav--font-weight: 500;
+
+  --radius-sm: 20px;
+  --radius-md: 32px;
+  --radius-full: 9999px;
+  --shadow-sm: 0 0 0 1px rgba(0, 0, 0, 0.02), 0 2px 6px rgba(0, 0, 0, 0.04), 0 4px 8px rgba(0, 0, 0, 0.1);
+  --shadow-md: 0 -6px 15px rgba(0, 0, 0, 0.5), 0 4px 4px rgba(0, 0, 0, 0.08), 0 12px 15px rgba(0, 0, 0, 0.18);
+  --shadow-lg: 0 0 0 1px rgba(0, 0, 0, 0.02), 0 8px 24px rgba(0, 0, 0, 0.1);
+  --spacing: 4px;
+}
+
+/* Example: <a class="inline-flex items-center rounded-md bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

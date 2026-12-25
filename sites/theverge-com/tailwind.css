@@ -1,0 +1,48 @@
+/* Tailwind CSS v4 theme of theverge.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #ffffff;
+  --color-surface: #f6f6f6;
+  --color-text: #131313;
+  --color-muted: #4a4a4a;
+  --color-border: #e9e9e9;
+  --color-primary: #5200ff;
+  --color-on-primary: #ffffff;
+  --color-accent-1: #d6f31f;
+  --color-primary-hover: #636363;
+
+  --font-sans: "Fk Standard", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Manuka", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(65px, 3.482rem + 2.381vw, 90px);
+  --text-display--line-height: 0.8;
+  --text-display--font-weight: 900;
+  --text-h2: 24px;
+  --text-h2--line-height: 1.1;
+  --text-h2--letter-spacing: 0.01em;
+  --text-h2--font-weight: 700;
+  --text-h3: 20px;
+  --text-h3--line-height: 1;
+  --text-h3--font-weight: 700;
+  --text-body: 16px;
+  --text-body--line-height: 1.3;
+  --text-body--letter-spacing: -0.01em;
+  --text-body--font-weight: 400;
+  --text-small: 11px;
+  --text-small--line-height: 1.2;
+  --text-small--letter-spacing: 0.1em;
+  --text-small--font-weight: 400;
+  --text-button: 11px;
+  --text-button--line-height: 1.18;
+  --text-button--letter-spacing: 0.1em;
+  --text-button--font-weight: 400;
+
+  --radius-sm: 2px;
+  --radius-md: 3px;
+  --radius-full: 9999px;
+  --shadow-md: 0 3px 0 20px #ffffff, 0 -25px 40px rgba(0, 0, 0, 0.3);
+  --spacing: 4px;
+}
+
+/* Example: <a class="inline-flex items-center rounded-sm bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

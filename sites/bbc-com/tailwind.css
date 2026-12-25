@@ -1,0 +1,46 @@
+/* Tailwind CSS v4 theme of bbc.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #ffffff;
+  --color-surface: #f8f8f8;
+  --color-inverse: #141618;
+  --color-text: #202224;
+  --color-muted: #545658;
+  --color-border: #e6e8ea;
+  --color-primary: #0071f1;
+  --color-on-primary: #ffffff;
+  --color-primary-hover: #0051ad;
+
+  --font-sans: "BBC Reith Serif", Georgia, serif;
+  --font-heading: "BBC Reith Serif", Georgia, serif;
+
+  --text-display: clamp(24px, 1.407rem + 0.381vw, 28px);
+  --text-display--line-height: 1.14;
+  --text-display--letter-spacing: -0.02em;
+  --text-display--font-weight: 500;
+  --text-h2: 18px;
+  --text-h2--line-height: 1.22;
+  --text-h2--letter-spacing: -0.02em;
+  --text-h2--font-weight: 500;
+  --text-h4: 14px;
+  --text-h4--line-height: 1.29;
+  --text-h4--letter-spacing: -0.02em;
+  --text-h4--font-weight: 500;
+  --text-body: 14px;
+  --text-body--line-height: 1.29;
+  --text-body--font-weight: 400;
+  --text-small: 12px;
+  --text-small--line-height: 1.17;
+  --text-small--letter-spacing: -0.01em;
+  --text-small--font-weight: 400;
+  --text-button: 16px;
+  --text-button--line-height: 1.13;
+  --text-button--font-weight: 500;
+
+  --radius-none: 0px;
+  --radius-full: 9999px;
+  --spacing: 4px;
+}
+
+/* Example: <a class="inline-flex items-center rounded-none bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

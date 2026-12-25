@@ -1,0 +1,64 @@
+/* Tailwind CSS v4 theme of webflow.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #ffffff;
+  --color-surface: #f0f0f0;
+  --color-text: #080808;
+  --color-muted: #5a5a5a;
+  --color-border: #d8d8d8;
+  --color-primary: #146ef5;
+  --color-on-primary: #ffffff;
+
+  --font-sans: "WF Visual Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "WF Visual Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(46.3px, 2.123rem + 3.162vw, 79.5px);
+  --text-display--line-height: 1.04;
+  --text-display--letter-spacing: -0.01em;
+  --text-display--font-weight: 600;
+  --text-h2: clamp(33.5px, 1.578rem + 2.114vw, 55.7px);
+  --text-h2--line-height: 1.04;
+  --text-h2--font-weight: 600;
+  --text-h3: clamp(18.1px, 1.087rem + 0.181vw, 20px);
+  --text-h3--line-height: 1.4;
+  --text-h3--font-weight: 500;
+  --text-body: 16px;
+  --text-body--line-height: 1.6;
+  --text-body--font-weight: 400;
+  --text-small: 14px;
+  --text-small--line-height: 1.6;
+  --text-small--font-weight: 400;
+  --text-nav: 15.9px;
+  --text-nav--line-height: 1.2;
+  --text-nav--letter-spacing: -0.01em;
+  --text-nav--font-weight: 500;
+  --text-button: 16px;
+  --text-button--line-height: 1.2;
+  --text-button--letter-spacing: -0.01em;
+  --text-button--font-weight: 500;
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-full: 9999px;
+  --shadow-sm: 0 4px 4px rgba(8, 8, 8, 0.08), 0 1px 2px rgba(8, 8, 8, 0.2), inset 0 6px 12px rgba(255, 255, 255, 0.12), inset 0 1px 1px rgba(255, 255, 255, 0.2);
+  --shadow-md: 0 9px 4px rgba(0, 0, 0, 0.12), 0 17px 17px rgba(0, 0, 0, 0.1), 0 38px 23px rgba(0, 0, 0, 0.06), 0 67px 27px rgba(0, 0, 0, 0.02);
+  --shadow-lg: 0 6px 13px rgba(0, 0, 0, 0.29), 0 24px 24px rgba(0, 0, 0, 0.26), 0 53px 32px rgba(0, 0, 0, 0.15), 0 95px 38px rgba(0, 0, 0, 0.04);
+  --spacing: 4px;
+}
+
+@layer theme {
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --color-background: #080808;
+      --color-surface: #171717;
+      --color-text: #ffffff;
+      --color-muted: #ababab;
+      --color-border: #363636;
+      --color-primary: #146ef5;
+      --color-on-primary: #ffffff;
+    }
+  }
+}
+
+/* Example: <a class="inline-flex items-center rounded-sm bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

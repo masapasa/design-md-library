@@ -1,0 +1,41 @@
+/* shadcn/ui theme of gusto.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.75rem;
+  --background: #fdfdfb;
+  --foreground: #1c1b1a;
+  --card: #00535c;
+  --card-foreground: #fdfdfb;
+  --popover: #00535c;
+  --popover-foreground: #fdfdfb;
+  --primary: #0f6469;
+  --primary-foreground: #ffffff;
+  --secondary: #ffffff;
+  --secondary-foreground: #03393d;
+  --muted: #f7f5f2;
+  --muted-foreground: #6f6965;
+  --accent: #f7f5f2;
+  --accent-foreground: #1c1b1a;
+  --destructive: #dc2626;
+  --border: #d1cecc;
+  --input: #d1cecc;
+  --ring: #0f6469;
+  --chart-1: #0f6469;
+  --chart-2: #84dbc5;
+  --chart-3: #4b8a8e;
+  --chart-4: #7aa9ab;
+  --chart-5: #9ec0c1;
+  --sidebar: #f7f5f2;
+  --sidebar-foreground: #1c1b1a;
+  --sidebar-primary: #0f6469;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #ebebe9;
+  --sidebar-accent-foreground: #1c1b1a;
+  --sidebar-border: #d1cecc;
+  --sidebar-ring: #0f6469;
+}
+
+@theme inline {
+  --font-sans: "Matter", "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Boogy Brut", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

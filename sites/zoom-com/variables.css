@@ -1,0 +1,99 @@
+/* Design tokens of zoom.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+:root {
+  color-scheme: light;
+
+  --color-background: #ffffff;
+  --color-inverse: #00053d;
+  --color-text: #00031f;
+  --color-heading: #00053d;
+  --color-muted: #696b6e;
+  --color-border: #e6f0ff;
+  --color-primary: #0b5cff;
+  --color-on-primary: #ffffff;
+  --color-accent-1: #00053d;
+  --color-accent-2: #9a67fb;
+  --color-accent-3: #1a1e50;
+
+  --font-heading: "Newsreader", Georgia, serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(32px, 1.489rem + 2.095vw, 54px);
+  --text-h2: clamp(28px, 1.332rem + 1.714vw, 46px);
+  --text-h3: 20px;
+  --text-body: 14px;
+  --text-small: 12px;
+  --text-nav: 14px;
+  --text-button: 14px;
+
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 9999px;
+  --shadow-sm: 0 4px 8px rgba(19, 22, 25, 0.1), 0 2px 4px rgba(19, 22, 25, 0.1);
+  --shadow-md: 0 6px 80px rgba(0, 0, 0, 0.05), 0 1.34px 17.869px rgba(0, 0, 0, 0.03), 0 0.399px 5.32px rgba(0, 0, 0, 0.02);
+  --shadow-lg: 0 9px 80px rgba(0, 0, 0, 0.07), 0 2.01px 17.869px rgba(0, 0, 0, 0.04), 0 0.599px 5.32px rgba(0, 0, 0, 0.03);
+  --space-2xs: 4px;
+  --space-xs: 6px;
+  --space-sm: 8px;
+  --space-md: 10px;
+  --space-lg: 16px;
+  --space-xl: 20px;
+  --space-2xl: 32px;
+  --space-3xl: 40px;
+}
+
+/* The page in these tokens. Take what you need. */
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font: 400 var(--text-body)/1.35 var(--font-body);
+}
+h1 {
+  color: var(--color-heading);
+  font: 500 var(--text-display)/1.12 var(--font-heading);
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+h2 {
+  color: var(--color-heading);
+  font: 500 var(--text-h2)/1.14 var(--font-heading);
+  text-wrap: balance;
+}
+h3 {
+  color: var(--color-heading);
+  font: 500 var(--text-h3)/1.15 var(--font-heading);
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+small {
+  color: var(--color-muted);
+  font: 400 var(--text-small)/1.2 var(--font-body);
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 4px 20px;
+  border: 1px solid #0b5cff;
+  border-radius: var(--radius-lg);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font: 600 14px "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.button-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 4px 20px;
+  border: 1px solid #00053d;
+  border-radius: var(--radius-lg);
+  background: #00053d;
+  color: #ffffff;
+  font: 600 16px "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}

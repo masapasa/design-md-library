@@ -1,0 +1,74 @@
+/* shadcn/ui theme of telegram.org, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.625rem;
+  --background: #ffffff;
+  --foreground: #333333;
+  --card: #ffffff;
+  --card-foreground: #333333;
+  --popover: #ffffff;
+  --popover-foreground: #333333;
+  --primary: #0088cc;
+  --primary-foreground: #111111;
+  --secondary: #f7f7f7;
+  --secondary-foreground: #333333;
+  --muted: #f7f7f7;
+  --muted-foreground: #888888;
+  --accent: #f7f7f7;
+  --accent-foreground: #333333;
+  --destructive: #dc2626;
+  --border: #e8e8e8;
+  --input: #e8e8e8;
+  --ring: #0088cc;
+  --chart-1: #0088cc;
+  --chart-2: #40a6d9;
+  --chart-3: #73bee3;
+  --chart-4: #99cfeb;
+  --chart-5: #bfe1f2;
+  --sidebar: #f7f7f7;
+  --sidebar-foreground: #333333;
+  --sidebar-primary: #0088cc;
+  --sidebar-primary-foreground: #111111;
+  --sidebar-accent: #efefef;
+  --sidebar-accent-foreground: #333333;
+  --sidebar-border: #e8e8e8;
+  --sidebar-ring: #0088cc;
+}
+
+.dark {
+  --background: #17212b;
+  --foreground: #e9edf1;
+  --card: #1f2933;
+  --card-foreground: #e9edf1;
+  --popover: #1f2933;
+  --popover-foreground: #e9edf1;
+  --primary: #5eb0f3;
+  --primary-foreground: #111111;
+  --secondary: #1f2933;
+  --secondary-foreground: #e9edf1;
+  --muted: #1f2933;
+  --muted-foreground: #828d99;
+  --accent: #1f2933;
+  --accent-foreground: #e9edf1;
+  --destructive: #f87171;
+  --border: #2a333c;
+  --input: #2a333c;
+  --ring: #5eb0f3;
+  --chart-1: #5eb0f3;
+  --chart-2: #4c8cc1;
+  --chart-3: #3e7099;
+  --chart-4: #335a7b;
+  --chart-5: #29455d;
+  --sidebar: #1f2933;
+  --sidebar-foreground: #e9edf1;
+  --sidebar-primary: #5eb0f3;
+  --sidebar-primary-foreground: #111111;
+  --sidebar-accent: #28313b;
+  --sidebar-accent-foreground: #e9edf1;
+  --sidebar-border: #2a333c;
+  --sidebar-ring: #5eb0f3;
+}
+
+@theme inline {
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}

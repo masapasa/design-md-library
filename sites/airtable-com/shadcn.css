@@ -1,0 +1,40 @@
+/* shadcn/ui theme of airtable.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.75rem;
+  --background: #ffffff;
+  --foreground: #181d26;
+  --card: #f8fafc;
+  --card-foreground: #181d26;
+  --popover: #f8fafc;
+  --popover-foreground: #181d26;
+  --primary: #181d26;
+  --primary-foreground: #ffffff;
+  --secondary: #faf5e8;
+  --secondary-foreground: #181d26;
+  --muted: #faf5e8;
+  --muted-foreground: #41454d;
+  --accent: #faf5e8;
+  --accent-foreground: #181d26;
+  --destructive: #dc2626;
+  --border: #e0e2e6;
+  --input: #e0e2e6;
+  --ring: #181d26;
+  --chart-1: #181d26;
+  --chart-2: #912e1f;
+  --chart-3: #254fad;
+  --chart-4: #fa91e0;
+  --chart-5: #fcb42a;
+  --sidebar: #faf5e8;
+  --sidebar-foreground: #181d26;
+  --sidebar-primary: #181d26;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #ededee;
+  --sidebar-accent-foreground: #181d26;
+  --sidebar-border: #e0e2e6;
+  --sidebar-ring: #181d26;
+}
+
+@theme inline {
+  --font-sans: "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

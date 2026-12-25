@@ -1,0 +1,41 @@
+/* shadcn/ui theme of uber.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.5rem;
+  --background: #ffffff;
+  --foreground: #000000;
+  --card: #272727;
+  --card-foreground: #ffffff;
+  --popover: #272727;
+  --popover-foreground: #ffffff;
+  --primary: #111111;
+  --primary-foreground: #fcfcfc;
+  --secondary: #f6f6f6;
+  --secondary-foreground: #111111;
+  --muted: #f6f6f6;
+  --muted-foreground: #595959;
+  --accent: #f6f6f6;
+  --accent-foreground: #000000;
+  --destructive: #dc2626;
+  --border: #e0e0e0;
+  --input: #e0e0e0;
+  --ring: #111111;
+  --chart-1: #111111;
+  --chart-2: #4d4d4d;
+  --chart-3: #7c7c7c;
+  --chart-4: #a0a0a0;
+  --chart-5: #c4c4c4;
+  --sidebar: #f6f6f6;
+  --sidebar-foreground: #000000;
+  --sidebar-primary: #111111;
+  --sidebar-primary-foreground: #fcfcfc;
+  --sidebar-accent: #ebebeb;
+  --sidebar-accent-foreground: #000000;
+  --sidebar-border: #e0e0e0;
+  --sidebar-ring: #111111;
+}
+
+@theme inline {
+  --font-sans: "Uber Move Text", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Uber Move", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

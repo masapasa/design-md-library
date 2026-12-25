@@ -1,0 +1,41 @@
+/* shadcn/ui theme of atlassian.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.625rem;
+  --background: #ffffff;
+  --foreground: #292a2e;
+  --card: #ffffff;
+  --card-foreground: #292a2e;
+  --popover: #ffffff;
+  --popover-foreground: #292a2e;
+  --primary: #1868db;
+  --primary-foreground: #ffffff;
+  --secondary: #f8f8f8;
+  --secondary-foreground: #101214;
+  --muted: #f8f8f8;
+  --muted-foreground: #747577;
+  --accent: #f8f8f8;
+  --accent-foreground: #292a2e;
+  --destructive: #dc2626;
+  --border: #dddee1;
+  --input: #dddee1;
+  --ring: #1868db;
+  --chart-1: #1868db;
+  --chart-2: #4c6b1f;
+  --chart-3: #c75300;
+  --chart-4: #d3f1a7;
+  --chart-5: #1558bc;
+  --sidebar: #f8f8f8;
+  --sidebar-foreground: #292a2e;
+  --sidebar-primary: #1868db;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #eeeeee;
+  --sidebar-accent-foreground: #292a2e;
+  --sidebar-border: #dddee1;
+  --sidebar-ring: #1868db;
+}
+
+@theme inline {
+  --font-sans: "Charlie Text", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Charlie Display", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

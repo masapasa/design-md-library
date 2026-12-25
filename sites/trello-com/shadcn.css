@@ -1,0 +1,41 @@
+/* shadcn/ui theme of trello.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.3rem;
+  --background: #ffffff;
+  --foreground: #091e42;
+  --card: #fafbfc;
+  --card-foreground: #091e42;
+  --popover: #fafbfc;
+  --popover-foreground: #091e42;
+  --primary: #0065ff;
+  --primary-foreground: #ffffff;
+  --secondary: #f4f5f7;
+  --secondary-foreground: #0052cc;
+  --muted: #f4f5f7;
+  --muted-foreground: #5f6d84;
+  --accent: #f4f5f7;
+  --accent-foreground: #091e42;
+  --destructive: #dc2626;
+  --border: #dfe1e6;
+  --input: #dfe1e6;
+  --ring: #0065ff;
+  --chart-1: #0065ff;
+  --chart-2: #0747a6;
+  --chart-3: #408cff;
+  --chart-4: #73aaff;
+  --chart-5: #99c1ff;
+  --sidebar: #f4f5f7;
+  --sidebar-foreground: #091e42;
+  --sidebar-primary: #0065ff;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #ebedf0;
+  --sidebar-accent-foreground: #091e42;
+  --sidebar-border: #dfe1e6;
+  --sidebar-ring: #0065ff;
+}
+
+@theme inline {
+  --font-sans: "Charlie Text", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Charlie Display", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

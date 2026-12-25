@@ -1,0 +1,40 @@
+/* shadcn/ui theme of squareup.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 1.5rem;
+  --background: #ffffff;
+  --foreground: #000000;
+  --card: #f7f6f5;
+  --card-foreground: #000000;
+  --popover: #f7f6f5;
+  --popover-foreground: #000000;
+  --primary: #006aff;
+  --primary-foreground: #ffffff;
+  --secondary: #f7f6f5;
+  --secondary-foreground: #000000;
+  --muted: #f7f6f5;
+  --muted-foreground: #707070;
+  --accent: #f7f6f5;
+  --accent-foreground: #000000;
+  --destructive: #dc2626;
+  --border: #cccccc;
+  --input: #707070;
+  --ring: #006aff;
+  --chart-1: #006aff;
+  --chart-2: #408fff;
+  --chart-3: #73adff;
+  --chart-4: #99c3ff;
+  --chart-5: #bfdaff;
+  --sidebar: #f7f6f5;
+  --sidebar-foreground: #000000;
+  --sidebar-primary: #006aff;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #ebebeb;
+  --sidebar-accent-foreground: #000000;
+  --sidebar-border: #cccccc;
+  --sidebar-ring: #006aff;
+}
+
+@theme inline {
+  --font-sans: "Cash Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

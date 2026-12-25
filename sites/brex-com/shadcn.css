@@ -1,0 +1,40 @@
+/* shadcn/ui theme of brex.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.625rem;
+  --background: #ffffff;
+  --foreground: #15191e;
+  --card: #ffffff;
+  --card-foreground: #15191e;
+  --popover: #ffffff;
+  --popover-foreground: #15191e;
+  --primary: #ff3d00;
+  --primary-foreground: #fcfcfd;
+  --secondary: #f3f3f7;
+  --secondary-foreground: #15191e;
+  --muted: #f3f3f7;
+  --muted-foreground: #60646c;
+  --accent: #f3f3f7;
+  --accent-foreground: #15191e;
+  --destructive: #ff3d00;
+  --border: #e3e6ed;
+  --input: #e3e6ed;
+  --ring: #ff3d00;
+  --chart-1: #ff3d00;
+  --chart-2: #ff6e40;
+  --chart-3: #ff9473;
+  --chart-4: #ffb199;
+  --chart-5: #ffcfbf;
+  --sidebar: #f3f3f7;
+  --sidebar-foreground: #15191e;
+  --sidebar-primary: #ff3d00;
+  --sidebar-primary-foreground: #fcfcfd;
+  --sidebar-accent: #eceded;
+  --sidebar-accent-foreground: #15191e;
+  --sidebar-border: #e3e6ed;
+  --sidebar-ring: #ff3d00;
+}
+
+@theme inline {
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

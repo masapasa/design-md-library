@@ -1,0 +1,121 @@
+/* Design tokens of huggingface.co, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+:root {
+  color-scheme: light dark;
+
+  --color-background: #ffffff;
+  --color-text: #000000;
+  --color-muted: #6a7282;
+  --color-border: #f3f4f6;
+  --color-primary: #101828;
+  --color-on-primary: #ffffff;
+
+  --font-heading: "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-code: "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+
+  --text-display: clamp(36px, 1.971rem + 1.143vw, 48px);
+  --text-h2: 30px;
+  --text-h3: 20px;
+  --text-h4: 16px;
+  --text-body: 16px;
+  --text-small: 15px;
+  --text-nav: 16px;
+  --text-button: 16px;
+  --text-code: 12px;
+
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 25.6px;
+  --radius-full: 9999px;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 1px 3px rgba(0, 0, 0, 0.1), 0 1px 2px -1px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+  --space-2xs: 4px;
+  --space-xs: 6px;
+  --space-sm: 8px;
+  --space-md: 10px;
+  --space-lg: 14px;
+  --space-xl: 24px;
+  --space-2xl: 32px;
+  --space-3xl: 73px;
+  --transition: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-background: #0b0f19;
+    --color-surface: #0f1422;
+    --color-text: #e5e7eb;
+    --color-heading: #ffffff;
+    --color-muted: #99a1af;
+    --color-border: #141c2e;
+    --color-primary: #ffffff;
+    --color-on-primary: #000000;
+  }
+}
+
+/* The page in these tokens. Take what you need. */
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font: 400 var(--text-body)/1.5 var(--font-body);
+}
+h1 {
+  color: var(--color-heading);
+  font: 700 var(--text-display)/1 var(--font-heading);
+  text-wrap: balance;
+}
+h2 {
+  color: var(--color-heading);
+  font: 700 var(--text-h2)/1.2 var(--font-heading);
+  text-wrap: balance;
+}
+h3 {
+  color: var(--color-heading);
+  font: 600 var(--text-h3)/1.4 var(--font-heading);
+  text-wrap: balance;
+}
+h4 {
+  color: var(--color-heading);
+  font: 600 var(--text-h4)/1.25 var(--font-heading);
+  text-wrap: balance;
+}
+small {
+  color: var(--color-muted);
+  font: 400 var(--text-small)/1.6 var(--font-body);
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 30px;
+  padding: 4px 12px;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font: 400 16px "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.button-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 34px;
+  padding: 4px 14px;
+  border: 0;
+  border-radius: var(--radius-md);
+  background: #000000;
+  color: #ffffff;
+  font: 400 16px "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.card {
+  padding: 24px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  background: var(--color-background);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1), 0 1px 2px -1px rgba(0, 0, 0, 0.1);
+}

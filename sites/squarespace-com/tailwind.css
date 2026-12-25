@@ -1,0 +1,48 @@
+/* Tailwind CSS v4 theme of squarespace.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #000000;
+  --color-inverse: #ffffff;
+  --color-text: #ffffff;
+  --color-muted: #898989;
+  --color-primary: #ffffff;
+  --color-on-primary: #000000;
+
+  --font-sans: "Clarkson", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Clarkson", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(42.4px, 2.149rem + 2.057vw, 64px);
+  --text-display--line-height: 1.04;
+  --text-display--letter-spacing: -0.06em;
+  --text-display--font-weight: 300;
+  --text-h2: clamp(26px, 1.3rem + 1.333vw, 40px);
+  --text-h2--line-height: 1.08;
+  --text-h2--letter-spacing: -0.04em;
+  --text-h2--font-weight: 400;
+  --text-h3: clamp(18px, 1.079rem + 0.19vw, 20px);
+  --text-h3--line-height: 1.2;
+  --text-h3--letter-spacing: -0.01em;
+  --text-h3--font-weight: 500;
+  --text-body: 15px;
+  --text-body--line-height: 1.4;
+  --text-body--letter-spacing: -0.001em;
+  --text-body--font-weight: 400;
+  --text-small: 12px;
+  --text-small--line-height: 1.4;
+  --text-small--font-weight: 400;
+  --text-nav: 14px;
+  --text-nav--line-height: 1;
+  --text-nav--font-weight: 500;
+  --text-button: 14px;
+  --text-button--line-height: 1;
+  --text-button--font-weight: 500;
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-full: 9999px;
+  --container-page: 893px;
+  --spacing: 4px;
+}
+
+/* Example: <a class="inline-flex items-center rounded-sm bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

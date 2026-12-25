@@ -1,0 +1,128 @@
+/* Design tokens of cloudflare.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+:root {
+  color-scheme: light dark;
+
+  --color-background: #ffffff;
+  --color-surface: #ffefea;
+  --color-text: #262626;
+  --color-muted: #676767;
+  --color-border: #f0f0f0;
+  --color-primary: #ff5e1f;
+  --color-on-primary: #ffffff;
+  --color-accent-1: #6e60ee;
+  --color-accent-2: #bf4c14;
+  --color-accent-3: #ff8d60;
+
+  --font-heading: "STK Bureau Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "STK Bureau Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-code: "Apercu Mono", "DM Mono", ui-monospace, Menlo, Consolas, monospace;
+
+  --text-display: clamp(40px, 2.129rem + 1.524vw, 56px);
+  --text-h2: clamp(32px, 1.443rem + 2.286vw, 56px);
+  --text-h3: clamp(20.8px, 1.04rem + 1.067vw, 32px);
+  --text-h4: 18px;
+  --text-body: 16px;
+  --text-small: 14px;
+  --text-nav: 16px;
+  --text-button: 16px;
+  --text-code: 13.6px;
+
+  --radius-none: 0px;
+  --radius-sm: 1px;
+  --radius-md: 4px;
+  --radius-lg: 6px;
+  --radius-xl: 8px;
+  --radius-full: 9999px;
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.1), 0 1px 2px -1px rgba(0, 0, 0, 0.1);
+  --shadow-md: 0 4px 60px rgba(255, 80, 10, 0.06), 0 2px 12px rgba(0, 0, 0, 0.03);
+  --shadow-lg: 0 4px 100px rgba(255, 80, 10, 0.1), 0 0 32px rgba(0, 0, 0, 0.02), 0 2px 12px rgba(0, 0, 0, 0.03);
+  --space-2xs: 4px;
+  --space-xs: 6px;
+  --space-sm: 8px;
+  --space-md: 10px;
+  --space-lg: 16px;
+  --space-xl: 24px;
+  --space-2xl: 32px;
+  --space-3xl: 40px;
+  --container: 954px;
+  --transition: 200ms cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-background: #151414;
+    --color-surface: #191817;
+    --color-inverse: #ff5e1f;
+    --color-text: #f0e3de;
+    --color-muted: #aea5a2;
+    --color-border: #302e2d;
+    --color-primary: #fffbf5;
+    --color-on-primary: #1f1f1f;
+  }
+}
+
+/* The page in these tokens. Take what you need. */
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font: 400 var(--text-body)/1.2 var(--font-body);
+  letter-spacing: -0.002em;
+}
+h1 {
+  font: 500 var(--text-display)/0.99 var(--font-heading);
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+h2 {
+  font: 500 var(--text-h2)/1 var(--font-heading);
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+h3 {
+  font: 500 var(--text-h3)/1 var(--font-heading);
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+h4 {
+  font: 500 var(--text-h4)/1.2 var(--font-heading);
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+small {
+  color: var(--color-muted);
+  font: 400 var(--text-small)/1.15 var(--font-body);
+  letter-spacing: -0.01em;
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 50px;
+  padding: 12px 24px;
+  border: 1px solid #ff7f4c;
+  border-radius: var(--radius-full);
+  background: #ff7038;
+  color: var(--color-on-primary);
+  font: 500 16px "STK Bureau Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.button-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 50px;
+  padding: 12px 24px;
+  border: 1px solid #ffffff;
+  border-radius: var(--radius-full);
+  background: #ffffff;
+  color: #1f1f1f;
+  font: 500 16px "STK Bureau Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.card {
+  padding: 24px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-none);
+  background: var(--color-background);
+}

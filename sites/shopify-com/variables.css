@@ -1,0 +1,106 @@
+/* Design tokens of shopify.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+:root {
+  color-scheme: dark;
+
+  --color-background: #02090a;
+  --color-surface: #041e18;
+  --color-text: #ffffff;
+  --color-muted: #9797a2;
+  --color-border: #141414;
+  --color-primary: #ffffff;
+  --color-on-primary: #000000;
+  --color-link: #9797a2;
+  --color-accent-1: #36f4a4;
+  --color-accent-2: #7126ff;
+
+  --font-heading: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(56px, 2.571rem + 3.81vw, 96px);
+  --text-h2: clamp(36px, 1.786rem + 1.905vw, 56px);
+  --text-h3: 20px;
+  --text-body: clamp(16px, 0.954rem + 0.19vw, 18px);
+  --text-small: 14px;
+  --text-nav: 16px;
+  --text-button: 18px;
+
+  --radius-none: 0px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 20px;
+  --radius-full: 9999px;
+  --shadow-sm: 0 1px 2px rgba(255, 255, 255, 0.05), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  --shadow-md: 0 8px 8px rgba(0, 0, 0, 0.1), 0 4px 4px rgba(0, 0, 0, 0.1), 0 2px 2px rgba(0, 0, 0, 0.1), 0 0 0 1px rgba(0, 0, 0, 0.1), inset 0 1px 0 rgba(255, 255, 255, 0.03);
+  --shadow-lg: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  --space-2xs: 4px;
+  --space-xs: 6px;
+  --space-sm: 10px;
+  --space-md: 16px;
+  --space-lg: 20px;
+  --space-xl: 32px;
+  --space-2xl: 40px;
+  --space-3xl: 64px;
+  --transition: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* The page in these tokens. Take what you need. */
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font: 400 var(--text-body)/1.4 var(--font-body);
+}
+h1 {
+  font: 300 var(--text-display)/1.08 var(--font-heading);
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+h2 {
+  font: 330 var(--text-h2)/1.08 var(--font-heading);
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+h3 {
+  font: 450 var(--text-h3)/1.3 var(--font-heading);
+  text-wrap: balance;
+}
+a {
+  color: var(--color-link);
+}
+small {
+  color: var(--color-muted);
+  font: 420 var(--text-small)/1.37 var(--font-body);
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 56px;
+  padding: 12px 24px;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font: 550 18px "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.button-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 43px;
+  padding: 12px 16px;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: #343850;
+  color: #ffffff;
+  font: 420 14px "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.card {
+  padding: 24px;
+  border: 1px solid #11352d;
+  border-radius: var(--radius-none);
+  background: var(--color-surface);
+}

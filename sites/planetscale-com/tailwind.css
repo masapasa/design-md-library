@@ -1,0 +1,55 @@
+/* Tailwind CSS v4 theme of planetscale.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #fafafa;
+  --color-text: #000000;
+  --color-muted: #414141;
+  --color-primary: #f35815;
+  --color-on-primary: #ffffff;
+  --color-link: #0b6ec5;
+  --color-accent-1: #fbca00;
+
+  --font-sans: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --font-heading: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --text-display: 16px;
+  --text-display--line-height: 1.5;
+  --text-display--font-weight: 700;
+  --text-body: 16px;
+  --text-body--line-height: 1.5;
+  --text-body--font-weight: 400;
+  --text-small: 11px;
+  --text-small--line-height: 1.27;
+  --text-small--font-weight: 400;
+  --text-nav: 16px;
+  --text-nav--line-height: 1.5;
+  --text-nav--font-weight: 600;
+  --text-button: 16px;
+  --text-button--line-height: 1;
+  --text-button--font-weight: 600;
+  --text-code: 16px;
+  --text-code--line-height: 1.25;
+  --text-code--font-weight: 500;
+
+  --radius-none: 0px;
+  --container-page: 1072px;
+  --spacing: 4px;
+}
+
+@layer theme {
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --color-background: #111111;
+      --color-text: #e1e1e1;
+      --color-heading: #ffffff;
+      --color-muted: #a1a1a1;
+      --color-primary: #f35815;
+      --color-on-primary: #ffffff;
+      --color-link: #47b7f8;
+    }
+  }
+}
+
+/* Example: <a class="inline-flex items-center rounded-none bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

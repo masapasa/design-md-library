@@ -1,0 +1,41 @@
+/* shadcn/ui theme of klarna.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 2rem;
+  --background: #ffffff;
+  --foreground: #282636;
+  --card: #ffffff;
+  --card-foreground: #282636;
+  --popover: #ffffff;
+  --popover-foreground: #282636;
+  --primary: #0b051d;
+  --primary-foreground: #f9f8f5;
+  --secondary: #ffa8cd;
+  --secondary-foreground: #0b051d;
+  --muted: #f3f3f5;
+  --muted-foreground: #504f5f;
+  --accent: #f3f3f5;
+  --accent-foreground: #282636;
+  --destructive: #dc2626;
+  --border: #e2e2e7;
+  --input: #e2e2e7;
+  --ring: #0b051d;
+  --chart-1: #0b051d;
+  --chart-2: #ffa8cd;
+  --chart-3: #00b67a;
+  --chart-4: #484456;
+  --chart-5: #797683;
+  --sidebar: #f3f3f5;
+  --sidebar-foreground: #282636;
+  --sidebar-primary: #0b051d;
+  --sidebar-primary-foreground: #f9f8f5;
+  --sidebar-accent: #eeeeef;
+  --sidebar-accent-foreground: #282636;
+  --sidebar-border: #e2e2e7;
+  --sidebar-ring: #0b051d;
+}
+
+@theme inline {
+  --font-sans: "Klarna Text", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Klarna Title", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

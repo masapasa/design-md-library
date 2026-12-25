@@ -1,0 +1,52 @@
+/* Tailwind CSS v4 theme of asana.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #ffffff;
+  --color-surface: #fafafa;
+  --color-inverse: #0d0d0d;
+  --color-text: #0d0d0d;
+  --color-muted: #3d3d3d;
+  --color-border: #e7e7e7;
+  --color-primary: #0d0d0d;
+  --color-on-primary: #ffffff;
+  --color-primary-hover: #6e6e6e;
+
+  --font-sans: "TWK Lausanne", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "TWK Lausanne", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(48px, 1.746rem + 5.143vw, 102px);
+  --text-display--line-height: 0.9;
+  --text-display--letter-spacing: -0.025em;
+  --text-display--font-weight: 300;
+  --text-h2: clamp(30px, 1.318rem + 2.286vw, 54px);
+  --text-h2--line-height: 1;
+  --text-h2--letter-spacing: -0.02em;
+  --text-h2--font-weight: 300;
+  --text-h3: clamp(18px, 0.986rem + 0.571vw, 24px);
+  --text-h3--line-height: 1.2;
+  --text-h3--font-weight: 500;
+  --text-body: clamp(15px, 0.821rem + 0.476vw, 20px);
+  --text-body--line-height: 1.5;
+  --text-body--letter-spacing: 0.02em;
+  --text-body--font-weight: 300;
+  --text-small: 13px;
+  --text-small--line-height: 1.5;
+  --text-small--letter-spacing: 0.02em;
+  --text-small--font-weight: 300;
+  --text-nav: 14px;
+  --text-nav--line-height: 2.57;
+  --text-nav--font-weight: 500;
+  --text-button: 16px;
+  --text-button--line-height: 1.5;
+  --text-button--font-weight: 500;
+
+  --radius-sm: 4px;
+  --radius-md: 7px;
+  --radius-lg: 8px;
+  --radius-xl: 20px;
+  --radius-full: 9999px;
+  --spacing: 4px;
+}
+
+/* Example: <a class="inline-flex items-center rounded-full bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

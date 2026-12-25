@@ -1,0 +1,40 @@
+/* shadcn/ui theme of behance.net, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.625rem;
+  --background: #ffffff;
+  --foreground: #191919;
+  --card: #ffffff;
+  --card-foreground: #191919;
+  --popover: #ffffff;
+  --popover-foreground: #191919;
+  --primary: #0057ff;
+  --primary-foreground: #ffffff;
+  --secondary: #004be2;
+  --secondary-foreground: #ffffff;
+  --muted: #f9f9f9;
+  --muted-foreground: #6a6a6a;
+  --accent: #f9f9f9;
+  --accent-foreground: #191919;
+  --destructive: #dc2626;
+  --border: #e8e8e8;
+  --input: #e8e8e8;
+  --ring: #0057ff;
+  --chart-1: #0057ff;
+  --chart-2: #4081ff;
+  --chart-3: #73a3ff;
+  --chart-4: #99bcff;
+  --chart-5: #bfd5ff;
+  --sidebar: #f9f9f9;
+  --sidebar-foreground: #191919;
+  --sidebar-primary: #0057ff;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #ededed;
+  --sidebar-accent-foreground: #191919;
+  --sidebar-border: #e8e8e8;
+  --sidebar-ring: #0057ff;
+}
+
+@theme inline {
+  --font-sans: "Acumin Pro", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

@@ -1,0 +1,82 @@
+/* Design tokens of theverge.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+:root {
+  color-scheme: light;
+
+  --color-background: #ffffff;
+  --color-surface: #f6f6f6;
+  --color-text: #131313;
+  --color-muted: #4a4a4a;
+  --color-border: #e9e9e9;
+  --color-primary: #5200ff;
+  --color-on-primary: #ffffff;
+  --color-accent-1: #d6f31f;
+  --color-primary-hover: #636363;
+
+  --font-heading: "Manuka", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "Fk Standard", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(65px, 3.482rem + 2.381vw, 90px);
+  --text-h2: 24px;
+  --text-h3: 20px;
+  --text-body: 16px;
+  --text-small: 11px;
+  --text-button: 11px;
+
+  --radius-sm: 2px;
+  --radius-md: 3px;
+  --radius-full: 9999px;
+  --shadow-md: 0 3px 0 20px #ffffff, 0 -25px 40px rgba(0, 0, 0, 0.3);
+  --space-2xs: 4px;
+  --space-xs: 6px;
+  --space-sm: 8px;
+  --space-md: 10px;
+  --space-lg: 14px;
+  --space-xl: 20px;
+  --space-2xl: 25px;
+  --space-3xl: 40px;
+}
+
+/* The page in these tokens. Take what you need. */
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font: 400 var(--text-body)/1.3 var(--font-body);
+  letter-spacing: -0.01em;
+}
+h1 {
+  font: 900 var(--text-display)/0.8 var(--font-heading);
+  text-wrap: balance;
+}
+h2 {
+  font: 700 var(--text-h2)/1.1 var(--font-body);
+  letter-spacing: 0.01em;
+  text-wrap: balance;
+}
+h3 {
+  font: 700 var(--text-h3)/1 var(--font-body);
+  text-wrap: balance;
+}
+small {
+  color: var(--color-muted);
+  font: 400 var(--text-small)/1.2 var(--font-body);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 22px;
+  padding: 4px 5px;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font: 400 11px "Poly Sans Mono", ui-monospace, Menlo, Consolas, monospace;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+.button:hover {
+  background: var(--color-primary-hover);
+}

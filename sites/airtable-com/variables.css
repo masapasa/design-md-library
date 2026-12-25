@@ -1,0 +1,102 @@
+/* Design tokens of airtable.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+:root {
+  color-scheme: light;
+
+  --color-background: #ffffff;
+  --color-surface: #faf5e8;
+  --color-inverse: #912e1f;
+  --color-text: #181d26;
+  --color-heading: #333840;
+  --color-muted: #41454d;
+  --color-border: #e0e2e6;
+  --color-primary: #181d26;
+  --color-on-primary: #ffffff;
+  --color-accent-1: #912e1f;
+  --color-accent-2: #254fad;
+  --color-accent-3: #fa91e0;
+  --color-accent-4: #fcb42a;
+
+  --font-heading: "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(32px, 1.814rem + 0.762vw, 40px);
+  --text-h2: clamp(18px, 0.986rem + 0.571vw, 24px);
+  --text-h3: 20px;
+  --text-body: 14px;
+  --text-nav: 14px;
+  --text-button: 16px;
+
+  --radius-sm: 12px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --radius-full: 9999px;
+  --shadow-sm: 0 0 1px rgba(0, 0, 0, 0.32), 0 0 2px rgba(0, 0, 0, 0.08), 0 1px 3px rgba(45, 127, 249, 0.28), inset 0 0 0 0.5px rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 0 1px rgba(0, 0, 0, 0.32), 0 0 2px rgba(0, 0, 0, 0.08), 0 1px 3px rgba(0, 0, 0, 0.08), inset 0 0 0 1px rgba(1, 20, 53, 0.12);
+  --shadow-lg: 0 0 20px rgba(15, 48, 106, 0.05);
+  --space-2xs: 4px;
+  --space-xs: 6px;
+  --space-sm: 8px;
+  --space-md: 12px;
+  --space-lg: 16px;
+  --space-xl: 24px;
+  --space-2xl: 32px;
+  --space-3xl: 40px;
+  --transition: 300ms ease;
+}
+
+/* The page in these tokens. Take what you need. */
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font: 400 var(--text-body)/1.63 var(--font-body);
+  letter-spacing: 0.007em;
+}
+h1 {
+  color: var(--color-heading);
+  font: 400 var(--text-display)/1.2 var(--font-heading);
+  text-wrap: balance;
+}
+h2 {
+  color: var(--color-heading);
+  font: 400 var(--text-h2)/1.63 var(--font-heading);
+  text-wrap: balance;
+}
+h3 {
+  color: var(--color-heading);
+  font: 500 var(--text-h3)/1.5 var(--font-heading);
+  text-wrap: balance;
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 56px;
+  padding: 16px 24px;
+  border: 1px solid #181d26;
+  border-radius: var(--radius-sm);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font: 500 16px "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.button-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 55px;
+  padding: 16px 24px;
+  border: 1px solid #181d26;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: #181d26;
+  font: 500 16px "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.card {
+  padding: 24px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: #f8fafc;
+}

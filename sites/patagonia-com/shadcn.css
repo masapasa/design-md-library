@@ -1,0 +1,40 @@
+/* shadcn/ui theme of patagonia.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.625rem;
+  --background: #f1f1f1;
+  --foreground: #000000;
+  --card: #f1f1f1;
+  --card-foreground: #000000;
+  --popover: #f1f1f1;
+  --popover-foreground: #000000;
+  --primary: #000000;
+  --primary-foreground: #f1f1f1;
+  --secondary: #e7e7e7;
+  --secondary-foreground: #000000;
+  --muted: #e7e7e7;
+  --muted-foreground: #545454;
+  --accent: #e7e7e7;
+  --accent-foreground: #000000;
+  --destructive: #dc2626;
+  --border: #d4d4d4;
+  --input: #d4d4d4;
+  --ring: #000000;
+  --chart-1: #000000;
+  --chart-2: #3c3c3c;
+  --chart-3: #6c6c6c;
+  --chart-4: #919191;
+  --chart-5: #b5b5b5;
+  --sidebar: #e7e7e7;
+  --sidebar-foreground: #000000;
+  --sidebar-primary: #000000;
+  --sidebar-primary-foreground: #f1f1f1;
+  --sidebar-accent: #dedede;
+  --sidebar-accent-foreground: #000000;
+  --sidebar-border: #d4d4d4;
+  --sidebar-ring: #000000;
+}
+
+@theme inline {
+  --font-sans: "Avenir Next", "Nunito Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

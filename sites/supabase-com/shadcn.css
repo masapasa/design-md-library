@@ -1,0 +1,75 @@
+/* shadcn/ui theme of supabase.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.581rem;
+  --background: #fdfdfd;
+  --foreground: #030303;
+  --card: #ffffff;
+  --card-foreground: #030303;
+  --popover: #ffffff;
+  --popover-foreground: #030303;
+  --primary: #0e7e4e;
+  --primary-foreground: #fafcfb;
+  --secondary: #f3f3f3;
+  --secondary-foreground: #464646;
+  --muted: #f3f3f3;
+  --muted-foreground: #696969;
+  --accent: #f3f3f3;
+  --accent-foreground: #030303;
+  --destructive: #dc2626;
+  --border: #e8e8e8;
+  --input: #d8d8d8;
+  --ring: #0e7e4e;
+  --chart-1: #0e7e4e;
+  --chart-2: #15593b;
+  --chart-3: #6b35dc;
+  --chart-4: #4a9e7a;
+  --chart-5: #7ab79d;
+  --sidebar: #f3f3f3;
+  --sidebar-foreground: #030303;
+  --sidebar-primary: #0e7e4e;
+  --sidebar-primary-foreground: #fafcfb;
+  --sidebar-accent: #e9e9e9;
+  --sidebar-accent-foreground: #030303;
+  --sidebar-border: #e8e8e8;
+  --sidebar-ring: #0e7e4e;
+}
+
+.dark {
+  --background: #131413;
+  --foreground: #ffffff;
+  --card: #181a19;
+  --card-foreground: #ffffff;
+  --popover: #181a19;
+  --popover-foreground: #ffffff;
+  --primary: #006338;
+  --primary-foreground: #edefee;
+  --secondary: #181a19;
+  --secondary-foreground: #ffffff;
+  --muted: #181a19;
+  --muted-foreground: #989a99;
+  --accent: #181a19;
+  --accent-foreground: #ffffff;
+  --destructive: #f87171;
+  --border: #242524;
+  --input: #242524;
+  --ring: #006338;
+  --chart-1: #006338;
+  --chart-2: #4acd8b;
+  --chart-3: #bda4ff;
+  --chart-4: #054f2f;
+  --chart-5: #093f27;
+  --sidebar: #181a19;
+  --sidebar-foreground: #ffffff;
+  --sidebar-primary: #006338;
+  --sidebar-primary-foreground: #edefee;
+  --sidebar-accent: #262726;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #242524;
+  --sidebar-ring: #006338;
+}
+
+@theme inline {
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

@@ -1,0 +1,75 @@
+/* shadcn/ui theme of wikipedia.org, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.625rem;
+  --background: #ffffff;
+  --foreground: #000000;
+  --card: #ffffff;
+  --card-foreground: #000000;
+  --popover: #ffffff;
+  --popover-foreground: #000000;
+  --primary: #3366cc;
+  --primary-foreground: #ffffff;
+  --secondary: #f7d9c9;
+  --secondary-foreground: #3366cc;
+  --muted: #f7d9c9;
+  --muted-foreground: #54595d;
+  --accent: #f7d9c9;
+  --accent-foreground: #000000;
+  --destructive: #dc2626;
+  --border: #a2a9b1;
+  --input: #3366cc;
+  --ring: #3366cc;
+  --chart-1: #3366cc;
+  --chart-2: #668cd9;
+  --chart-3: #8fabe3;
+  --chart-4: #adc2eb;
+  --chart-5: #ccd9f2;
+  --sidebar: #f7d9c9;
+  --sidebar-foreground: #000000;
+  --sidebar-primary: #3366cc;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #ebebeb;
+  --sidebar-accent-foreground: #000000;
+  --sidebar-border: #a2a9b1;
+  --sidebar-ring: #3366cc;
+}
+
+.dark {
+  --background: #101418;
+  --foreground: #ffffff;
+  --card: #202122;
+  --card-foreground: #ffffff;
+  --popover: #202122;
+  --popover-foreground: #ffffff;
+  --primary: #88a3e8;
+  --primary-foreground: #111111;
+  --secondary: #202122;
+  --secondary-foreground: #ffffff;
+  --muted: #202122;
+  --muted-foreground: #a2a9b1;
+  --accent: #202122;
+  --accent-foreground: #ffffff;
+  --destructive: #f87171;
+  --border: #54595d;
+  --input: #54595d;
+  --ring: #88a3e8;
+  --chart-1: #88a3e8;
+  --chart-2: #6485d1;
+  --chart-3: #6a7fb4;
+  --chart-4: #52638a;
+  --chart-5: #404d6b;
+  --sidebar: #202122;
+  --sidebar-foreground: #ffffff;
+  --sidebar-primary: #88a3e8;
+  --sidebar-primary-foreground: #111111;
+  --sidebar-accent: #23272a;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #54595d;
+  --sidebar-ring: #88a3e8;
+}
+
+@theme inline {
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-heading: "Georgia", "Gelasio", Georgia, serif;
+}

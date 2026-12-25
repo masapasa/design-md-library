@@ -1,0 +1,74 @@
+/* shadcn/ui theme of perplexity.ai, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.625rem;
+  --background: #fbfbfb;
+  --foreground: #0b2833;
+  --card: #fbfbfb;
+  --card-foreground: #0b2833;
+  --popover: #fbfbfb;
+  --popover-foreground: #0b2833;
+  --primary: #0b2833;
+  --primary-foreground: #fbfbfb;
+  --secondary: #efefef;
+  --secondary-foreground: #0b2833;
+  --muted: #efefef;
+  --muted-foreground: #839197;
+  --accent: #efefef;
+  --accent-foreground: #0b2833;
+  --destructive: #dc2626;
+  --border: #d8dcde;
+  --input: #d8dcde;
+  --ring: #0b2833;
+  --chart-1: #0b2833;
+  --chart-2: #475d65;
+  --chart-3: #77878d;
+  --chart-4: #9ba7ab;
+  --chart-5: #bfc6c9;
+  --sidebar: #efefef;
+  --sidebar-foreground: #0b2833;
+  --sidebar-primary: #0b2833;
+  --sidebar-primary-foreground: #fbfbfb;
+  --sidebar-accent: #e8eaeb;
+  --sidebar-accent-foreground: #0b2833;
+  --sidebar-border: #d8dcde;
+  --sidebar-ring: #0b2833;
+}
+
+.dark {
+  --background: #15171b;
+  --foreground: #dbdee3;
+  --card: #1b1d21;
+  --card-foreground: #dbdee3;
+  --popover: #1b1d21;
+  --popover-foreground: #dbdee3;
+  --primary: #dbdee3;
+  --primary-foreground: #15171b;
+  --secondary: #1b1d21;
+  --secondary-foreground: #dbdee3;
+  --muted: #1b1d21;
+  --muted-foreground: #787a7f;
+  --accent: #1b1d21;
+  --accent-foreground: #dbdee3;
+  --destructive: #f87171;
+  --border: #313337;
+  --input: #313337;
+  --ring: #dbdee3;
+  --chart-1: #dbdee3;
+  --chart-2: #aaacb1;
+  --chart-3: #828489;
+  --chart-4: #64676b;
+  --chart-5: #47494d;
+  --sidebar: #1b1d21;
+  --sidebar-foreground: #dbdee3;
+  --sidebar-primary: #dbdee3;
+  --sidebar-primary-foreground: #15171b;
+  --sidebar-accent: #25272b;
+  --sidebar-accent-foreground: #dbdee3;
+  --sidebar-border: #313337;
+  --sidebar-ring: #dbdee3;
+}
+
+@theme inline {
+  --font-sans: "Pplx Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

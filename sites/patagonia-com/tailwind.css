@@ -1,0 +1,26 @@
+/* Tailwind CSS v4 theme of patagonia.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #f1f1f1;
+  --color-text: #000000;
+  --color-primary: #000000;
+  --color-on-primary: #f1f1f1;
+
+  --font-sans: "Avenir Next", "Nunito Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Avenir Next", "Nunito Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(28px, 1.286rem + 1.905vw, 48px);
+  --text-display--line-height: 1.33;
+  --text-display--font-weight: 700;
+  --text-h2: 28px;
+  --text-h2--line-height: 1;
+  --text-h2--font-weight: 700;
+  --text-body: 16px;
+  --text-body--line-height: 1.75;
+  --text-body--font-weight: 400;
+
+  --spacing: 4px;
+}
+
+/* Example: <a class="inline-flex items-center rounded-md bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

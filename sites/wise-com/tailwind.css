@@ -1,0 +1,62 @@
+/* Tailwind CSS v4 theme of wise.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #ffffff;
+  --color-surface: #f1f1ee;
+  --color-inverse: #163300;
+  --color-text: #163300;
+  --color-muted: #454745;
+  --color-border: #e2e2e2;
+  --color-primary: #163300;
+  --color-on-primary: #9fe870;
+  --color-accent-1: #9fe870;
+  --color-accent-2: #cf2929;
+  --color-accent-3: #054d28;
+  --color-primary-hover: #0d1f00;
+
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Wise Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(44.9px, 1.794rem + 4.152vw, 88.5px);
+  --text-display--line-height: 0.88;
+  --text-display--font-weight: 800;
+  --text-h2: clamp(40.9px, 2.159rem + 1.629vw, 58px);
+  --text-h2--line-height: 0.94;
+  --text-h2--font-weight: 800;
+  --text-h3: clamp(19.3px, 1.086rem + 0.495vw, 24.5px);
+  --text-h3--line-height: 1.23;
+  --text-h3--letter-spacing: -0.015em;
+  --text-h3--font-weight: 600;
+  --text-h4: clamp(17.3px, 1.019rem + 0.257vw, 20px);
+  --text-h4--line-height: 1.4;
+  --text-h4--letter-spacing: -0.005em;
+  --text-h4--font-weight: 600;
+  --text-body: clamp(17.3px, 1.019rem + 0.257vw, 20px);
+  --text-body--line-height: 1.4;
+  --text-body--letter-spacing: -0.005em;
+  --text-body--font-weight: 400;
+  --text-small: 18px;
+  --text-small--line-height: 1.44;
+  --text-small--letter-spacing: 0.01em;
+  --text-small--font-weight: 400;
+  --text-nav: 16px;
+  --text-nav--line-height: 1.5;
+  --text-nav--letter-spacing: -0.011em;
+  --text-nav--font-weight: 600;
+  --text-button: 16px;
+  --text-button--line-height: 1.5;
+  --text-button--letter-spacing: -0.011em;
+  --text-button--font-weight: 600;
+
+  --radius-none: 0px;
+  --radius-sm: 18.8px;
+  --radius-md: 28.2px;
+  --radius-lg: 37.5px;
+  --radius-full: 9999px;
+  --shadow-md: 0 6px 20px rgba(0, 0, 0, 0.08);
+  --container-page: 1253px;
+  --spacing: 4px;
+}
+
+/* Example: <a class="inline-flex items-center rounded-full bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

@@ -1,0 +1,41 @@
+/* shadcn/ui theme of slack.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.25rem;
+  --background: #ffffff;
+  --foreground: #181818;
+  --card: #ffffff;
+  --card-foreground: #181818;
+  --popover: #ffffff;
+  --popover-foreground: #181818;
+  --primary: #730394;
+  --primary-foreground: #ffffff;
+  --secondary: #f6f6f6;
+  --secondary-foreground: #730394;
+  --muted: #f6f6f6;
+  --muted-foreground: #696969;
+  --accent: #f6f6f6;
+  --accent-foreground: #181818;
+  --destructive: #dc2626;
+  --border: #e5e5e5;
+  --input: #e5e5e5;
+  --ring: #730394;
+  --chart-1: #730394;
+  --chart-2: #481a54;
+  --chart-3: #9602c7;
+  --chart-4: #9642af;
+  --chart-5: #b274c4;
+  --sidebar: #f6f6f6;
+  --sidebar-foreground: #181818;
+  --sidebar-primary: #730394;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #ededed;
+  --sidebar-accent-foreground: #181818;
+  --sidebar-border: #e5e5e5;
+  --sidebar-ring: #730394;
+}
+
+@theme inline {
+  --font-sans: "Salesforce Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "ITC Avant Garde", "Poppins", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

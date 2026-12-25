@@ -1,0 +1,49 @@
+/* Tailwind CSS v4 theme of loom.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #ffffff;
+  --color-surface: #e9f2fe;
+  --color-inverse: #1868db;
+  --color-text: #101214;
+  --color-primary: #1868db;
+  --color-on-primary: #ffffff;
+
+  --font-sans: "Charlie Text", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Charlie Display", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(35px, 1.531rem + 2.695vw, 63.3px);
+  --text-display--line-height: 1.03;
+  --text-display--font-weight: 700;
+  --text-h2: clamp(35px, 1.531rem + 2.695vw, 63.3px);
+  --text-h2--line-height: 1.03;
+  --text-h2--font-weight: 700;
+  --text-h3: clamp(22px, 1.298rem + 0.314vw, 25.3px);
+  --text-h3--line-height: 1.33;
+  --text-h3--font-weight: 700;
+  --text-body: clamp(17px, 1.025rem + 0.152vw, 18.6px);
+  --text-body--line-height: 1.65;
+  --text-body--font-weight: 400;
+  --text-small: 15.6px;
+  --text-small--line-height: 1.71;
+  --text-small--font-weight: 400;
+  --text-nav: 16px;
+  --text-nav--line-height: 1.5;
+  --text-nav--font-weight: 400;
+  --text-button: 15.6px;
+  --text-button--line-height: 1.71;
+  --text-button--font-weight: 700;
+
+  --radius-sm: 12px;
+  --radius-md: 16px;
+  --radius-lg: 41.7px;
+  --radius-xl: 68.9px;
+  --radius-full: 9999px;
+  --shadow-sm: 0 3.24px 3.24px rgba(0, 0, 0, 0.25);
+  --shadow-md: 0 2px 6px rgba(0, 0, 0, 0.04), 0 5px 18px rgba(0, 0, 0, 0.06), 0 24px 83px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 0 0 5px rgba(255, 255, 255, 0.4), 0 45.612px 86.879px rgba(0, 0, 0, 0.17), 0 13.751px 26.192px rgba(0, 0, 0, 0.11), 0 5.71104px 10.879px rgba(0, 0, 0, 0.09), 0 2.06592px 3.93504px rgba(0, 0, 0, 0.06);
+  --container-page: 1368px;
+  --spacing: 4px;
+}
+
+/* Example: <a class="inline-flex items-center rounded-full bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

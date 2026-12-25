@@ -1,0 +1,75 @@
+/* shadcn/ui theme of react.dev, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 1rem;
+  --background: #ffffff;
+  --foreground: #404756;
+  --card: #ffffff;
+  --card-foreground: #404756;
+  --popover: #ffffff;
+  --popover-foreground: #404756;
+  --primary: #087ea4;
+  --primary-foreground: #ffffff;
+  --secondary: #f7f8f8;
+  --secondary-foreground: #23272f;
+  --muted: #f7f8f8;
+  --muted-foreground: #5e687e;
+  --accent: #f7f8f8;
+  --accent-foreground: #404756;
+  --destructive: #d73a49;
+  --border: #ebebeb;
+  --input: #ebebeb;
+  --ring: #087ea4;
+  --chart-1: #087ea4;
+  --chart-2: #6f42c1;
+  --chart-3: #58c4dc;
+  --chart-4: #005cc5;
+  --chart-5: #d73a49;
+  --sidebar: #f7f8f8;
+  --sidebar-foreground: #404756;
+  --sidebar-primary: #087ea4;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #f0f0f1;
+  --sidebar-accent-foreground: #404756;
+  --sidebar-border: #ebebeb;
+  --sidebar-ring: #087ea4;
+}
+
+.dark {
+  --background: #23272f;
+  --foreground: #ebecf0;
+  --card: #16181d;
+  --card-foreground: #ebecf0;
+  --popover: #16181d;
+  --popover-foreground: #ebecf0;
+  --primary: #58c4dc;
+  --primary-foreground: #23272f;
+  --secondary: #16181d;
+  --secondary-foreground: #ebecf0;
+  --muted: #16181d;
+  --muted-foreground: #77b7d7;
+  --accent: #16181d;
+  --accent-foreground: #ebecf0;
+  --destructive: #f87171;
+  --border: #20242b;
+  --input: #20242b;
+  --ring: #58c4dc;
+  --chart-1: #58c4dc;
+  --chart-2: #86d9ca;
+  --chart-3: #977cdc;
+  --chart-4: #dfab5c;
+  --chart-5: #4b9db1;
+  --sidebar: #16181d;
+  --sidebar-foreground: #ebecf0;
+  --sidebar-primary: #58c4dc;
+  --sidebar-primary-foreground: #23272f;
+  --sidebar-accent: #33373e;
+  --sidebar-accent-foreground: #ebecf0;
+  --sidebar-border: #20242b;
+  --sidebar-ring: #58c4dc;
+}
+
+@theme inline {
+  --font-sans: "Optimistic Text", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Optimistic Display", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

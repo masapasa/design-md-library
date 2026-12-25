@@ -1,0 +1,92 @@
+/* Design tokens of zendesk.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+:root {
+  color-scheme: light;
+
+  --color-background: #ffffff;
+  --color-surface: #f3f3f3;
+  --color-inverse: #203524;
+  --color-text: #11110d;
+  --color-border: #e5e5e4;
+  --color-primary: #d1f470;
+  --color-on-primary: #11110d;
+  --color-accent-1: #70a32a;
+
+  --font-heading: "Vanilla Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "Vanilla Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(43px, 2.107rem + 2.381vw, 68px);
+  --text-h2: clamp(30px, 1.596rem + 1.143vw, 42px);
+  --text-h3: clamp(22px, 1.282rem + 0.381vw, 26px);
+  --text-h4: clamp(15px, 0.914rem + 0.095vw, 16px);
+  --text-body: clamp(15px, 0.914rem + 0.095vw, 16px);
+  --text-small: 14px;
+  --text-nav: 16px;
+  --text-button: 18px;
+
+  --radius-sm: 12px;
+  --radius-md: 16px;
+  --radius-lg: 40px;
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 10px;
+  --space-md: 16px;
+  --space-lg: 20px;
+  --space-xl: 30px;
+  --space-2xl: 40px;
+  --space-3xl: 88px;
+  --transition: 600ms cubic-bezier(0.7, 0, 0.3, 1);
+}
+
+/* The page in these tokens. Take what you need. */
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font: 400 var(--text-body)/1.45 var(--font-body);
+}
+h1 {
+  font: 500 var(--text-display)/1.05 var(--font-heading);
+  text-wrap: balance;
+}
+h2 {
+  font: 500 var(--text-h2)/1.15 var(--font-heading);
+  text-wrap: balance;
+}
+h3 {
+  font: 500 var(--text-h3)/1.25 var(--font-heading);
+  text-wrap: balance;
+}
+h4 {
+  font: 700 var(--text-h4)/1.45 var(--font-heading);
+  text-wrap: balance;
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 10px 20px;
+  border: 0;
+  border-radius: var(--radius-md);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font: 600 18px "Vanilla Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.card {
+  padding: 32px;
+  border: 0;
+  border-radius: var(--radius-lg);
+  background: #f5f5f2;
+}
+input,
+textarea,
+select {
+  min-height: 48px;
+  padding: 0 12px;
+  border: 1px solid #d5d5d2;
+  border-radius: 12px;
+  background: #ffffff;
+  color: #11110d;
+  font: inherit;
+}

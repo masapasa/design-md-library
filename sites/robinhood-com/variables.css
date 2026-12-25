@@ -1,0 +1,87 @@
+/* Design tokens of robinhood.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+:root {
+  color-scheme: light;
+
+  --color-background: #ccff00;
+  --color-inverse: #1c180d;
+  --color-text: #110e08;
+  --color-border: #ccff00;
+  --color-primary: #110e08;
+  --color-on-primary: #ccff00;
+
+  --font-heading: "Martina Plantijn", "Newsreader", Georgia, serif;
+  --font-body: "Phonic", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(60px, 2.589rem + 4.762vw, 110px);
+  --text-h2: clamp(40px, 2.221rem + 1.143vw, 52px);
+  --text-h3: clamp(28px, 1.471rem + 1.143vw, 40px);
+  --text-body: 16px;
+  --text-small: 12px;
+  --text-nav: 16px;
+  --text-button: 16px;
+
+  --radius-none: 0px;
+  --radius-full: 9999px;
+  --space-xs: 5px;
+  --space-sm: 8px;
+  --space-md: 10px;
+  --space-lg: 24px;
+  --space-xl: 30px;
+  --space-2xl: 50px;
+}
+
+/* The page in these tokens. Take what you need. */
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font: 400 var(--text-body)/1.5 var(--font-body);
+  letter-spacing: -0.016em;
+}
+h1 {
+  font: 400 var(--text-display)/1 var(--font-heading);
+  letter-spacing: -0.005em;
+  text-wrap: balance;
+}
+h2 {
+  font: 400 var(--text-h2)/1.19 var(--font-body);
+  letter-spacing: -0.029em;
+  text-wrap: balance;
+}
+h3 {
+  font: 400 var(--text-h3)/1.2 var(--font-body);
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0px 32px;
+  border: 1px solid #ccff00;
+  border-radius: var(--radius-full);
+  background: #ccff00;
+  color: #110e08;
+  font: 400 16px "Phonic", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.button-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0px 32px;
+  border: 1px solid #110e08;
+  border-radius: var(--radius-full);
+  background: #110e08;
+  color: #ffffff;
+  font: 400 16px "Phonic", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.card {
+  padding: 24px;
+  border: 1px solid #35322d;
+  border-radius: var(--radius-none);
+  background: var(--color-background);
+}

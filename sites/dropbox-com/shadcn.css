@@ -1,0 +1,41 @@
+/* shadcn/ui theme of dropbox.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.5rem;
+  --background: #ffffff;
+  --foreground: #1e1919;
+  --card: #f7f5f2;
+  --card-foreground: #1e1919;
+  --popover: #f7f5f2;
+  --popover-foreground: #1e1919;
+  --primary: #0061fe;
+  --primary-foreground: #f7f5f2;
+  --secondary: #f7f5f2;
+  --secondary-foreground: #1e1919;
+  --muted: #f7f5f2;
+  --muted-foreground: #716b61;
+  --accent: #f7f5f2;
+  --accent-foreground: #1e1919;
+  --destructive: #dc2626;
+  --border: #f7f5f2;
+  --input: #f7f5f2;
+  --ring: #0061fe;
+  --chart-1: #0061fe;
+  --chart-2: #dff29f;
+  --chart-3: #cd2f7b;
+  --chart-4: #4089fe;
+  --chart-5: #73a8fe;
+  --sidebar: #f7f5f2;
+  --sidebar-foreground: #1e1919;
+  --sidebar-primary: #0061fe;
+  --sidebar-primary-foreground: #f7f5f2;
+  --sidebar-accent: #ededed;
+  --sidebar-accent-foreground: #1e1919;
+  --sidebar-border: #f7f5f2;
+  --sidebar-ring: #0061fe;
+}
+
+@theme inline {
+  --font-sans: "Atlas Grotesk", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Sharp Grotesk", "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

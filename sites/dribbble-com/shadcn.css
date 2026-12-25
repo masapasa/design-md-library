@@ -1,0 +1,40 @@
+/* shadcn/ui theme of dribbble.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.625rem;
+  --background: #ffffff;
+  --foreground: #0d0c22;
+  --card: #ffffff;
+  --card-foreground: #0d0c22;
+  --popover: #ffffff;
+  --popover-foreground: #0d0c22;
+  --primary: #0d0c22;
+  --primary-foreground: #ffffff;
+  --secondary: #fcf3fb;
+  --secondary-foreground: #0d0c22;
+  --muted: #fcf3fb;
+  --muted-foreground: #524b63;
+  --accent: #fcf3fb;
+  --accent-foreground: #0d0c22;
+  --destructive: #dc2626;
+  --border: #e7e7e9;
+  --input: #e7e7e9;
+  --ring: #0d0c22;
+  --chart-1: #0d0c22;
+  --chart-2: #ea4c89;
+  --chart-3: #4a4959;
+  --chart-4: #7a7985;
+  --chart-5: #9e9ea7;
+  --sidebar: #fcf3fb;
+  --sidebar-foreground: #0d0c22;
+  --sidebar-primary: #0d0c22;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #ececed;
+  --sidebar-accent-foreground: #0d0c22;
+  --sidebar-border: #e7e7e9;
+  --sidebar-ring: #0d0c22;
+}
+
+@theme inline {
+  --font-sans: "Mona Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

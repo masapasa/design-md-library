@@ -1,0 +1,38 @@
+/* Tailwind CSS v4 theme of n26.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #003b39;
+  --color-inverse: #faf8f5;
+  --color-text: #ffffff;
+  --color-primary: #ffffff;
+  --color-on-primary: #1b1b1b;
+
+  --font-sans: "N26", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "N26 Extended", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(48px, 2.257rem + 3.048vw, 80px);
+  --text-display--line-height: 1.1;
+  --text-display--font-weight: 400;
+  --text-body: clamp(16px, 0.907rem + 0.381vw, 20px);
+  --text-body--line-height: 1.5;
+  --text-body--letter-spacing: 0.016em;
+  --text-body--font-weight: 400;
+  --text-small: 14px;
+  --text-small--line-height: 1.43;
+  --text-small--letter-spacing: 0.019em;
+  --text-small--font-weight: 500;
+  --text-nav: 16px;
+  --text-nav--line-height: 1.5;
+  --text-nav--letter-spacing: 0.019em;
+  --text-nav--font-weight: 400;
+  --text-button: 16px;
+  --text-button--line-height: 1.5;
+  --text-button--letter-spacing: 0.019em;
+  --text-button--font-weight: 500;
+
+  --radius-full: 9999px;
+  --spacing: 4px;
+}
+
+/* Example: <a class="inline-flex items-center rounded-full bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

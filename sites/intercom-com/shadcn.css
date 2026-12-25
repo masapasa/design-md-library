@@ -1,0 +1,41 @@
+/* shadcn/ui theme of intercom.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.25rem;
+  --background: #faf9f6;
+  --foreground: #111111;
+  --card: #faf9f6;
+  --card-foreground: #111111;
+  --popover: #faf9f6;
+  --popover-foreground: #111111;
+  --primary: #111111;
+  --primary-foreground: #ffffff;
+  --secondary: #ffffff;
+  --secondary-foreground: #111111;
+  --muted: #ffffff;
+  --muted-foreground: #414141;
+  --accent: #ffffff;
+  --accent-foreground: #111111;
+  --destructive: #dc2626;
+  --border: #e1e0dd;
+  --input: #e1e0dd;
+  --ring: #111111;
+  --chart-1: #111111;
+  --chart-2: #0007cb;
+  --chart-3: #165fc6;
+  --chart-4: #4b4b4a;
+  --chart-5: #7a7978;
+  --sidebar: #ffffff;
+  --sidebar-foreground: #111111;
+  --sidebar-primary: #111111;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #e7e6e4;
+  --sidebar-accent-foreground: #111111;
+  --sidebar-border: #e1e0dd;
+  --sidebar-ring: #111111;
+}
+
+@theme inline {
+  --font-sans: "Serrif", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Saans", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

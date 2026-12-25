@@ -1,0 +1,135 @@
+/* Design tokens of claude.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+:root {
+  color-scheme: light dark;
+
+  --color-background: #faf9f5;
+  --color-surface: #ffffff;
+  --color-inverse: #141413;
+  --color-text: #30302e;
+  --color-heading: #141413;
+  --color-muted: #5e5d59;
+  --color-border: #d1cfc5;
+  --color-primary: #141413;
+  --color-on-primary: #faf9f5;
+  --color-link: #5e5d59;
+
+  --font-heading: "Anthropic Serif", Georgia, serif;
+  --font-body: "Anthropic Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(51.2px, 3.089rem + 0.457vw, 56px);
+  --text-h2: clamp(35.1px, 1.801rem + 1.61vw, 52px);
+  --text-h3: clamp(23.6px, 1.28rem + 0.8vw, 32px);
+  --text-h4: clamp(16.2px, 0.947rem + 0.267vw, 19px);
+  --text-body: 17px;
+  --text-small: 12px;
+  --text-nav: 15px;
+  --text-button: 15px;
+
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 9.6px;
+  --radius-lg: 12px;
+  --radius-xl: 24px;
+  --shadow-sm: 0 4px 20px rgba(98, 158, 218, 0.16);
+  --shadow-md: 0 4px 24px rgba(0, 0, 0, 0.02), 0 4px 32px rgba(0, 0, 0, 0.02);
+  --space-2xs: 4px;
+  --space-xs: 6px;
+  --space-sm: 8px;
+  --space-md: 12px;
+  --space-lg: 16px;
+  --space-xl: 20px;
+  --space-2xl: 32px;
+  --space-3xl: 128px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-background: #141413;
+    --color-surface: #1f1e1d;
+    --color-text: #faf9f5;
+    --color-muted: #87867f;
+    --color-border: #30302e;
+    --color-primary: #faf9f5;
+    --color-on-primary: #141413;
+    --color-link: #87867f;
+  }
+}
+
+/* The page in these tokens. Take what you need. */
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font: 400 var(--text-body)/1.6 var(--font-body);
+}
+h1 {
+  color: var(--color-heading);
+  font: 400 var(--text-display)/1.15 var(--font-heading);
+  text-wrap: balance;
+}
+h2 {
+  color: var(--color-heading);
+  font: 500 var(--text-h2)/1.2 var(--font-heading);
+  text-wrap: balance;
+}
+h3 {
+  color: var(--color-heading);
+  font: 500 var(--text-h3)/1.1 var(--font-heading);
+  text-wrap: balance;
+}
+h4 {
+  color: var(--color-heading);
+  font: 500 var(--text-h4)/1.2 var(--font-heading);
+  text-wrap: balance;
+}
+a {
+  color: var(--color-link);
+}
+small {
+  color: var(--color-muted);
+  font: 400 var(--text-small)/1.6 var(--font-body);
+  letter-spacing: 0.01em;
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 36px;
+  padding: 8px 16px;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font: 500 15px "Anthropic Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.button-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 8px 20px;
+  border: 1px solid #d1cfc5;
+  border-radius: var(--radius-md);
+  background: transparent;
+  color: #141413;
+  font: 400 17px "Anthropic Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.card {
+  padding: 32px;
+  border: 1px solid #f0eee6;
+  border-radius: var(--radius-xl);
+  background: var(--color-surface);
+}
+input,
+textarea,
+select {
+  min-height: 46px;
+  padding: 0 12px;
+  border: 1px solid #3d3d3a;
+  border-radius: 12px;
+  background: #262624;
+  color: #faf9f5;
+  font: inherit;
+}

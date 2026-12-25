@@ -1,0 +1,41 @@
+/* shadcn/ui theme of todoist.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.938rem;
+  --background: #fefdfc;
+  --foreground: #25221e;
+  --card: #ffffff;
+  --card-foreground: #25221e;
+  --popover: #ffffff;
+  --popover-foreground: #25221e;
+  --primary: #e34432;
+  --primary-foreground: #ffffff;
+  --secondary: #ffffff;
+  --secondary-foreground: #25221e;
+  --muted: #f9f7f6;
+  --muted-foreground: #6f6d6a;
+  --accent: #f9f7f6;
+  --accent-foreground: #25221e;
+  --destructive: #e34432;
+  --border: #d7d5d4;
+  --input: #d7d5d4;
+  --ring: #e34432;
+  --chart-1: #e34432;
+  --chart-2: #297abc;
+  --chart-3: #ea7265;
+  --chart-4: #ef978d;
+  --chart-5: #f3b3ab;
+  --sidebar: #f9f7f6;
+  --sidebar-foreground: #25221e;
+  --sidebar-primary: #e34432;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #edebea;
+  --sidebar-accent-foreground: #25221e;
+  --sidebar-border: #d7d5d4;
+  --sidebar-ring: #e34432;
+}
+
+@theme inline {
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Graphik", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

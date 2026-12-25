@@ -1,0 +1,114 @@
+/* Design tokens of render.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+:root {
+  color-scheme: light dark;
+
+  --color-background: #ffffff;
+  --color-surface: #efefff;
+  --color-text: #0d0d0d;
+  --color-muted: #4d4d4d;
+  --color-border: #e6e6e6;
+  --color-primary: #0d0d0d;
+  --color-on-primary: #ffffff;
+  --color-link: #581ccb;
+  --color-accent-1: #6c35f5;
+  --color-accent-2: #0b7d55;
+  --color-accent-3: #5cffb8;
+  --color-accent-4: #009e7a;
+
+  --font-heading: "PP Neue Montreal", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "PP Neue Montreal", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(44px, 1.914rem + 3.429vw, 80px);
+  --text-h2: clamp(40px, 1.943rem + 2.286vw, 64px);
+  --text-h3: 20px;
+  --text-body: 18px;
+  --text-small: 16px;
+  --text-nav: 14px;
+  --text-button: 14px;
+
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --shadow-sm: 0 1px 1px rgba(0, 0, 0, 0.05), 0 10px 12px rgba(0, 0, 0, 0.22);
+  --shadow-md: 0 0 0 3px rgba(106, 50, 248, 0.14), 0 10px 24px -14px rgba(0, 0, 0, 0.22);
+  --shadow-lg: 0 10px 30px -16px rgba(0, 0, 0, 0.3);
+  --space-2xs: 4px;
+  --space-xs: 5px;
+  --space-sm: 8px;
+  --space-md: 12px;
+  --space-lg: 16px;
+  --space-xl: 21px;
+  --space-2xl: 32px;
+  --space-3xl: 48px;
+  --transition: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-background: #0d0d0d;
+    --color-surface: #141414;
+    --color-text: #ffffff;
+    --color-muted: #c7c7c7;
+    --color-border: #252525;
+    --color-primary: #ffffff;
+    --color-on-primary: #0d0d0d;
+    --color-link: #b3b1fa;
+  }
+}
+
+/* The page in these tokens. Take what you need. */
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font: 400 var(--text-body)/1.44 var(--font-body);
+  letter-spacing: 0.005em;
+}
+h1 {
+  font: 500 var(--text-display)/1 var(--font-heading);
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+h2 {
+  font: 500 var(--text-h2)/1.06 var(--font-heading);
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+h3 {
+  font: 500 var(--text-h3)/1.2 var(--font-heading);
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+a {
+  color: var(--color-link);
+}
+small {
+  color: var(--color-muted);
+  font: 400 var(--text-small)/1.5 var(--font-body);
+  letter-spacing: 0.01em;
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 36px;
+  padding: 0px 12px;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font: 500 14px "PP Neue Montreal", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.button-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 22px;
+  padding: 0px 6px;
+  border: 1px solid #581ccb;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: #581ccb;
+  font: 400 12px "PP Neue Montreal", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}

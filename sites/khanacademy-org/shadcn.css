@@ -1,0 +1,40 @@
+/* shadcn/ui theme of khanacademy.org, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.5rem;
+  --background: #ffffff;
+  --foreground: #151521;
+  --card: #ffffff;
+  --card-foreground: #151521;
+  --popover: #ffffff;
+  --popover-foreground: #151521;
+  --primary: #5753fa;
+  --primary-foreground: #ffffff;
+  --secondary: #ebf1fd;
+  --secondary-foreground: #5753fa;
+  --muted: #ebf1fd;
+  --muted-foreground: #4a4c53;
+  --accent: #ebf1fd;
+  --accent-foreground: #151521;
+  --destructive: #dc2626;
+  --border: #cbcbcd;
+  --input: #cbcbcd;
+  --ring: #5753fa;
+  --chart-1: #5753fa;
+  --chart-2: #252368;
+  --chart-3: #a9dafd;
+  --chart-4: #fcc539;
+  --chart-5: #72bb82;
+  --sidebar: #ebf1fd;
+  --sidebar-foreground: #151521;
+  --sidebar-primary: #5753fa;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #ececed;
+  --sidebar-accent-foreground: #151521;
+  --sidebar-border: #cbcbcd;
+  --sidebar-ring: #5753fa;
+}
+
+@theme inline {
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

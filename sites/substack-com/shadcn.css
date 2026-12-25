@@ -1,0 +1,75 @@
+/* shadcn/ui theme of substack.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.5rem;
+  --background: #ffffff;
+  --foreground: #363737;
+  --card: #f5f5f5;
+  --card-foreground: #363737;
+  --popover: #f5f5f5;
+  --popover-foreground: #363737;
+  --primary: #ff6719;
+  --primary-foreground: #ffffff;
+  --secondary: #f5f5f5;
+  --secondary-foreground: #777777;
+  --muted: #f5f5f5;
+  --muted-foreground: #777777;
+  --accent: #f5f5f5;
+  --accent-foreground: #363737;
+  --destructive: #dc2626;
+  --border: #ebebeb;
+  --input: #ebebeb;
+  --ring: #ff6719;
+  --chart-1: #ff6719;
+  --chart-2: #ff8d53;
+  --chart-3: #ffab81;
+  --chart-4: #ffc2a3;
+  --chart-5: #ffd9c6;
+  --sidebar: #f5f5f5;
+  --sidebar-foreground: #363737;
+  --sidebar-primary: #ff6719;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #efefef;
+  --sidebar-accent-foreground: #363737;
+  --sidebar-border: #ebebeb;
+  --sidebar-ring: #ff6719;
+}
+
+.dark {
+  --background: #161718;
+  --foreground: #eeeeee;
+  --card: #212223;
+  --card-foreground: #eeeeee;
+  --popover: #212223;
+  --popover-foreground: #eeeeee;
+  --primary: #ff6719;
+  --primary-foreground: #ffffff;
+  --secondary: #212223;
+  --secondary-foreground: #eeeeee;
+  --muted: #212223;
+  --muted-foreground: #777777;
+  --accent: #212223;
+  --accent-foreground: #eeeeee;
+  --destructive: #f87171;
+  --border: #2c2d2e;
+  --input: #2c2d2e;
+  --ring: #ff6719;
+  --chart-1: #ff6719;
+  --chart-2: #c55319;
+  --chart-3: #964319;
+  --chart-4: #733718;
+  --chart-5: #502b18;
+  --sidebar: #212223;
+  --sidebar-foreground: #eeeeee;
+  --sidebar-primary: #ff6719;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #272829;
+  --sidebar-accent-foreground: #eeeeee;
+  --sidebar-border: #2c2d2e;
+  --sidebar-ring: #ff6719;
+}
+
+@theme inline {
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-heading: "Cahuenga", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

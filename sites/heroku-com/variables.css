@@ -1,0 +1,84 @@
+/* Design tokens of heroku.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+:root {
+  color-scheme: light;
+
+  --color-background: #ffffff;
+  --color-surface: #f9f9fb;
+  --color-text: #181818;
+  --color-muted: #333d47;
+  --color-border: #dddddd;
+  --color-primary: #0176d3;
+  --color-on-primary: #ffffff;
+  --color-accent-1: #300b60;
+  --color-accent-2: #5a1ba9;
+  --color-primary-hover: #0b5cab;
+
+  --font-heading: "ITC Avant Garde", "Poppins", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "Salesforce Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-code: "Menlo", ui-monospace, Menlo, Consolas, monospace;
+
+  --text-display: clamp(30px, 1.643rem + 0.952vw, 40px);
+  --text-h2: clamp(24px, 1.314rem + 0.762vw, 32px);
+  --text-h3: 24px;
+  --text-h4: 16px;
+  --text-body: 16px;
+  --text-small: 15px;
+  --text-nav: 14px;
+  --text-button: 16px;
+  --text-code: 16px;
+
+  --radius-md: 4px;
+  --radius-full: 9999px;
+  --shadow-md: 0 10px 15px rgba(0, 0, 0, 0.1), 0 4px 6px rgba(0, 0, 0, 0.05);
+  --space-xs: 10px;
+  --space-sm: 15px;
+  --space-md: 20px;
+  --space-lg: 30px;
+  --space-xl: 50px;
+  --space-2xl: 75px;
+}
+
+/* The page in these tokens. Take what you need. */
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font: 400 var(--text-body)/1.6 var(--font-body);
+}
+h1 {
+  font: 600 var(--text-display)/1.2 var(--font-heading);
+  text-wrap: balance;
+}
+h2 {
+  font: 600 var(--text-h2)/1.25 var(--font-heading);
+  text-wrap: balance;
+}
+h3 {
+  font: 600 var(--text-h3)/1.33 var(--font-heading);
+  text-wrap: balance;
+}
+h4 {
+  font: 600 var(--text-h4)/1.5 var(--font-heading);
+  letter-spacing: 0.005em;
+  text-wrap: balance;
+}
+small {
+  color: var(--color-muted);
+  font: 400 var(--text-small)/1.33 var(--font-body);
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  padding: 12px 32px;
+  border: 2px solid #0176d3;
+  border-radius: var(--radius-md);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font: 700 16px "Salesforce Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.button:hover {
+  background: var(--color-primary-hover);
+}

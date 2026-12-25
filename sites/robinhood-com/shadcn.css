@@ -1,0 +1,41 @@
+/* shadcn/ui theme of robinhood.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0rem;
+  --background: #ccff00;
+  --foreground: #110e08;
+  --card: #ccff00;
+  --card-foreground: #110e08;
+  --popover: #ccff00;
+  --popover-foreground: #110e08;
+  --primary: #110e08;
+  --primary-foreground: #ccff00;
+  --secondary: #110e08;
+  --secondary-foreground: #ffffff;
+  --muted: #c5f500;
+  --muted-foreground: #526205;
+  --accent: #c5f500;
+  --accent-foreground: #110e08;
+  --destructive: #dc2626;
+  --border: #ccff00;
+  --input: #ccff00;
+  --ring: #110e08;
+  --chart-1: #110e08;
+  --chart-2: #404a06;
+  --chart-3: #657a04;
+  --chart-4: #819f03;
+  --chart-5: #9dc302;
+  --sidebar: #c5f500;
+  --sidebar-foreground: #110e08;
+  --sidebar-primary: #110e08;
+  --sidebar-primary-foreground: #ccff00;
+  --sidebar-accent: #bdec01;
+  --sidebar-accent-foreground: #110e08;
+  --sidebar-border: #ccff00;
+  --sidebar-ring: #110e08;
+}
+
+@theme inline {
+  --font-sans: "Phonic", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Martina Plantijn", "Newsreader", Georgia, serif;
+}

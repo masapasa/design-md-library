@@ -1,0 +1,70 @@
+/* Tailwind CSS v4 theme of docker.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #fffdfa;
+  --color-surface: #f5f2ee;
+  --color-inverse: #1d1d1d;
+  --color-text: #101010;
+  --color-muted: #3f4348;
+  --color-border: #eceae7;
+  --color-primary: #475bff;
+  --color-on-primary: #ffffff;
+  --color-accent-1: #6172ff;
+  --color-primary-hover: #3649e7;
+
+  --font-sans: "GT Standard", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "GT Planar", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(36px, 1.414rem + 3.429vw, 72px);
+  --text-display--line-height: 1.04;
+  --text-display--letter-spacing: -0.03em;
+  --text-display--font-weight: 400;
+  --text-h2: clamp(32px, 1.54rem + 1.886vw, 51.8px);
+  --text-h2--line-height: 1.1;
+  --text-h2--letter-spacing: -0.03em;
+  --text-h2--font-weight: 400;
+  --text-h3: 24px;
+  --text-h3--line-height: 1.2;
+  --text-h3--letter-spacing: -0.02em;
+  --text-h3--font-weight: 400;
+  --text-body: 17px;
+  --text-body--line-height: 1.7;
+  --text-body--font-weight: 400;
+  --text-small: 14px;
+  --text-small--line-height: 1.5;
+  --text-small--font-weight: 400;
+  --text-nav: 14px;
+  --text-nav--line-height: 1;
+  --text-nav--font-weight: 400;
+  --text-button: 14px;
+  --text-button--line-height: 1;
+  --text-button--font-weight: 400;
+
+  --radius-sm: 3px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+  --radius-full: 9999px;
+  --shadow-sm: 0 4px 16px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 10px 28px -18px rgba(15, 15, 15, 0.18);
+  --shadow-lg: 0 12.9781px 32.4453px -9.73359px rgba(16, 16, 16, 0.8);
+  --spacing: 4px;
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer theme {
+  .dark {
+    --color-background: #101010;
+    --color-surface: #1d1d1d;
+    --color-text: #fffdfa;
+    --color-muted: #babec4;
+    --color-border: #666564;
+    --color-primary: #475bff;
+    --color-on-primary: #ffffff;
+    --color-link: #adb6ff;
+  }
+}
+
+/* Example: <a class="inline-flex items-center rounded-sm bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

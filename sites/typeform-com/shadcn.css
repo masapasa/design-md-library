@@ -1,0 +1,75 @@
+/* shadcn/ui theme of typeform.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.75rem;
+  --background: #faf9fb;
+  --foreground: #2a222b;
+  --card: #eeecee;
+  --card-foreground: #2a222b;
+  --popover: #eeecee;
+  --popover-foreground: #2a222b;
+  --primary: #2a222b;
+  --primary-foreground: #faf9fb;
+  --secondary: #ffffff;
+  --secondary-foreground: #2a222b;
+  --muted: #ffffff;
+  --muted-foreground: #736d74;
+  --accent: #ffffff;
+  --accent-foreground: #2a222b;
+  --destructive: #dc2626;
+  --border: #e1dfe2;
+  --input: #e1dfe2;
+  --ring: #2a222b;
+  --chart-1: #2a222b;
+  --chart-2: #a25fba;
+  --chart-3: #5e585f;
+  --chart-4: #888389;
+  --chart-5: #a7a3a8;
+  --sidebar: #ffffff;
+  --sidebar-foreground: #2a222b;
+  --sidebar-primary: #2a222b;
+  --sidebar-primary-foreground: #faf9fb;
+  --sidebar-accent: #e9e8ea;
+  --sidebar-accent-foreground: #2a222b;
+  --sidebar-border: #e1dfe2;
+  --sidebar-ring: #2a222b;
+}
+
+.dark {
+  --background: #2a222b;
+  --foreground: #faf9fb;
+  --card: #3e3040;
+  --card-foreground: #faf9fb;
+  --popover: #3e3040;
+  --popover-foreground: #faf9fb;
+  --primary: #faf9fb;
+  --primary-foreground: #2a222b;
+  --secondary: #3e3040;
+  --secondary-foreground: #faf9fb;
+  --muted: #3e3040;
+  --muted-foreground: #eccffa;
+  --accent: #3e3040;
+  --accent-foreground: #faf9fb;
+  --destructive: #f87171;
+  --border: #564b58;
+  --input: #564b58;
+  --ring: #faf9fb;
+  --chart-1: #faf9fb;
+  --chart-2: #a25fba;
+  --chart-3: #c6c3c7;
+  --chart-4: #9c989d;
+  --chart-5: #7d787e;
+  --sidebar: #3e3040;
+  --sidebar-foreground: #faf9fb;
+  --sidebar-primary: #faf9fb;
+  --sidebar-primary-foreground: #2a222b;
+  --sidebar-accent: #3b333c;
+  --sidebar-accent-foreground: #faf9fb;
+  --sidebar-border: #564b58;
+  --sidebar-ring: #faf9fb;
+}
+
+@theme inline {
+  --font-sans: "TWK Lausanne", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Tobias", "Newsreader", Georgia, serif;
+}

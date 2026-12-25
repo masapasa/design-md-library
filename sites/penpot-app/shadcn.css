@@ -1,0 +1,40 @@
+/* shadcn/ui theme of penpot.app, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.5rem;
+  --background: #f5f8fb;
+  --foreground: #151035;
+  --card: #f5f8fb;
+  --card-foreground: #151035;
+  --popover: #f5f8fb;
+  --popover-foreground: #151035;
+  --primary: #14ceca;
+  --primary-foreground: #151035;
+  --secondary: #eceff3;
+  --secondary-foreground: #151035;
+  --muted: #eceff3;
+  --muted-foreground: #6b7280;
+  --accent: #eceff3;
+  --accent-foreground: #151035;
+  --destructive: #dc2626;
+  --border: #d1d5db;
+  --input: #d1d5db;
+  --ring: #14ceca;
+  --chart-1: #14ceca;
+  --chart-2: #4cd9d6;
+  --chart-3: #79e1e0;
+  --chart-4: #9be7e7;
+  --chart-5: #bdeeef;
+  --sidebar: #eceff3;
+  --sidebar-foreground: #151035;
+  --sidebar-primary: #14ceca;
+  --sidebar-primary-foreground: #151035;
+  --sidebar-accent: #e3e5eb;
+  --sidebar-accent-foreground: #151035;
+  --sidebar-border: #d1d5db;
+  --sidebar-ring: #14ceca;
+}
+
+@theme inline {
+  --font-sans: "Work Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

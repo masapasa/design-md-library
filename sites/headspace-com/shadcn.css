@@ -1,0 +1,40 @@
+/* shadcn/ui theme of headspace.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 1rem;
+  --background: #ffffff;
+  --foreground: #2d2c2b;
+  --card: #f9f4f2;
+  --card-foreground: #2d2c2b;
+  --popover: #f9f4f2;
+  --popover-foreground: #2d2c2b;
+  --primary: #2d2c2b;
+  --primary-foreground: #ffffff;
+  --secondary: #0061ef;
+  --secondary-foreground: #ffffff;
+  --muted: #f9f4f2;
+  --muted-foreground: #44423f;
+  --accent: #f9f4f2;
+  --accent-foreground: #2d2c2b;
+  --destructive: #dc2626;
+  --border: #e2ded9;
+  --input: #d2d5de;
+  --ring: #2d2c2b;
+  --chart-1: #2d2c2b;
+  --chart-2: #ffce00;
+  --chart-3: #0061ef;
+  --chart-4: #ffa1cc;
+  --chart-5: #626160;
+  --sidebar: #f9f4f2;
+  --sidebar-foreground: #2d2c2b;
+  --sidebar-primary: #2d2c2b;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #eeeeee;
+  --sidebar-accent-foreground: #2d2c2b;
+  --sidebar-border: #e2ded9;
+  --sidebar-ring: #2d2c2b;
+}
+
+@theme inline {
+  --font-sans: "Apercu", "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

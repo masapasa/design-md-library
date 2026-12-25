@@ -1,0 +1,41 @@
+/* shadcn/ui theme of wise.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0rem;
+  --background: #ffffff;
+  --foreground: #163300;
+  --card: #ffffff;
+  --card-foreground: #163300;
+  --popover: #ffffff;
+  --popover-foreground: #163300;
+  --primary: #163300;
+  --primary-foreground: #9fe870;
+  --secondary: #9fe870;
+  --secondary-foreground: #163300;
+  --muted: #f1f1ee;
+  --muted-foreground: #454745;
+  --accent: #f1f1ee;
+  --accent-foreground: #163300;
+  --destructive: #cf2929;
+  --border: #e2e2e2;
+  --input: #868685;
+  --ring: #163300;
+  --chart-1: #163300;
+  --chart-2: #9fe870;
+  --chart-3: #cf2929;
+  --chart-4: #054d28;
+  --chart-5: #506640;
+  --sidebar: #f1f1ee;
+  --sidebar-foreground: #163300;
+  --sidebar-primary: #163300;
+  --sidebar-primary-foreground: #9fe870;
+  --sidebar-accent: #ecefeb;
+  --sidebar-accent-foreground: #163300;
+  --sidebar-border: #e2e2e2;
+  --sidebar-ring: #163300;
+}
+
+@theme inline {
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Wise Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

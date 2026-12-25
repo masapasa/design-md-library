@@ -1,0 +1,40 @@
+/* shadcn/ui theme of duolingo.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.75rem;
+  --background: #ffffff;
+  --foreground: #777777;
+  --card: #ffffff;
+  --card-foreground: #777777;
+  --popover: #ffffff;
+  --popover-foreground: #777777;
+  --primary: #58cc02;
+  --primary-foreground: #ffffff;
+  --secondary: #ffffff;
+  --secondary-foreground: #4b4b4b;
+  --muted: #fafafa;
+  --muted-foreground: #afafaf;
+  --accent: #fafafa;
+  --accent-foreground: #777777;
+  --destructive: #dc2626;
+  --border: #e5e5e5;
+  --input: #e5e5e5;
+  --ring: #58cc02;
+  --chart-1: #58cc02;
+  --chart-2: #a5ed6e;
+  --chart-3: #100f3e;
+  --chart-4: #1cb0f6;
+  --chart-5: #d7ffb8;
+  --sidebar: #fafafa;
+  --sidebar-foreground: #777777;
+  --sidebar-primary: #58cc02;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #f4f4f4;
+  --sidebar-accent-foreground: #777777;
+  --sidebar-border: #e5e5e5;
+  --sidebar-ring: #58cc02;
+}
+
+@theme inline {
+  --font-sans: "Duolingo Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

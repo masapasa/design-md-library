@@ -1,0 +1,75 @@
+/* shadcn/ui theme of zed.dev, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.25rem;
+  --background: #f5f5f3;
+  --foreground: #242529;
+  --card: #fbfbfa;
+  --card-foreground: #242529;
+  --popover: #fbfbfa;
+  --popover-foreground: #242529;
+  --primary: #1348dc;
+  --primary-foreground: #ffffff;
+  --secondary: #e5ecf4;
+  --secondary-foreground: #1c398e;
+  --muted: #fafaf9;
+  --muted-foreground: #393b43;
+  --accent: #fafaf9;
+  --accent-foreground: #242529;
+  --destructive: #dc2626;
+  --border: #cbcdd3;
+  --input: #c9c9ca;
+  --ring: #1348dc;
+  --chart-1: #1348dc;
+  --chart-2: #3882b7;
+  --chart-3: #5b79e3;
+  --chart-4: #a449ab;
+  --chart-5: #d3604f;
+  --sidebar: #fafaf9;
+  --sidebar-foreground: #242529;
+  --sidebar-primary: #1348dc;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #e4e4e3;
+  --sidebar-accent-foreground: #242529;
+  --sidebar-border: #cbcdd3;
+  --sidebar-ring: #1348dc;
+}
+
+.dark {
+  --background: #101115;
+  --foreground: #dee0e2;
+  --card: #131519;
+  --card-foreground: #dee0e2;
+  --popover: #131519;
+  --popover-foreground: #dee0e2;
+  --primary: #8ec5ff;
+  --primary-foreground: #111111;
+  --secondary: #131519;
+  --secondary-foreground: #dee0e2;
+  --muted: #131519;
+  --muted-foreground: #a8abb5;
+  --accent: #131519;
+  --accent-foreground: #dee0e2;
+  --destructive: #f87171;
+  --border: #1b1d21;
+  --input: #1b1d21;
+  --ring: #8ec5ff;
+  --chart-1: #8ec5ff;
+  --chart-2: #6eb4bf;
+  --chart-3: #b477cf;
+  --chart-4: #d07277;
+  --chart-5: #6f98c5;
+  --sidebar: #131519;
+  --sidebar-foreground: #dee0e2;
+  --sidebar-primary: #8ec5ff;
+  --sidebar-primary-foreground: #111111;
+  --sidebar-accent: #202225;
+  --sidebar-accent-foreground: #dee0e2;
+  --sidebar-border: #1b1d21;
+  --sidebar-ring: #8ec5ff;
+}
+
+@theme inline {
+  --font-sans: "Writer", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "IBM Plex Serif", Georgia, serif;
+}

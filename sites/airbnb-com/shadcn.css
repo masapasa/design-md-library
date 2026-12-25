@@ -1,0 +1,40 @@
+/* shadcn/ui theme of airbnb.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 1.25rem;
+  --background: #ffffff;
+  --foreground: #222222;
+  --card: #dddddd;
+  --card-foreground: #222222;
+  --popover: #dddddd;
+  --popover-foreground: #222222;
+  --primary: #da1249;
+  --primary-foreground: #ffffff;
+  --secondary: #f8f8f8;
+  --secondary-foreground: #222222;
+  --muted: #f8f8f8;
+  --muted-foreground: #6c6c6c;
+  --accent: #f8f8f8;
+  --accent-foreground: #222222;
+  --destructive: #da1249;
+  --border: #dddddd;
+  --input: #dddddd;
+  --ring: #da1249;
+  --chart-1: #da1249;
+  --chart-2: #e34d77;
+  --chart-3: #eb7d9b;
+  --chart-4: #f0a0b6;
+  --chart-5: #f6c4d2;
+  --sidebar: #f8f8f8;
+  --sidebar-foreground: #222222;
+  --sidebar-primary: #da1249;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #ededed;
+  --sidebar-accent-foreground: #222222;
+  --sidebar-border: #dddddd;
+  --sidebar-ring: #da1249;
+}
+
+@theme inline {
+  --font-sans: "Airbnb Cereal", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

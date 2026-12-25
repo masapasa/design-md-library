@@ -1,0 +1,108 @@
+/* Design tokens of cohere.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+:root {
+  color-scheme: light;
+
+  --color-background: #ffffff;
+  --color-surface: #f0eee9;
+  --color-inverse: #17171c;
+  --color-text: #17171c;
+  --color-heading: #212121;
+  --color-muted: #73738a;
+  --color-border: #e5e7eb;
+  --color-primary: #17171c;
+  --color-on-primary: #ffffff;
+
+  --font-heading: "Cohere Text", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "Unica77", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(60px, 2.914rem + 3.429vw, 96px);
+  --text-h2: clamp(28px, 1.007rem + 3.048vw, 60px);
+  --text-h3: clamp(20px, 0.6rem + 2.667vw, 48px);
+  --text-h4: 32px;
+  --text-body: clamp(16px, 0.954rem + 0.19vw, 18px);
+  --text-small: 14px;
+  --text-nav: 14px;
+  --text-button: 14px;
+
+  --radius-sm: 8px;
+  --radius-md: 20px;
+  --radius-lg: 22px;
+  --radius-full: 9999px;
+  --space-2xs: 4px;
+  --space-xs: 6px;
+  --space-sm: 8px;
+  --space-md: 10px;
+  --space-lg: 16px;
+  --space-xl: 20px;
+  --space-2xl: 32px;
+  --space-3xl: 40px;
+  --transition: 300ms ease;
+}
+
+/* The page in these tokens. Take what you need. */
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font: 400 var(--text-body)/1.4 var(--font-body);
+}
+h1 {
+  color: var(--color-heading);
+  font: 400 var(--text-display)/1 var(--font-heading);
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+h2 {
+  color: var(--color-heading);
+  font: 400 var(--text-h2)/1 var(--font-heading);
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+h3 {
+  color: var(--color-heading);
+  font: 400 var(--text-h3)/1.2 var(--font-body);
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+h4 {
+  color: var(--color-heading);
+  font: 400 var(--text-h4)/1.2 var(--font-body);
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+small {
+  color: var(--color-muted);
+  font: 400 var(--text-small)/1.4 var(--font-body);
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 36px;
+  padding: 0px 16px;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font: 400 14px "Unica77", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.button-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 51px;
+  padding: 12px 24px;
+  border: 1px solid #17171c;
+  border-radius: var(--radius-full);
+  background: transparent;
+  color: #17171c;
+  font: 400 18px "Unica77", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.card {
+  padding: 16px;
+  border: 0;
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+}

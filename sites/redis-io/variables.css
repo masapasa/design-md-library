@@ -1,0 +1,110 @@
+/* Design tokens of redis.io, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+:root {
+  color-scheme: dark;
+
+  --color-background: #091a23;
+  --color-surface: #0d212c;
+  --color-text: #ffffff;
+  --color-muted: #b9c2c6;
+  --color-border: #163341;
+  --color-primary: #ff4438;
+  --color-on-primary: #111111;
+  --color-accent-1: #dcff1e;
+  --color-primary-hover: #8a221c;
+
+  --font-heading: "Primary", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-code: "Space Mono", ui-monospace, Menlo, Consolas, monospace;
+
+  --text-display: clamp(64px, 3.164rem + 3.429vw, 100px);
+  --text-h2: clamp(24px, 1.314rem + 0.762vw, 32px);
+  --text-h3: 20px;
+  --text-body: 16px;
+  --text-small: 14px;
+  --text-nav: 14px;
+  --text-button: 14px;
+  --text-code: 12px;
+
+  --radius-sm: 4px;
+  --radius-md: 5px;
+  --radius-lg: 10px;
+  --radius-full: 9999px;
+  --space-xs: 8px;
+  --space-sm: 10px;
+  --space-md: 15px;
+  --space-lg: 20px;
+  --space-xl: 28px;
+  --space-2xl: 72px;
+}
+
+/* The page in these tokens. Take what you need. */
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font: 400 var(--text-body)/1.5 var(--font-body);
+}
+h1 {
+  font: 700 var(--text-display)/0.9 var(--font-heading);
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+h2 {
+  font: 500 var(--text-h2)/1.2 var(--font-body);
+  text-wrap: balance;
+}
+h3 {
+  font: 500 var(--text-h3)/1.5 var(--font-body);
+  text-wrap: balance;
+}
+small {
+  color: var(--color-muted);
+  font: 400 var(--text-small)/1.5 var(--font-body);
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 47px;
+  padding: 12px 40px;
+  border: 1px solid #ff4438;
+  border-radius: var(--radius-md);
+  background: #351d22;
+  color: #ffffff;
+  font: 400 14px "Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.button:hover {
+  background: var(--color-primary-hover);
+}
+.button-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 47px;
+  padding: 12px 40px;
+  border: 1px solid #2d4754;
+  border-radius: var(--radius-md);
+  background: #163341;
+  color: #ffffff;
+  font: 400 14px "Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.card {
+  padding: 32px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+}
+input,
+textarea,
+select {
+  min-height: 30px;
+  padding: 0 0px;
+  border: 0;
+  border-radius: 5px;
+  background: #0d212c;
+  color: #d9d9d9;
+  font: inherit;
+}

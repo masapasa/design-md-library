@@ -1,0 +1,41 @@
+/* shadcn/ui theme of grammarly.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.375rem;
+  --background: #ffffff;
+  --foreground: #1f243c;
+  --card: #ffffff;
+  --card-foreground: #1f243c;
+  --popover: #ffffff;
+  --popover-foreground: #1f243c;
+  --primary: #027e6f;
+  --primary-foreground: #ffffff;
+  --secondary: #1c1c1c;
+  --secondary-foreground: #f5f5f5;
+  --muted: #f6f6f7;
+  --muted-foreground: #545454;
+  --accent: #f6f6f7;
+  --accent-foreground: #1f243c;
+  --destructive: #dc2626;
+  --border: #d9d9d9;
+  --input: #d9d9d9;
+  --ring: #027e6f;
+  --chart-1: #027e6f;
+  --chart-2: #419e93;
+  --chart-3: #74b8b0;
+  --chart-4: #9acbc5;
+  --chart-5: #c0dfdb;
+  --sidebar: #f6f6f7;
+  --sidebar-foreground: #1f243c;
+  --sidebar-primary: #027e6f;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #ededef;
+  --sidebar-accent-foreground: #1f243c;
+  --sidebar-border: #d9d9d9;
+  --sidebar-ring: #027e6f;
+}
+
+@theme inline {
+  --font-sans: "Glyph", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Matter", "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

@@ -1,0 +1,98 @@
+/* Design tokens of mistral.ai, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+:root {
+  color-scheme: light dark;
+
+  --color-background: #fbfbf8;
+  --color-surface: #f5f4ef;
+  --color-inverse: #151524;
+  --color-text: #18181b;
+  --color-muted: #71717b;
+  --color-border: #e4e3de;
+  --color-primary: #09090b;
+  --color-on-primary: #ffffff;
+  --color-accent-1: #c4001d;
+  --color-accent-2: #ff8204;
+  --color-accent-3: #ff5229;
+  --color-accent-4: #ffaf01;
+
+  --font-heading: "ALT Mistral", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(40px, 1.2rem + 5.333vw, 96px);
+  --text-h2: clamp(28px, 1.379rem + 1.524vw, 44px);
+  --text-h3: clamp(24px, 1.314rem + 0.762vw, 32px);
+  --text-body: 16px;
+  --text-small: 14px;
+  --text-nav: 16px;
+  --text-button: 16px;
+
+  --radius-none: 0px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-full: 9999px;
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 12px;
+  --space-lg: 16px;
+  --space-xl: 24px;
+  --space-2xl: 40px;
+  --space-3xl: 128px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-background: #101013;
+    --color-surface: #1a1a1e;
+    --color-text: #fafaf4;
+    --color-muted: #a1a1aa;
+    --color-border: #27272b;
+    --color-primary: #f1f1f3;
+    --color-on-primary: #1a1a1e;
+  }
+}
+
+/* The page in these tokens. Take what you need. */
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font: 400 var(--text-body)/1.5 var(--font-body);
+}
+h1 {
+  font: 500 var(--text-display)/1 var(--font-heading);
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+h2 {
+  font: 500 var(--text-h2)/1.18 var(--font-heading);
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+h3 {
+  font: 500 var(--text-h3)/1.25 var(--font-heading);
+  text-wrap: balance;
+}
+small {
+  color: var(--color-muted);
+  font: 500 var(--text-small)/1.43 var(--font-body);
+  letter-spacing: 0.02em;
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0px 16px;
+  border: 0;
+  border-radius: var(--radius-none);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font: 500 16px "ALT Mistral", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.card {
+  padding: 24px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-none);
+  background: var(--color-background);
+}

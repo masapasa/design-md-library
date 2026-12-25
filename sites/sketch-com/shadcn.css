@@ -1,0 +1,41 @@
+/* shadcn/ui theme of sketch.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 1.25rem;
+  --background: #f5f5f5;
+  --foreground: #212123;
+  --card: #ffffff;
+  --card-foreground: #212123;
+  --popover: #ffffff;
+  --popover-foreground: #212123;
+  --primary: #151515;
+  --primary-foreground: #ffffff;
+  --secondary: #ffffff;
+  --secondary-foreground: #212123;
+  --muted: #ffffff;
+  --muted-foreground: #5c5c5c;
+  --accent: #ffffff;
+  --accent-foreground: #212123;
+  --destructive: #dc2626;
+  --border: #e6e6e6;
+  --input: #e6e6e6;
+  --ring: #151515;
+  --chart-1: #151515;
+  --chart-2: #4d4d4d;
+  --chart-3: #7a7a7a;
+  --chart-4: #9b9b9b;
+  --chart-5: #bdbdbd;
+  --sidebar: #ffffff;
+  --sidebar-foreground: #212123;
+  --sidebar-primary: #151515;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #e4e4e4;
+  --sidebar-accent-foreground: #212123;
+  --sidebar-border: #e6e6e6;
+  --sidebar-ring: #151515;
+}
+
+@theme inline {
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Reckless", "Newsreader", Georgia, serif;
+}

@@ -1,0 +1,41 @@
+/* shadcn/ui theme of Wix, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.625rem;
+  --background: #ffffff;
+  --foreground: #000000;
+  --card: #ffffff;
+  --card-foreground: #000000;
+  --popover: #ffffff;
+  --popover-foreground: #000000;
+  --primary: #000000;
+  --primary-foreground: #ffffff;
+  --secondary: #166aea;
+  --secondary-foreground: #ffffff;
+  --muted: #f5f5f5;
+  --muted-foreground: #595959;
+  --accent: #f5f5f5;
+  --accent-foreground: #000000;
+  --destructive: #dc2626;
+  --border: #eaeaea;
+  --input: #eaeaea;
+  --ring: #000000;
+  --chart-1: #000000;
+  --chart-2: #9feaff;
+  --chart-3: #1e56c3;
+  --chart-4: #404040;
+  --chart-5: #737373;
+  --sidebar: #f5f5f5;
+  --sidebar-foreground: #000000;
+  --sidebar-primary: #000000;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #ebebeb;
+  --sidebar-accent-foreground: #000000;
+  --sidebar-border: #eaeaea;
+  --sidebar-ring: #000000;
+}
+
+@theme inline {
+  --font-sans: "Wix Madefor Text", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Wix Madefor Display", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

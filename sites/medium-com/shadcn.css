@@ -1,0 +1,75 @@
+/* shadcn/ui theme of medium.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.625rem;
+  --background: #f7f4ed;
+  --foreground: #242424;
+  --card: #f7f4ed;
+  --card-foreground: #242424;
+  --popover: #f7f4ed;
+  --popover-foreground: #242424;
+  --primary: #191919;
+  --primary-foreground: #ffffff;
+  --secondary: #efece5;
+  --secondary-foreground: #242424;
+  --muted: #efece5;
+  --muted-foreground: #6b6b6b;
+  --accent: #efece5;
+  --accent-foreground: #242424;
+  --destructive: #dc2626;
+  --border: #dedbd5;
+  --input: #dedbd5;
+  --ring: #191919;
+  --chart-1: #191919;
+  --chart-2: #51504e;
+  --chart-3: #7d7c78;
+  --chart-4: #9e9c98;
+  --chart-5: #c0bdb8;
+  --sidebar: #efece5;
+  --sidebar-foreground: #242424;
+  --sidebar-primary: #191919;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #e6e3dd;
+  --sidebar-accent-foreground: #242424;
+  --sidebar-border: #dedbd5;
+  --sidebar-ring: #191919;
+}
+
+.dark {
+  --background: #121212;
+  --foreground: #e5e5e5;
+  --card: #1a1a1a;
+  --card-foreground: #e5e5e5;
+  --popover: #1a1a1a;
+  --popover-foreground: #e5e5e5;
+  --primary: #ffffff;
+  --primary-foreground: #121212;
+  --secondary: #1a1a1a;
+  --secondary-foreground: #e5e5e5;
+  --muted: #1a1a1a;
+  --muted-foreground: #b3b3b3;
+  --accent: #1a1a1a;
+  --accent-foreground: #e5e5e5;
+  --destructive: #f87171;
+  --border: #2b2b2b;
+  --input: #2b2b2b;
+  --ring: #ffffff;
+  --chart-1: #ffffff;
+  --chart-2: #c4c4c4;
+  --chart-3: #949494;
+  --chart-4: #717171;
+  --chart-5: #4d4d4d;
+  --sidebar: #1a1a1a;
+  --sidebar-foreground: #e5e5e5;
+  --sidebar-primary: #ffffff;
+  --sidebar-primary-foreground: #121212;
+  --sidebar-accent: #232323;
+  --sidebar-accent-foreground: #e5e5e5;
+  --sidebar-border: #2b2b2b;
+  --sidebar-ring: #ffffff;
+}
+
+@theme inline {
+  --font-sans: "Söhne", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "GT Super", "DM Serif Display", Georgia, serif;
+}

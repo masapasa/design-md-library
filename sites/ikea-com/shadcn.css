@@ -1,0 +1,40 @@
+/* shadcn/ui theme of ikea.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.625rem;
+  --background: #fffefb;
+  --foreground: #111111;
+  --card: #fffefb;
+  --card-foreground: #111111;
+  --popover: #fffefb;
+  --popover-foreground: #111111;
+  --primary: #111111;
+  --primary-foreground: #ffffff;
+  --secondary: #dbefff;
+  --secondary-foreground: #111111;
+  --muted: #dbefff;
+  --muted-foreground: #646463;
+  --accent: #dbefff;
+  --accent-foreground: #111111;
+  --destructive: #dc2626;
+  --border: #e2e2df;
+  --input: #e2e2df;
+  --ring: #111111;
+  --chart-1: #111111;
+  --chart-2: #390400;
+  --chart-3: #3e5928;
+  --chart-4: #0058a3;
+  --chart-5: #541813;
+  --sidebar: #dbefff;
+  --sidebar-foreground: #111111;
+  --sidebar-primary: #111111;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #ecebe8;
+  --sidebar-accent-foreground: #111111;
+  --sidebar-border: #e2e2df;
+  --sidebar-ring: #111111;
+}
+
+@theme inline {
+  --font-sans: "Noto IKEA", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

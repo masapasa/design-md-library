@@ -1,0 +1,75 @@
+/* shadcn/ui theme of framer.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.5rem;
+  --background: #000000;
+  --foreground: #ffffff;
+  --card: #111111;
+  --card-foreground: #ffffff;
+  --popover: #111111;
+  --popover-foreground: #ffffff;
+  --primary: #ffffff;
+  --primary-foreground: #000000;
+  --secondary: #1a1a1a;
+  --secondary-foreground: #ffffff;
+  --muted: #0a0a0a;
+  --muted-foreground: #999999;
+  --accent: #0a0a0a;
+  --accent-foreground: #ffffff;
+  --destructive: #f87171;
+  --border: #0f0f0f;
+  --input: #0f0f0f;
+  --ring: #ffffff;
+  --chart-1: #ffffff;
+  --chart-2: #d67a5c;
+  --chart-3: #0099ff;
+  --chart-4: #00bb88;
+  --chart-5: #bfbfbf;
+  --sidebar: #0a0a0a;
+  --sidebar-foreground: #ffffff;
+  --sidebar-primary: #ffffff;
+  --sidebar-primary-foreground: #000000;
+  --sidebar-accent: #141414;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #0f0f0f;
+  --sidebar-ring: #ffffff;
+}
+
+.dark {
+  --background: #000000;
+  --foreground: #ffffff;
+  --card: #111111;
+  --card-foreground: #ffffff;
+  --popover: #111111;
+  --popover-foreground: #ffffff;
+  --primary: #ffffff;
+  --primary-foreground: #000000;
+  --secondary: #1a1a1a;
+  --secondary-foreground: #ffffff;
+  --muted: #0a0a0a;
+  --muted-foreground: #999999;
+  --accent: #0a0a0a;
+  --accent-foreground: #ffffff;
+  --destructive: #f87171;
+  --border: #0f0f0f;
+  --input: #0f0f0f;
+  --ring: #ffffff;
+  --chart-1: #ffffff;
+  --chart-2: #d67a5c;
+  --chart-3: #0099ff;
+  --chart-4: #00bb88;
+  --chart-5: #bfbfbf;
+  --sidebar: #0a0a0a;
+  --sidebar-foreground: #ffffff;
+  --sidebar-primary: #ffffff;
+  --sidebar-primary-foreground: #000000;
+  --sidebar-accent: #141414;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #0f0f0f;
+  --sidebar-ring: #ffffff;
+}
+
+@theme inline {
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "GT Walsheim", "Poppins", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

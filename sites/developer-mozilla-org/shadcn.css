@@ -1,0 +1,74 @@
+/* shadcn/ui theme of developer.mozilla.org, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.25rem;
+  --background: #ffffff;
+  --foreground: #000000;
+  --card: #ffffff;
+  --card-foreground: #000000;
+  --popover: #ffffff;
+  --popover-foreground: #000000;
+  --primary: #000000;
+  --primary-foreground: #ffffff;
+  --secondary: #f7f7f8;
+  --secondary-foreground: #000000;
+  --muted: #f7f7f8;
+  --muted-foreground: #51565d;
+  --accent: #f7f7f8;
+  --accent-foreground: #000000;
+  --destructive: #dc2626;
+  --border: #c3c7cb;
+  --input: #c3c7cb;
+  --ring: #000000;
+  --chart-1: #000000;
+  --chart-2: #a4cefe;
+  --chart-3: #404040;
+  --chart-4: #737373;
+  --chart-5: #999999;
+  --sidebar: #f7f7f8;
+  --sidebar-foreground: #000000;
+  --sidebar-primary: #000000;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #ebebeb;
+  --sidebar-accent-foreground: #000000;
+  --sidebar-border: #c3c7cb;
+  --sidebar-ring: #000000;
+}
+
+.dark {
+  --background: #18191b;
+  --foreground: #ffffff;
+  --card: #212426;
+  --card-foreground: #ffffff;
+  --popover: #212426;
+  --popover-foreground: #ffffff;
+  --primary: #ffffff;
+  --primary-foreground: #000000;
+  --secondary: #212426;
+  --secondary-foreground: #ffffff;
+  --muted: #212426;
+  --muted-foreground: #c3c7cb;
+  --accent: #212426;
+  --accent-foreground: #ffffff;
+  --destructive: #f87171;
+  --border: #51565d;
+  --input: #51565d;
+  --ring: #ffffff;
+  --chart-1: #ffffff;
+  --chart-2: #c5c6c6;
+  --chart-3: #979898;
+  --chart-4: #747576;
+  --chart-5: #525354;
+  --sidebar: #212426;
+  --sidebar-foreground: #ffffff;
+  --sidebar-primary: #ffffff;
+  --sidebar-primary-foreground: #000000;
+  --sidebar-accent: #2a2b2d;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #51565d;
+  --sidebar-ring: #ffffff;
+}
+
+@theme inline {
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

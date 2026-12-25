@@ -1,0 +1,73 @@
+/* Tailwind CSS v4 theme of sentry.io, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #efefef;
+  --color-inverse: #000000;
+  --color-text: #191919;
+  --color-heading: #000000;
+  --color-border: #e5e5e5;
+  --color-primary: #ff4bc1;
+  --color-on-primary: #000000;
+  --color-link: #000000;
+  --color-accent-1: #a3e81c;
+  --color-accent-2: #fabd01;
+  --color-accent-3: #98c379;
+  --color-accent-4: #7553ff;
+  --color-accent-5: #ff9838;
+
+  --font-sans: "Rubik", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Wonky Chonk", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --text-display: clamp(132.6px, 4.383rem + 16.019vw, 300.8px);
+  --text-display--line-height: 0.7;
+  --text-display--font-weight: 400;
+  --text-h2: clamp(70.2px, 1.671rem + 11.143vw, 187.2px);
+  --text-h2--line-height: 0.8;
+  --text-h2--font-weight: 400;
+  --text-h3: clamp(24px, 1.361rem + 0.571vw, 30px);
+  --text-h3--line-height: 1.2;
+  --text-h3--font-weight: 700;
+  --text-body: 16px;
+  --text-body--line-height: 1.5;
+  --text-body--font-weight: 400;
+  --text-small: 14px;
+  --text-small--line-height: 1.3;
+  --text-small--font-weight: 400;
+  --text-nav: 14px;
+  --text-nav--line-height: 1.43;
+  --text-nav--font-weight: 500;
+  --text-button: 14px;
+  --text-button--line-height: 1.25;
+  --text-button--letter-spacing: 0.05em;
+  --text-button--font-weight: 700;
+  --text-code: 15px;
+  --text-code--line-height: 1.55;
+  --text-code--font-weight: 400;
+
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-full: 9999px;
+  --shadow-md: 8px 8px 0 #000000;
+  --container-page: 973px;
+  --spacing: 4px;
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer theme {
+  .dark {
+    --color-background: #191919;
+    --color-surface: #181225;
+    --color-inverse: #efefef;
+    --color-text: #ffffff;
+    --color-muted: #7f848e;
+    --color-border: #000000;
+    --color-primary: #ff4bc1;
+    --color-on-primary: #000000;
+    --color-link: #ffffff;
+  }
+}
+
+/* Example: <a class="inline-flex items-center rounded-full bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

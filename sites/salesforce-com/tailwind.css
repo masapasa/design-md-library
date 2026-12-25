@@ -1,0 +1,57 @@
+/* Tailwind CSS v4 theme of salesforce.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #ffffff;
+  --color-surface: #eaf5fe;
+  --color-inverse: #520170;
+  --color-text: #023248;
+  --color-primary: #066afe;
+  --color-on-primary: #ffffff;
+  --color-link: #023248;
+  --color-accent-1: #520170;
+  --color-accent-2: #001e5b;
+  --color-accent-3: #04e1cb;
+  --color-accent-4: #730393;
+  --color-accent-5: #022ac0;
+  --color-primary-hover: #022ac0;
+
+  --font-sans: "Salesforce Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "ITC Avant Garde", "Poppins", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(40px, 1.571rem + 3.81vw, 80px);
+  --text-display--line-height: 1.1;
+  --text-display--letter-spacing: -0.025em;
+  --text-display--font-weight: 400;
+  --text-h2: clamp(24px, 1.082rem + 1.714vw, 42px);
+  --text-h2--line-height: 1.25;
+  --text-h2--font-weight: 400;
+  --text-h3: clamp(18px, 0.986rem + 0.571vw, 24px);
+  --text-h3--line-height: 1.5;
+  --text-h3--font-weight: 400;
+  --text-body: clamp(16px, 0.954rem + 0.19vw, 18px);
+  --text-body--line-height: 1.5;
+  --text-body--font-weight: 400;
+  --text-small: 16px;
+  --text-small--line-height: 1.63;
+  --text-small--font-weight: 400;
+  --text-nav: 16px;
+  --text-nav--line-height: 1.75;
+  --text-nav--font-weight: 700;
+  --text-button: 16px;
+  --text-button--line-height: 1.5;
+  --text-button--letter-spacing: -0.025em;
+  --text-button--font-weight: 400;
+
+  --radius-sm: 6px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 30px;
+  --radius-full: 9999px;
+  --shadow-sm: 1px 2px 2px rgba(6, 106, 254, 0.2), 2px 4px 4px rgba(6, 106, 254, 0.2), 4px 8px 8px rgba(6, 106, 254, 0.2), 8px 16px 16px rgba(6, 106, 254, 0.2), 16px 32px 32px rgba(6, 106, 254, 0.2);
+  --shadow-md: 1px 2px 2px rgba(88, 103, 232, 0.2), 2px 4px 4px rgba(88, 103, 232, 0.2), 4px 8px 8px rgba(88, 103, 232, 0.2), 8px 16px 16px rgba(88, 103, 232, 0.2), 16px 32px 32px rgba(88, 103, 232, 0.2);
+  --shadow-lg: 0 26px 26px rgba(6, 106, 254, 0.3), 0 50px 64px rgba(6, 106, 254, 0.16), inset 0 1px 0 rgba(255, 255, 255, 0.6);
+  --spacing: 4px;
+}
+
+/* Example: <a class="inline-flex items-center rounded-full bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

@@ -1,0 +1,133 @@
+/* Design tokens of react.dev, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+:root {
+  color-scheme: light dark;
+
+  --color-background: #ffffff;
+  --color-text: #404756;
+  --color-heading: #23272f;
+  --color-muted: #5e687e;
+  --color-border: #ebebeb;
+  --color-primary: #087ea4;
+  --color-on-primary: #ffffff;
+  --color-accent-1: #6f42c1;
+  --color-accent-2: #58c4dc;
+  --color-accent-3: #005cc5;
+  --color-accent-4: #d73a49;
+  --color-accent-5: #032f62;
+
+  --font-heading: "Optimistic Display", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "Optimistic Text", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-code: "Source Code Pro", ui-monospace, Menlo, Consolas, monospace;
+
+  --text-display: clamp(40px, 2.221rem + 1.143vw, 52px);
+  --text-h2: clamp(40px, 2.221rem + 1.143vw, 52px);
+  --text-h3: clamp(20px, 1.064rem + 0.762vw, 28px);
+  --text-body: clamp(17px, 0.993rem + 0.286vw, 20px);
+  --text-small: 15px;
+  --text-nav: 15px;
+  --text-button: 17px;
+  --text-code: 13.6px;
+
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+  --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 16px 32px -16px rgba(0, 0, 0, 0.1), 0 0 0 1px rgba(0, 0, 0, 0.1);
+  --space-2xs: 4px;
+  --space-xs: 6px;
+  --space-sm: 8px;
+  --space-md: 10px;
+  --space-lg: 16px;
+  --space-xl: 20px;
+  --space-2xl: 40px;
+  --space-3xl: 128px;
+  --container: 1280px;
+  --transition: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-background: #23272f;
+    --color-surface: #16181d;
+    --color-inverse: #ffffff;
+    --color-text: #ebecf0;
+    --color-heading: #f6f7f9;
+    --color-muted: #77b7d7;
+    --color-border: #20242b;
+    --color-primary: #58c4dc;
+    --color-on-primary: #23272f;
+  }
+}
+
+/* The page in these tokens. Take what you need. */
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font: 400 var(--text-body)/1.5 var(--font-body);
+}
+h1 {
+  color: var(--color-heading);
+  font: 600 var(--text-display)/1.38 var(--font-heading);
+  text-wrap: balance;
+}
+h2 {
+  color: var(--color-heading);
+  font: 600 var(--text-h2)/1.15 var(--font-heading);
+  text-wrap: balance;
+}
+h3 {
+  color: var(--color-heading);
+  font: 600 var(--text-h3)/1.38 var(--font-body);
+  text-wrap: balance;
+}
+small {
+  color: var(--color-muted);
+  font: 700 var(--text-small)/1.25 var(--font-body);
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 47px;
+  padding: 12px 24px;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font: 700 17px "Optimistic Text", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.button-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 47px;
+  padding: 12px 24px;
+  border: 1px solid #bcc1cd;
+  border-radius: var(--radius-full);
+  background: transparent;
+  color: #23272f;
+  font: 700 17px "Optimistic Text", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.card {
+  padding: 24px;
+  border: 1px solid #e6e6e6;
+  border-radius: var(--radius-lg);
+  background: var(--color-background);
+  box-shadow: 0 16px 32px -16px rgba(0, 0, 0, 0.1), 0 0 0 1px rgba(0, 0, 0, 0.1);
+}
+input,
+textarea,
+select {
+  min-height: 40px;
+  padding: 0 44px;
+  border: 0;
+  border-radius: 9999px;
+  background: #ebecf0;
+  color: #23272f;
+  font: inherit;
+}

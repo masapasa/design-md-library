@@ -1,0 +1,81 @@
+/* Design tokens of strava.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+:root {
+  color-scheme: light;
+
+  --color-background: #ffffff;
+  --color-surface: #fafafa;
+  --color-text: #000000;
+  --color-muted: #43423f;
+  --color-border: #fafafa;
+  --color-primary: #fc5200;
+  --color-on-primary: #ffffff;
+  --color-link: #0060d0;
+  --color-primary-hover: #dd4800;
+
+  --font-heading: "Boathouse", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "Boathouse", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: 32px;
+  --text-body: 14px;
+  --text-small: 12px;
+  --text-nav: 16px;
+  --text-button: 16px;
+
+  --radius-md: 4px;
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 10px;
+  --space-lg: 20px;
+  --space-xl: 26px;
+  --space-2xl: 50px;
+  --space-3xl: 64px;
+  --transition: 150ms ease;
+}
+
+/* The page in these tokens. Take what you need. */
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font: 400 var(--text-body)/1 var(--font-body);
+}
+h1 {
+  font: 600 var(--text-display)/1 var(--font-heading);
+  text-wrap: balance;
+}
+a {
+  color: var(--color-link);
+}
+small {
+  color: var(--color-muted);
+  font: 400 var(--text-small)/1.5 var(--font-body);
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 43px;
+  padding: 10px 50px;
+  border: 1px solid #fc5200;
+  border-radius: var(--radius-md);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font: 600 16px "Boathouse", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.button:hover {
+  background: var(--color-primary-hover);
+}
+.button-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 43px;
+  padding: 10px 50px;
+  border: 1px solid #64635e;
+  border-radius: var(--radius-md);
+  background: transparent;
+  color: #21211f;
+  font: 600 16px "Boathouse", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}

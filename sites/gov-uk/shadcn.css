@@ -1,0 +1,40 @@
+/* shadcn/ui theme of gov.uk, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0rem;
+  --background: #ffffff;
+  --foreground: #0b0c0c;
+  --card: #ffffff;
+  --card-foreground: #0b0c0c;
+  --popover: #ffffff;
+  --popover-foreground: #0b0c0c;
+  --primary: #1a65a6;
+  --primary-foreground: #ffffff;
+  --secondary: #f4f8fb;
+  --secondary-foreground: #0b0c0c;
+  --muted: #f4f8fb;
+  --muted-foreground: #606161;
+  --accent: #f4f8fb;
+  --accent-foreground: #0b0c0c;
+  --destructive: #dc2626;
+  --border: #cecece;
+  --input: #cecece;
+  --ring: #1a65a6;
+  --chart-1: #1a65a6;
+  --chart-2: #538cbc;
+  --chart-3: #81aace;
+  --chart-4: #a3c1db;
+  --chart-5: #c6d9e9;
+  --sidebar: #f4f8fb;
+  --sidebar-foreground: #0b0c0c;
+  --sidebar-primary: #1a65a6;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #ebecec;
+  --sidebar-accent-foreground: #0b0c0c;
+  --sidebar-border: #cecece;
+  --sidebar-ring: #1a65a6;
+}
+
+@theme inline {
+  --font-sans: "GDS Transport", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

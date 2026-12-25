@@ -1,0 +1,41 @@
+/* shadcn/ui theme of mercury.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.75rem;
+  --background: #fbfcfd;
+  --foreground: #272735;
+  --card: #ededf3;
+  --card-foreground: #272735;
+  --popover: #ededf3;
+  --popover-foreground: #272735;
+  --primary: #5266eb;
+  --primary-foreground: #ffffff;
+  --secondary: #eaedfb;
+  --secondary-foreground: #272735;
+  --muted: #ecedf4;
+  --muted-foreground: #535461;
+  --accent: #ecedf4;
+  --accent-foreground: #272735;
+  --destructive: #dc2626;
+  --border: #e0e1ec;
+  --input: #d6d8e6;
+  --ring: #5266eb;
+  --chart-1: #5266eb;
+  --chart-2: #7c8cf0;
+  --chart-3: #9eaaf3;
+  --chart-4: #b7c0f6;
+  --chart-5: #d1d7f9;
+  --sidebar: #ecedf4;
+  --sidebar-foreground: #272735;
+  --sidebar-primary: #5266eb;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #eaebed;
+  --sidebar-accent-foreground: #272735;
+  --sidebar-border: #e0e1ec;
+  --sidebar-ring: #5266eb;
+}
+
+@theme inline {
+  --font-sans: "Arcadia", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Arcadia Display", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

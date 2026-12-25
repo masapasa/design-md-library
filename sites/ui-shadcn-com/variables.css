@@ -1,0 +1,125 @@
+/* Design tokens of ui.shadcn.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+:root {
+  color-scheme: light dark;
+
+  --color-background: #ffffff;
+  --color-surface: #f5f5f5;
+  --color-text: #0a0a0a;
+  --color-heading: #000000;
+  --color-muted: #737373;
+  --color-border: #f3f3f3;
+  --color-primary: #171717;
+  --color-on-primary: #fafafa;
+
+  --font-heading: "Geist", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "Geist", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(30px, 1.457rem + 1.714vw, 48px);
+  --text-h2: 30px;
+  --text-h3: 24px;
+  --text-body: 14px;
+  --text-small: 12px;
+  --text-nav: 14px;
+  --text-button: 14px;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+  --shadow-sm: 0 0 0 1px rgba(20, 20, 20, 0.05), 0 1px 3px rgba(0, 0, 0, 0.1), 0 1px 2px -1px rgba(0, 0, 0, 0.1);
+  --shadow-md: 0 1px 3px rgba(0, 0, 0, 0.1), 0 1px 2px -1px rgba(0, 0, 0, 0.1);
+  --space-xs: 4px;
+  --space-sm: 6px;
+  --space-md: 8px;
+  --space-lg: 10px;
+  --space-xl: 14px;
+  --space-2xl: 20px;
+  --space-3xl: 80px;
+  --transition: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-background: #0a0a0a;
+    --color-surface: #171717;
+    --color-text: #fafafa;
+    --color-heading: #e5e5e5;
+    --color-muted: #a1a1a1;
+    --color-border: #222222;
+    --color-primary: #e5e5e5;
+    --color-on-primary: #171717;
+  }
+}
+
+/* The page in these tokens. Take what you need. */
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font: 400 var(--text-body)/1.43 var(--font-body);
+}
+h1 {
+  color: var(--color-heading);
+  font: 600 var(--text-display)/1.1 var(--font-heading);
+  letter-spacing: -0.05em;
+  text-wrap: balance;
+}
+h2 {
+  color: var(--color-heading);
+  font: 600 var(--text-h2)/1.2 var(--font-heading);
+  text-wrap: balance;
+}
+h3 {
+  color: var(--color-heading);
+  font: 600 var(--text-h3)/1.33 var(--font-heading);
+  text-wrap: balance;
+}
+small {
+  color: var(--color-muted);
+  font: 500 var(--text-small)/1.33 var(--font-body);
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 32px;
+  padding: 0px 12px;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font: 500 14px "Geist", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.button-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 36px;
+  padding: 0px 12px;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: #f5f5f5;
+  color: #171717;
+  font: 500 14px "Geist", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.card {
+  padding: 20px;
+  border: 0;
+  border-radius: var(--radius-xl);
+  background: var(--color-background);
+  box-shadow: 0 0 0 1px rgba(20, 20, 20, 0.05), 0 1px 3px rgba(0, 0, 0, 0.1), 0 1px 2px -1px rgba(0, 0, 0, 0.1);
+}
+input,
+textarea,
+select {
+  min-height: 32px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: 9999px;
+  background: #ebebeb;
+  color: #0a0a0a;
+  font: inherit;
+}

@@ -1,0 +1,75 @@
+/* shadcn/ui theme of spiegel.de, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.094rem;
+  --background: #f1efed;
+  --foreground: #000000;
+  --card: #f1efed;
+  --card-foreground: #000000;
+  --popover: #f1efed;
+  --popover-foreground: #000000;
+  --primary: #e64415;
+  --primary-foreground: #ffffff;
+  --secondary: #ffffff;
+  --secondary-foreground: #000000;
+  --muted: #ffffff;
+  --muted-foreground: #5c5a58;
+  --accent: #ffffff;
+  --accent-foreground: #000000;
+  --destructive: #e64415;
+  --border: #dddbd9;
+  --input: #000000;
+  --ring: #e64415;
+  --chart-1: #e64415;
+  --chart-2: #e96f4b;
+  --chart-3: #eb9176;
+  --chart-4: #edab97;
+  --chart-5: #eec4b7;
+  --sidebar: #ffffff;
+  --sidebar-foreground: #000000;
+  --sidebar-primary: #e64415;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #dedcda;
+  --sidebar-accent-foreground: #000000;
+  --sidebar-border: #dddbd9;
+  --sidebar-ring: #e64415;
+}
+
+.dark {
+  --background: #000000;
+  --foreground: #f1efed;
+  --card: #0a0a09;
+  --card-foreground: #f1efed;
+  --popover: #0a0a09;
+  --popover-foreground: #f1efed;
+  --primary: #ffffff;
+  --primary-foreground: #e64415;
+  --secondary: #0a0a09;
+  --secondary-foreground: #f1efed;
+  --muted: #0a0a09;
+  --muted-foreground: #bbb9b7;
+  --accent: #0a0a09;
+  --accent-foreground: #f1efed;
+  --destructive: #d03d12;
+  --border: #1d1d1c;
+  --input: #1d1d1c;
+  --ring: #ffffff;
+  --chart-1: #ffffff;
+  --chart-2: #d03d12;
+  --chart-3: #bfbfbf;
+  --chart-4: #8c8c8c;
+  --chart-5: #666666;
+  --sidebar: #0a0a09;
+  --sidebar-foreground: #f1efed;
+  --sidebar-primary: #ffffff;
+  --sidebar-primary-foreground: #e64415;
+  --sidebar-accent: #131313;
+  --sidebar-accent-foreground: #f1efed;
+  --sidebar-border: #1d1d1c;
+  --sidebar-ring: #ffffff;
+}
+
+@theme inline {
+  --font-sans: "DER SPIEGEL Sans UI", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "DER SPIEGEL Slab Cd UI", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

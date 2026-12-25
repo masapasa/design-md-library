@@ -1,0 +1,86 @@
+/* Design tokens of loom.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+:root {
+  color-scheme: light;
+
+  --color-background: #ffffff;
+  --color-surface: #e9f2fe;
+  --color-inverse: #1868db;
+  --color-text: #101214;
+  --color-primary: #1868db;
+  --color-on-primary: #ffffff;
+
+  --font-heading: "Charlie Display", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "Charlie Text", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(35px, 1.531rem + 2.695vw, 63.3px);
+  --text-h2: clamp(35px, 1.531rem + 2.695vw, 63.3px);
+  --text-h3: clamp(22px, 1.298rem + 0.314vw, 25.3px);
+  --text-body: clamp(17px, 1.025rem + 0.152vw, 18.6px);
+  --text-small: 15.6px;
+  --text-nav: 16px;
+  --text-button: 15.6px;
+
+  --radius-sm: 12px;
+  --radius-md: 16px;
+  --radius-lg: 41.7px;
+  --radius-xl: 68.9px;
+  --radius-full: 9999px;
+  --shadow-sm: 0 3.24px 3.24px rgba(0, 0, 0, 0.25);
+  --shadow-md: 0 2px 6px rgba(0, 0, 0, 0.04), 0 5px 18px rgba(0, 0, 0, 0.06), 0 24px 83px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 0 0 5px rgba(255, 255, 255, 0.4), 0 45.612px 86.879px rgba(0, 0, 0, 0.17), 0 13.751px 26.192px rgba(0, 0, 0, 0.11), 0 5.71104px 10.879px rgba(0, 0, 0, 0.09), 0 2.06592px 3.93504px rgba(0, 0, 0, 0.06);
+  --space-xs: 6px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 23px;
+  --space-xl: 32px;
+  --space-2xl: 71px;
+  --space-3xl: 91px;
+  --container: 1368px;
+  --transition: 100ms ease-in-out;
+}
+
+/* The page in these tokens. Take what you need. */
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font: 400 var(--text-body)/1.65 var(--font-body);
+}
+h1 {
+  font: 700 var(--text-display)/1.03 var(--font-heading);
+  text-wrap: balance;
+}
+h2 {
+  font: 700 var(--text-h2)/1.03 var(--font-heading);
+  text-wrap: balance;
+}
+h3 {
+  font: 700 var(--text-h3)/1.33 var(--font-heading);
+  text-wrap: balance;
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 58px;
+  padding: 16px 23px;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font: 700 15.6px "Charlie Text", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.button-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 8px 16px;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: #e9f2fe;
+  color: #000000;
+  font: 400 15.6px "Charlie Text", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}

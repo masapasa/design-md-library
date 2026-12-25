@@ -1,0 +1,48 @@
+/* Tailwind CSS v4 theme of wired.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #ffffff;
+  --color-surface: #f3f3f3;
+  --color-text: #000000;
+  --color-muted: #333333;
+  --color-border: #e5e5e5;
+  --color-primary: #000000;
+  --color-on-primary: #ffffff;
+
+  --font-sans: "Breve Text", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Wired Display", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: 44px;
+  --text-display--line-height: 0.93;
+  --text-display--letter-spacing: -0.011em;
+  --text-display--font-weight: 400;
+  --text-h2: 26px;
+  --text-h2--line-height: 1.08;
+  --text-h2--font-weight: 400;
+  --text-h3: 17px;
+  --text-h3--line-height: 1.18;
+  --text-h3--font-weight: 400;
+  --text-body: 16px;
+  --text-body--line-height: 1.5;
+  --text-body--letter-spacing: 0.006em;
+  --text-body--font-weight: 400;
+  --text-small: 12px;
+  --text-small--line-height: 1.33;
+  --text-small--letter-spacing: 0.092em;
+  --text-small--font-weight: 400;
+  --text-nav: 13px;
+  --text-nav--line-height: 1.23;
+  --text-nav--letter-spacing: 0.069em;
+  --text-nav--font-weight: 400;
+  --text-button: 12px;
+  --text-button--line-height: 1.33;
+  --text-button--letter-spacing: 0.092em;
+  --text-button--font-weight: 400;
+
+  --radius-none: 0px;
+  --radius-md: 4px;
+  --spacing: 4px;
+}
+
+/* Example: <a class="inline-flex items-center rounded-none bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

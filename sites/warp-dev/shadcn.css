@@ -1,0 +1,41 @@
+/* shadcn/ui theme of warp.dev, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0rem;
+  --background: #fbf9fe;
+  --foreground: #1a1522;
+  --card: #ffffff;
+  --card-foreground: #1a1522;
+  --popover: #ffffff;
+  --popover-foreground: #1a1522;
+  --primary: #edf872;
+  --primary-foreground: #070707;
+  --secondary: #070707;
+  --secondary-foreground: #ffffff;
+  --muted: #ffffff;
+  --muted-foreground: #5e5964;
+  --accent: #ffffff;
+  --accent-foreground: #1a1522;
+  --destructive: #dc2626;
+  --border: #e0dee4;
+  --input: #e0dee4;
+  --ring: #edf872;
+  --chart-1: #edf872;
+  --chart-2: #2a1eff;
+  --chart-3: #bfbbff;
+  --chart-4: #966cf7;
+  --chart-5: #f1f895;
+  --sidebar: #ffffff;
+  --sidebar-foreground: #1a1522;
+  --sidebar-primary: #edf872;
+  --sidebar-primary-foreground: #070707;
+  --sidebar-accent: #e9e7ec;
+  --sidebar-accent-foreground: #1a1522;
+  --sidebar-border: #e0dee4;
+  --sidebar-ring: #edf872;
+}
+
+@theme inline {
+  --font-sans: "Matter", "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Azeret Semi Mono", ui-monospace, Menlo, Consolas, monospace;
+}

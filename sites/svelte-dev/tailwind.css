@@ -1,0 +1,54 @@
+/* Tailwind CSS v4 theme of svelte.dev, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #ffffff;
+  --color-text: #262626;
+  --color-heading: #141414;
+  --color-muted: #666666;
+  --color-primary: #d43008;
+  --color-on-primary: #ffffff;
+
+  --font-sans: "Georgia", "Gelasio", Georgia, serif;
+  --font-heading: "DM Serif Display", Georgia, serif;
+  --font-mono: "Fira Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(36px, 1.832rem + 1.714vw, 54px);
+  --text-display--line-height: 1.2;
+  --text-display--font-weight: 500;
+  --text-h2: clamp(30px, 1.318rem + 2.286vw, 54px);
+  --text-h2--line-height: 1.2;
+  --text-h2--font-weight: 500;
+  --text-body: 18px;
+  --text-body--line-height: 1.5;
+  --text-body--font-weight: 400;
+  --text-small: 16px;
+  --text-small--line-height: 1.5;
+  --text-small--font-weight: 400;
+  --text-nav: 16px;
+  --text-nav--line-height: 1.5;
+  --text-nav--font-weight: 400;
+  --text-code: 12px;
+  --text-code--line-height: 1.7;
+  --text-code--font-weight: 400;
+
+  --radius-md: 4px;
+  --radius-full: 9999px;
+  --spacing: 4px;
+}
+
+@layer theme {
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --color-background: #1c1e22;
+      --color-surface: #23272f;
+      --color-text: #cacbce;
+      --color-heading: #e5e5e6;
+      --color-muted: #a1a4aa;
+      --color-primary: #f96743;
+      --color-on-primary: #111111;
+    }
+  }
+}
+
+/* Example: <a class="inline-flex items-center rounded-md bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

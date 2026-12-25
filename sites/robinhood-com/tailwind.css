@@ -1,0 +1,49 @@
+/* Tailwind CSS v4 theme of robinhood.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #ccff00;
+  --color-inverse: #1c180d;
+  --color-text: #110e08;
+  --color-border: #ccff00;
+  --color-primary: #110e08;
+  --color-on-primary: #ccff00;
+
+  --font-sans: "Phonic", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Martina Plantijn", "Newsreader", Georgia, serif;
+
+  --text-display: clamp(60px, 2.589rem + 4.762vw, 110px);
+  --text-display--line-height: 1;
+  --text-display--letter-spacing: -0.005em;
+  --text-display--font-weight: 400;
+  --text-h2: clamp(40px, 2.221rem + 1.143vw, 52px);
+  --text-h2--line-height: 1.19;
+  --text-h2--letter-spacing: -0.029em;
+  --text-h2--font-weight: 400;
+  --text-h3: clamp(28px, 1.471rem + 1.143vw, 40px);
+  --text-h3--line-height: 1.2;
+  --text-h3--letter-spacing: -0.025em;
+  --text-h3--font-weight: 400;
+  --text-body: 16px;
+  --text-body--line-height: 1.5;
+  --text-body--letter-spacing: -0.016em;
+  --text-body--font-weight: 400;
+  --text-small: 12px;
+  --text-small--line-height: 1.58;
+  --text-small--letter-spacing: -0.008em;
+  --text-small--font-weight: 400;
+  --text-nav: 16px;
+  --text-nav--line-height: 1.5;
+  --text-nav--letter-spacing: -0.016em;
+  --text-nav--font-weight: 400;
+  --text-button: 16px;
+  --text-button--line-height: 1.5;
+  --text-button--letter-spacing: -0.016em;
+  --text-button--font-weight: 400;
+
+  --radius-none: 0px;
+  --radius-full: 9999px;
+  --spacing: 4px;
+}
+
+/* Example: <a class="inline-flex items-center rounded-full bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

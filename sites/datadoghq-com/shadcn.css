@@ -1,0 +1,40 @@
+/* shadcn/ui theme of datadoghq.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0rem;
+  --background: #ffffff;
+  --foreground: #000000;
+  --card: #fafafa;
+  --card-foreground: #000000;
+  --popover: #fafafa;
+  --popover-foreground: #000000;
+  --primary: #000000;
+  --primary-foreground: #ffffff;
+  --secondary: #ffffff;
+  --secondary-foreground: #000000;
+  --muted: #f6f5f4;
+  --muted-foreground: #616161;
+  --accent: #f6f5f4;
+  --accent-foreground: #000000;
+  --destructive: #dc2626;
+  --border: #e0e0e0;
+  --input: #e0e0e0;
+  --ring: #000000;
+  --chart-1: #000000;
+  --chart-2: #0e0029;
+  --chart-3: #00204f;
+  --chart-4: #b37bff;
+  --chart-5: #c3b5ff;
+  --sidebar: #f6f5f4;
+  --sidebar-foreground: #000000;
+  --sidebar-primary: #000000;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #ebebeb;
+  --sidebar-accent-foreground: #000000;
+  --sidebar-border: #e0e0e0;
+  --sidebar-ring: #000000;
+}
+
+@theme inline {
+  --font-sans: "National", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

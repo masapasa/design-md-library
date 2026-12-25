@@ -1,0 +1,81 @@
+/* Design tokens of squareup.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+:root {
+  color-scheme: light;
+
+  --color-background: #ffffff;
+  --color-surface: #f7f6f5;
+  --color-inverse: #000000;
+  --color-text: #000000;
+  --color-muted: #707070;
+  --color-border: #cccccc;
+  --color-primary: #006aff;
+  --color-on-primary: #ffffff;
+
+  --font-heading: "Cash Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "Cash Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(56px, 2.92rem + 2.381vw, 81px);
+  --text-h2: clamp(32px, 1.814rem + 0.762vw, 40px);
+  --text-h3: 24px;
+  --text-body: 14px;
+  --text-small: 12px;
+  --text-nav: 15px;
+
+  --radius-sm: 10px;
+  --radius-md: 24px;
+  --space-2xs: 9px;
+  --space-xs: 12px;
+  --space-sm: 18px;
+  --space-md: 30px;
+  --space-lg: 40px;
+  --space-xl: 60px;
+  --space-2xl: 80px;
+  --space-3xl: 120px;
+  --transition: 100ms linear;
+}
+
+/* The page in these tokens. Take what you need. */
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font: 400 var(--text-body)/1.5 var(--font-body);
+  letter-spacing: 0.02em;
+}
+h1 {
+  font: 400 var(--text-display)/1 var(--font-heading);
+  letter-spacing: -0.036em;
+  text-wrap: balance;
+}
+h2 {
+  font: 400 var(--text-h2)/1.13 var(--font-heading);
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+h3 {
+  font: 400 var(--text-h3)/1.2 var(--font-heading);
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+small {
+  color: var(--color-muted);
+  font: 400 var(--text-small) var(--font-body);
+  letter-spacing: 0.02em;
+}
+.card {
+  padding: 15px;
+  border: 0;
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+}
+input,
+textarea,
+select {
+  min-height: 45px;
+  padding: 0 16px;
+  border: 1px solid #707070;
+  border-radius: 10px;
+  background: #000000;
+  color: #ffffff;
+  font: inherit;
+}

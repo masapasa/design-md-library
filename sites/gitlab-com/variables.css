@@ -1,0 +1,104 @@
+/* Design tokens of about.gitlab.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+:root {
+  color-scheme: light;
+
+  --color-background: #fcfbfc;
+  --color-surface: #e8e7eb;
+  --color-inverse: #18171d;
+  --color-text: #18171d;
+  --color-muted: #74717a;
+  --color-border: #d1d0d3;
+  --color-primary: #18171d;
+  --color-on-primary: #fcfbfc;
+  --color-accent-1: #fc6d26;
+
+  --font-heading: "GitLab Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "GitLab Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(48px, 1.886rem + 4.571vw, 96px);
+  --text-h2: clamp(48px, 2.629rem + 1.524vw, 64px);
+  --text-h3: 24px;
+  --text-h4: 18px;
+  --text-body: 14px;
+  --text-small: 11px;
+  --text-nav: 16px;
+  --text-button: 18px;
+
+  --radius-none: 0px;
+  --radius-md: 4px;
+  --radius-full: 9999px;
+  --space-2xs: 8px;
+  --space-xs: 10px;
+  --space-sm: 16px;
+  --space-md: 24px;
+  --space-lg: 32px;
+  --space-xl: 48px;
+  --space-2xl: 64px;
+  --space-3xl: 96px;
+  --transition: 180ms ease-out;
+}
+
+/* The page in these tokens. Take what you need. */
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font: 400 var(--text-body)/1.57 var(--font-body);
+}
+h1 {
+  font: 660 var(--text-display)/1.04 var(--font-heading);
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+h2 {
+  font: 660 var(--text-h2)/1.06 var(--font-heading);
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+h3 {
+  font: 580 var(--text-h3)/1.17 var(--font-heading);
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+h4 {
+  font: 660 var(--text-h4)/1.56 var(--font-heading);
+  text-wrap: balance;
+}
+small {
+  color: var(--color-muted);
+  font: 400 var(--text-small)/1.5 var(--font-body);
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 72px;
+  padding: 24px 24px;
+  border: 1px solid #46454a;
+  border-radius: var(--radius-none);
+  background: linear-gradient(-90deg, rgba(119, 89, 194, 0.3), rgba(229, 60, 151, 0.3) 34%, rgba(252, 109, 38, 0.3)), #18171d;
+  color: var(--color-on-primary);
+  font: 580 18px "GitLab Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.button-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 12px 16px;
+  border: 1px solid #fcfbfc;
+  border-radius: var(--radius-none);
+  background: #fcfbfc;
+  color: #18171d;
+  font: 580 18px "GitLab Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.card {
+  padding: 32px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-none);
+  background: var(--color-background);
+}

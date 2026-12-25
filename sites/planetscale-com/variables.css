@@ -1,0 +1,97 @@
+/* Design tokens of planetscale.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+:root {
+  color-scheme: light dark;
+
+  --color-background: #fafafa;
+  --color-text: #000000;
+  --color-muted: #414141;
+  --color-primary: #f35815;
+  --color-on-primary: #ffffff;
+  --color-link: #0b6ec5;
+  --color-accent-1: #fbca00;
+
+  --font-heading: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --font-body: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --font-code: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --text-display: 16px;
+  --text-body: 16px;
+  --text-small: 11px;
+  --text-nav: 16px;
+  --text-button: 16px;
+  --text-code: 16px;
+
+  --radius-none: 0px;
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 10px;
+  --space-lg: 16px;
+  --space-xl: 24px;
+  --space-2xl: 40px;
+  --container: 1072px;
+  --transition: 150ms ease;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-background: #111111;
+    --color-text: #e1e1e1;
+    --color-heading: #ffffff;
+    --color-muted: #a1a1a1;
+    --color-primary: #f35815;
+    --color-on-primary: #ffffff;
+    --color-link: #47b7f8;
+  }
+}
+
+/* The page in these tokens. Take what you need. */
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font: 400 var(--text-body)/1.5 var(--font-body);
+}
+h1 {
+  color: var(--color-heading);
+  font: 700 var(--text-display)/1.5 var(--font-heading);
+  text-wrap: balance;
+}
+a {
+  color: var(--color-link);
+}
+small {
+  color: var(--color-muted);
+  font: 400 var(--text-small)/1.27 var(--font-body);
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 32px;
+  padding: 0px 8px;
+  border: 0;
+  border-radius: var(--radius-none);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font: 600 16px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  cursor: pointer;
+}
+.button-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 32px;
+  padding: 0px 8px;
+  border: 2px solid #f35815;
+  border-radius: var(--radius-none);
+  background: transparent;
+  color: #414141;
+  font: 600 16px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  cursor: pointer;
+}
+.card {
+  padding: 24px;
+  border: 1px solid #414141;
+  border-radius: var(--radius-none);
+  background: var(--color-background);
+}

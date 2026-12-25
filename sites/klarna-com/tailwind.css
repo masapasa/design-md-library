@@ -1,0 +1,49 @@
+/* Tailwind CSS v4 theme of klarna.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #ffffff;
+  --color-surface: #f3f3f5;
+  --color-text: #282636;
+  --color-heading: #0b051d;
+  --color-muted: #504f5f;
+  --color-border: #e2e2e7;
+  --color-primary: #0b051d;
+  --color-on-primary: #f9f8f5;
+  --color-accent-1: #ffa8cd;
+  --color-accent-2: #00b67a;
+  --color-primary-hover: #2c2242;
+
+  --font-sans: "Klarna Text", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Klarna Title", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(32px, 0.793rem + 4.952vw, 84px);
+  --text-display--line-height: 0.95;
+  --text-display--font-weight: 700;
+  --text-h2: clamp(32px, 1.536rem + 1.905vw, 52px);
+  --text-h2--line-height: 1;
+  --text-h2--font-weight: 700;
+  --text-h3: 44px;
+  --text-h3--line-height: 1.09;
+  --text-h3--font-weight: 700;
+  --text-body: 16px;
+  --text-body--line-height: 1.5;
+  --text-body--font-weight: 400;
+  --text-small: 14px;
+  --text-small--line-height: 1.43;
+  --text-small--font-weight: 400;
+  --text-nav: 14px;
+  --text-nav--line-height: 1.14;
+  --text-nav--font-weight: 500;
+  --text-button: 16px;
+  --text-button--line-height: 1.25;
+  --text-button--font-weight: 500;
+
+  --radius-sm: 16px;
+  --radius-md: 48px;
+  --radius-full: 9999px;
+  --shadow-md: 0 2px 4px rgba(0, 0, 0, 0.1);
+  --spacing: 4px;
+}
+
+/* Example: <a class="inline-flex items-center rounded-full bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

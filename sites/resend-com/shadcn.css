@@ -1,0 +1,75 @@
+/* shadcn/ui theme of resend.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 1rem;
+  --background: #000000;
+  --foreground: #ebeced;
+  --card: #000000;
+  --card-foreground: #ebeced;
+  --popover: #000000;
+  --popover-foreground: #ebeced;
+  --primary: #ebeced;
+  --primary-foreground: #000000;
+  --secondary: #090909;
+  --secondary-foreground: #f0f0f0;
+  --muted: #090909;
+  --muted-foreground: #a1a4a5;
+  --accent: #090909;
+  --accent-foreground: #ebeced;
+  --destructive: #f87171;
+  --border: #292d30;
+  --input: #292d30;
+  --ring: #ebeced;
+  --chart-1: #ebeced;
+  --chart-2: #9281f7;
+  --chart-3: #3bd88c;
+  --chart-4: #b0b1b2;
+  --chart-5: #818282;
+  --sidebar: #090909;
+  --sidebar-foreground: #ebeced;
+  --sidebar-primary: #ebeced;
+  --sidebar-primary-foreground: #000000;
+  --sidebar-accent: #131313;
+  --sidebar-accent-foreground: #ebeced;
+  --sidebar-border: #292d30;
+  --sidebar-ring: #ebeced;
+}
+
+.dark {
+  --background: #000000;
+  --foreground: #ebeced;
+  --card: #000000;
+  --card-foreground: #ebeced;
+  --popover: #000000;
+  --popover-foreground: #ebeced;
+  --primary: #ebeced;
+  --primary-foreground: #000000;
+  --secondary: #090909;
+  --secondary-foreground: #f0f0f0;
+  --muted: #090909;
+  --muted-foreground: #a1a4a5;
+  --accent: #090909;
+  --accent-foreground: #ebeced;
+  --destructive: #f87171;
+  --border: #292d30;
+  --input: #292d30;
+  --ring: #ebeced;
+  --chart-1: #ebeced;
+  --chart-2: #9281f7;
+  --chart-3: #3bd88c;
+  --chart-4: #b0b1b2;
+  --chart-5: #818282;
+  --sidebar: #090909;
+  --sidebar-foreground: #ebeced;
+  --sidebar-primary: #ebeced;
+  --sidebar-primary-foreground: #000000;
+  --sidebar-accent: #131313;
+  --sidebar-accent-foreground: #ebeced;
+  --sidebar-border: #292d30;
+  --sidebar-ring: #ebeced;
+}
+
+@theme inline {
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Domaine", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

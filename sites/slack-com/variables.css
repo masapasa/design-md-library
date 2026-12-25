@@ -1,0 +1,105 @@
+/* Design tokens of slack.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+:root {
+  color-scheme: light;
+
+  --color-background: #ffffff;
+  --color-inverse: #481a54;
+  --color-text: #181818;
+  --color-border: #e5e5e5;
+  --color-primary: #730394;
+  --color-on-primary: #ffffff;
+  --color-link: #0b5cab;
+  --color-accent-1: #481a54;
+  --color-accent-2: #9602c7;
+  --color-primary-hover: #491a55;
+
+  --font-heading: "ITC Avant Garde", "Poppins", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "Salesforce Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(32px, 1.257rem + 3.048vw, 64px);
+  --text-h2: clamp(28px, 1.657rem + 0.381vw, 32px);
+  --text-h3: 24px;
+  --text-body: 18px;
+  --text-small: 16px;
+  --text-nav: 15px;
+  --text-button: 14px;
+
+  --radius-sm: 4px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --radius-full: 9999px;
+  --shadow-md: 0 0 32px rgba(24, 24, 24, 0.1);
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 10px;
+  --space-md: 13px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 58px;
+  --space-3xl: 72px;
+  --transition: 420ms cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+/* The page in these tokens. Take what you need. */
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font: 400 var(--text-body) var(--font-body);
+}
+h1 {
+  font: 700 var(--text-display)/1.06 var(--font-heading);
+  letter-spacing: -0.012em;
+  text-wrap: balance;
+}
+h2 {
+  font: 700 var(--text-h2)/1.25 var(--font-heading);
+  letter-spacing: -0.012em;
+  text-wrap: balance;
+}
+h3 {
+  font: 600 var(--text-h3)/1.33 var(--font-heading);
+  letter-spacing: -0.004em;
+  text-wrap: balance;
+}
+a {
+  color: var(--color-link);
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 57px;
+  padding: 19px 40px;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font: 700 14px "Salesforce Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+.button:hover {
+  background: var(--color-primary-hover);
+}
+.button-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 57px;
+  padding: 19px 40px;
+  border: 1px solid #730394;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: #730394;
+  font: 700 14px "Salesforce Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+.card {
+  padding: 24px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-background);
+}

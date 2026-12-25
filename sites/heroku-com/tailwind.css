@@ -1,0 +1,57 @@
+/* Tailwind CSS v4 theme of heroku.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #ffffff;
+  --color-surface: #f9f9fb;
+  --color-text: #181818;
+  --color-muted: #333d47;
+  --color-border: #dddddd;
+  --color-primary: #0176d3;
+  --color-on-primary: #ffffff;
+  --color-accent-1: #300b60;
+  --color-accent-2: #5a1ba9;
+  --color-primary-hover: #0b5cab;
+
+  --font-sans: "Salesforce Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "ITC Avant Garde", "Poppins", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "Menlo", ui-monospace, Menlo, Consolas, monospace;
+
+  --text-display: clamp(30px, 1.643rem + 0.952vw, 40px);
+  --text-display--line-height: 1.2;
+  --text-display--font-weight: 600;
+  --text-h2: clamp(24px, 1.314rem + 0.762vw, 32px);
+  --text-h2--line-height: 1.25;
+  --text-h2--font-weight: 600;
+  --text-h3: 24px;
+  --text-h3--line-height: 1.33;
+  --text-h3--font-weight: 600;
+  --text-h4: 16px;
+  --text-h4--line-height: 1.5;
+  --text-h4--letter-spacing: 0.005em;
+  --text-h4--font-weight: 600;
+  --text-body: 16px;
+  --text-body--line-height: 1.6;
+  --text-body--font-weight: 400;
+  --text-small: 15px;
+  --text-small--line-height: 1.33;
+  --text-small--font-weight: 400;
+  --text-nav: 14px;
+  --text-nav--line-height: 1;
+  --text-nav--letter-spacing: 0.018em;
+  --text-nav--font-weight: 400;
+  --text-button: 16px;
+  --text-button--line-height: 1.5;
+  --text-button--letter-spacing: -0.002em;
+  --text-button--font-weight: 700;
+  --text-code: 16px;
+  --text-code--line-height: 1.6;
+  --text-code--font-weight: 400;
+
+  --radius-md: 4px;
+  --radius-full: 9999px;
+  --shadow-md: 0 10px 15px rgba(0, 0, 0, 0.1), 0 4px 6px rgba(0, 0, 0, 0.05);
+  --spacing: 5px;
+}
+
+/* Example: <a class="inline-flex items-center rounded-md bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

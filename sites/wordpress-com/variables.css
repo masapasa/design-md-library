@@ -1,0 +1,94 @@
+/* Design tokens of wordpress.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+:root {
+  color-scheme: light;
+
+  --color-background: #ffffff;
+  --color-surface: #f6f7f7;
+  --color-text: #101517;
+  --color-muted: #3c434a;
+  --color-border: #c3c4c7;
+  --color-primary: #3858e9;
+  --color-on-primary: #ffffff;
+
+  --font-heading: "Recoleta", "Fraunces", Georgia, serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(60px, 2.821rem + 3.81vw, 100px);
+  --text-h2: clamp(32px, 1.443rem + 2.286vw, 56px);
+  --text-h3: clamp(20px, 0.971rem + 1.143vw, 32px);
+  --text-body: clamp(16px, 0.954rem + 0.19vw, 18px);
+  --text-small: 14px;
+  --text-nav: 13px;
+  --text-button: 16px;
+
+  --radius-sm: 4px;
+  --radius-md: 9px;
+  --radius-lg: 16px;
+  --radius-full: 9999px;
+  --shadow-sm: 0 11px 28px rgba(0, 0, 0, 0.35), 0 1px 4px rgba(0, 0, 0, 0.2);
+  --shadow-md: 0 10px 30px rgba(16, 21, 23, 0.18);
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 17px;
+  --space-lg: 23px;
+  --space-xl: 30px;
+  --space-2xl: 96px;
+  --transition: 150ms ease-out;
+}
+
+/* The page in these tokens. Take what you need. */
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font: 400 var(--text-body)/1.44 var(--font-body);
+}
+h1 {
+  font: 400 var(--text-display)/1 var(--font-heading);
+  text-wrap: balance;
+}
+h2 {
+  font: 400 var(--text-h2)/1.14 var(--font-heading);
+  text-wrap: balance;
+}
+h3 {
+  font: 400 var(--text-h3)/1.25 var(--font-heading);
+  text-wrap: balance;
+}
+small {
+  color: var(--color-muted);
+  font: 400 var(--text-small)/2 var(--font-body);
+  letter-spacing: 0.01em;
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 12px 36px;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font: 500 16px "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.button-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 12px 36px;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: #101517;
+  color: #ffffff;
+  font: 500 16px "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.card {
+  padding: 23px;
+  border: 0;
+  border-radius: var(--radius-md);
+  background: var(--color-background);
+}

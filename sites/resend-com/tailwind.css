@@ -1,0 +1,55 @@
+/* Tailwind CSS v4 theme of resend.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #000000;
+  --color-text: #ebeced;
+  --color-muted: #a1a4a5;
+  --color-border: #292d30;
+  --color-primary: #ebeced;
+  --color-on-primary: #000000;
+  --color-accent-1: #9281f7;
+  --color-accent-2: #3bd88c;
+
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Domaine", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "Commit Mono", ui-monospace, Menlo, Consolas, monospace;
+
+  --text-display: clamp(64px, 3.257rem + 3.048vw, 96px);
+  --text-display--line-height: 1;
+  --text-display--letter-spacing: -0.01em;
+  --text-display--font-weight: 400;
+  --text-h2: clamp(48px, 2.814rem + 0.762vw, 56px);
+  --text-h2--line-height: 1.2;
+  --text-h2--letter-spacing: -0.05em;
+  --text-h2--font-weight: 400;
+  --text-h3: 20px;
+  --text-h3--line-height: 1;
+  --text-h3--font-weight: 400;
+  --text-body: clamp(16px, 0.954rem + 0.19vw, 18px);
+  --text-body--line-height: 1.5;
+  --text-body--font-weight: 400;
+  --text-small: 14px;
+  --text-small--line-height: 1.6;
+  --text-small--font-weight: 400;
+  --text-nav: 14px;
+  --text-nav--line-height: 1.43;
+  --text-nav--font-weight: 500;
+  --text-button: 16px;
+  --text-button--line-height: 1.5;
+  --text-button--font-weight: 600;
+  --text-code: 12px;
+  --text-code--line-height: 1.33;
+  --text-code--font-weight: 400;
+
+  --radius-xs: 6px;
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+  --shadow-md: 0 1px 3px rgba(0, 0, 0, 0.1), 0 1px 2px -1px rgba(0, 0, 0, 0.1);
+  --spacing: 4px;
+}
+
+/* Example: <a class="inline-flex items-center rounded-lg bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

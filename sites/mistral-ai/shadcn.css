@@ -1,0 +1,75 @@
+/* shadcn/ui theme of mistral.ai, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0rem;
+  --background: #fbfbf8;
+  --foreground: #18181b;
+  --card: #fbfbf8;
+  --card-foreground: #18181b;
+  --popover: #fbfbf8;
+  --popover-foreground: #18181b;
+  --primary: #09090b;
+  --primary-foreground: #ffffff;
+  --secondary: #f5f4ef;
+  --secondary-foreground: #18181b;
+  --muted: #f5f4ef;
+  --muted-foreground: #71717b;
+  --accent: #f5f4ef;
+  --accent-foreground: #18181b;
+  --destructive: #c4001d;
+  --border: #e4e3de;
+  --input: #e4e3de;
+  --ring: #09090b;
+  --chart-1: #09090b;
+  --chart-2: #c4001d;
+  --chart-3: #ff8204;
+  --chart-4: #ff5229;
+  --chart-5: #ffaf01;
+  --sidebar: #f5f4ef;
+  --sidebar-foreground: #18181b;
+  --sidebar-primary: #09090b;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #e9e9e6;
+  --sidebar-accent-foreground: #18181b;
+  --sidebar-border: #e4e3de;
+  --sidebar-ring: #09090b;
+}
+
+.dark {
+  --background: #101013;
+  --foreground: #fafaf4;
+  --card: #1a1a1e;
+  --card-foreground: #fafaf4;
+  --popover: #1a1a1e;
+  --popover-foreground: #fafaf4;
+  --primary: #f1f1f3;
+  --primary-foreground: #1a1a1e;
+  --secondary: #1a1a1e;
+  --secondary-foreground: #fafaf4;
+  --muted: #1a1a1e;
+  --muted-foreground: #a1a1aa;
+  --accent: #1a1a1e;
+  --accent-foreground: #fafaf4;
+  --destructive: #c4001d;
+  --border: #27272b;
+  --input: #27272b;
+  --ring: #f1f1f3;
+  --chart-1: #f1f1f3;
+  --chart-2: #c4001d;
+  --chart-3: #ff8204;
+  --chart-4: #ff5229;
+  --chart-5: #ffaf01;
+  --sidebar: #1a1a1e;
+  --sidebar-foreground: #fafaf4;
+  --sidebar-primary: #f1f1f3;
+  --sidebar-primary-foreground: #1a1a1e;
+  --sidebar-accent: #232325;
+  --sidebar-accent-foreground: #fafaf4;
+  --sidebar-border: #27272b;
+  --sidebar-ring: #f1f1f3;
+}
+
+@theme inline {
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "ALT Mistral", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

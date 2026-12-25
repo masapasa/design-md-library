@@ -1,0 +1,75 @@
+/* shadcn/ui theme of svelte.dev, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.625rem;
+  --background: #ffffff;
+  --foreground: #262626;
+  --card: #ffffff;
+  --card-foreground: #262626;
+  --popover: #ffffff;
+  --popover-foreground: #262626;
+  --primary: #d43008;
+  --primary-foreground: #ffffff;
+  --secondary: #f6f6f6;
+  --secondary-foreground: #262626;
+  --muted: #f6f6f6;
+  --muted-foreground: #666666;
+  --accent: #f6f6f6;
+  --accent-foreground: #262626;
+  --destructive: #d43008;
+  --border: #e5e5e5;
+  --input: #e5e5e5;
+  --ring: #d43008;
+  --chart-1: #d43008;
+  --chart-2: #df6446;
+  --chart-3: #e78d77;
+  --chart-4: #eeac9c;
+  --chart-5: #f4cbc1;
+  --sidebar: #f6f6f6;
+  --sidebar-foreground: #262626;
+  --sidebar-primary: #d43008;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #eeeeee;
+  --sidebar-accent-foreground: #262626;
+  --sidebar-border: #e5e5e5;
+  --sidebar-ring: #d43008;
+}
+
+.dark {
+  --background: #1c1e22;
+  --foreground: #cacbce;
+  --card: #23272f;
+  --card-foreground: #cacbce;
+  --popover: #23272f;
+  --popover-foreground: #cacbce;
+  --primary: #f96743;
+  --primary-foreground: #111111;
+  --secondary: #23272f;
+  --secondary-foreground: #cacbce;
+  --muted: #23272f;
+  --muted-foreground: #a1a4aa;
+  --accent: #23272f;
+  --accent-foreground: #cacbce;
+  --destructive: #f96743;
+  --border: #313337;
+  --input: #313337;
+  --ring: #f96743;
+  --chart-1: #f96743;
+  --chart-2: #c2553b;
+  --chart-3: #964634;
+  --chart-4: #743b2f;
+  --chart-5: #53302a;
+  --sidebar: #23272f;
+  --sidebar-foreground: #cacbce;
+  --sidebar-primary: #f96743;
+  --sidebar-primary-foreground: #111111;
+  --sidebar-accent: #2a2c30;
+  --sidebar-accent-foreground: #cacbce;
+  --sidebar-border: #313337;
+  --sidebar-ring: #f96743;
+}
+
+@theme inline {
+  --font-sans: "Georgia", "Gelasio", Georgia, serif;
+  --font-heading: "DM Serif Display", Georgia, serif;
+}

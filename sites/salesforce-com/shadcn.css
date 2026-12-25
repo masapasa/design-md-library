@@ -1,0 +1,41 @@
+/* shadcn/ui theme of salesforce.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.625rem;
+  --background: #ffffff;
+  --foreground: #023248;
+  --card: #ffffff;
+  --card-foreground: #023248;
+  --popover: #ffffff;
+  --popover-foreground: #023248;
+  --primary: #066afe;
+  --primary-foreground: #ffffff;
+  --secondary: #ffffff;
+  --secondary-foreground: #023248;
+  --muted: #eaf5fe;
+  --muted-foreground: #5b7a88;
+  --accent: #eaf5fe;
+  --accent-foreground: #023248;
+  --destructive: #dc2626;
+  --border: #e1e6e9;
+  --input: #e1e6e9;
+  --ring: #066afe;
+  --chart-1: #066afe;
+  --chart-2: #520170;
+  --chart-3: #001e5b;
+  --chart-4: #04e1cb;
+  --chart-5: #730393;
+  --sidebar: #eaf5fe;
+  --sidebar-foreground: #023248;
+  --sidebar-primary: #066afe;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #ebeff0;
+  --sidebar-accent-foreground: #023248;
+  --sidebar-border: #e1e6e9;
+  --sidebar-ring: #066afe;
+}
+
+@theme inline {
+  --font-sans: "Salesforce Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "ITC Avant Garde", "Poppins", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

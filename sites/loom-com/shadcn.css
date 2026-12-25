@@ -1,0 +1,41 @@
+/* shadcn/ui theme of loom.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.625rem;
+  --background: #ffffff;
+  --foreground: #101214;
+  --card: #ffffff;
+  --card-foreground: #101214;
+  --popover: #ffffff;
+  --popover-foreground: #101214;
+  --primary: #1868db;
+  --primary-foreground: #ffffff;
+  --secondary: #e9f2fe;
+  --secondary-foreground: #000000;
+  --muted: #e9f2fe;
+  --muted-foreground: #646566;
+  --accent: #e9f2fe;
+  --accent-foreground: #101214;
+  --destructive: #dc2626;
+  --border: #e2e3e3;
+  --input: #e2e3e3;
+  --ring: #1868db;
+  --chart-1: #1868db;
+  --chart-2: #528ee4;
+  --chart-3: #80aceb;
+  --chart-4: #a3c3f1;
+  --chart-5: #c5d9f6;
+  --sidebar: #e9f2fe;
+  --sidebar-foreground: #101214;
+  --sidebar-primary: #1868db;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #ececec;
+  --sidebar-accent-foreground: #101214;
+  --sidebar-border: #e2e3e3;
+  --sidebar-ring: #1868db;
+}
+
+@theme inline {
+  --font-sans: "Charlie Text", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Charlie Display", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

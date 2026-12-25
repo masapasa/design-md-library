@@ -1,0 +1,52 @@
+/* Tailwind CSS v4 theme of redis.io, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #091a23;
+  --color-surface: #0d212c;
+  --color-text: #ffffff;
+  --color-muted: #b9c2c6;
+  --color-border: #163341;
+  --color-primary: #ff4438;
+  --color-on-primary: #111111;
+  --color-accent-1: #dcff1e;
+  --color-primary-hover: #8a221c;
+
+  --font-sans: "Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Primary", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "Space Mono", ui-monospace, Menlo, Consolas, monospace;
+
+  --text-display: clamp(64px, 3.164rem + 3.429vw, 100px);
+  --text-display--line-height: 0.9;
+  --text-display--letter-spacing: -0.01em;
+  --text-display--font-weight: 700;
+  --text-h2: clamp(24px, 1.314rem + 0.762vw, 32px);
+  --text-h2--line-height: 1.2;
+  --text-h2--font-weight: 500;
+  --text-h3: 20px;
+  --text-h3--line-height: 1.5;
+  --text-h3--font-weight: 500;
+  --text-body: 16px;
+  --text-body--line-height: 1.5;
+  --text-body--font-weight: 400;
+  --text-small: 14px;
+  --text-small--line-height: 1.5;
+  --text-small--font-weight: 400;
+  --text-nav: 14px;
+  --text-nav--line-height: 1.5;
+  --text-nav--font-weight: 400;
+  --text-button: 14px;
+  --text-button--line-height: 1.5;
+  --text-button--font-weight: 400;
+  --text-code: 12px;
+  --text-code--line-height: 1.5;
+  --text-code--font-weight: 400;
+
+  --radius-sm: 4px;
+  --radius-md: 5px;
+  --radius-lg: 10px;
+  --radius-full: 9999px;
+  --spacing: 4px;
+}
+
+/* Example: <a class="inline-flex items-center rounded-md bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

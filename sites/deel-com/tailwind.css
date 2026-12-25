@@ -1,0 +1,62 @@
+/* Tailwind CSS v4 theme of deel.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #ffffff;
+  --color-surface: #f7f5f2;
+  --color-inverse: #1b1b1b;
+  --color-text: #1b1b1b;
+  --color-muted: #5f5f5f;
+  --color-border: #dbd7d1;
+  --color-primary: #1b1b1b;
+  --color-on-primary: #ffffff;
+  --color-accent-1: #201547;
+  --color-accent-2: #ffe27c;
+  --color-accent-3: #452995;
+  --color-primary-hover: #4e4e4e;
+
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Bagoss Condensed", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(38px, 1.869rem + 2.076vw, 59.8px);
+  --text-display--line-height: 1.05;
+  --text-display--letter-spacing: -0.003em;
+  --text-display--font-weight: 500;
+  --text-h2: clamp(28px, 1.379rem + 1.524vw, 44px);
+  --text-h2--line-height: 1.05;
+  --text-h2--letter-spacing: -0.005em;
+  --text-h2--font-weight: 500;
+  --text-h3: clamp(20px, 1.157rem + 0.381vw, 24px);
+  --text-h3--line-height: 1.15;
+  --text-h3--font-weight: 500;
+  --text-h4: 16px;
+  --text-h4--line-height: 1.15;
+  --text-h4--font-weight: 500;
+  --text-body: clamp(14px, 0.829rem + 0.19vw, 16px);
+  --text-body--line-height: 1.7;
+  --text-body--letter-spacing: -0.005em;
+  --text-body--font-weight: 400;
+  --text-small: 14px;
+  --text-small--line-height: 1.7;
+  --text-small--font-weight: 400;
+  --text-nav: 15px;
+  --text-nav--line-height: 1.6;
+  --text-nav--letter-spacing: 0.025em;
+  --text-nav--font-weight: 500;
+  --text-button: 14px;
+  --text-button--line-height: 1.7;
+  --text-button--letter-spacing: 0.015em;
+  --text-button--font-weight: 500;
+
+  --radius-sm: 4px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+  --shadow-sm: 0 2px 8px rgba(27, 27, 27, 0.04), 0 8px 16px rgba(27, 27, 27, 0.04);
+  --shadow-md: 0 1.2px 19.2px rgba(27, 27, 27, 0.05), 0 9.6px 19.2px rgba(27, 27, 27, 0.16);
+  --shadow-lg: 0 16px 32px rgba(27, 27, 27, 0.16), 0 2px 32px rgba(27, 27, 27, 0.05);
+  --spacing: 4px;
+}
+
+/* Example: <a class="inline-flex items-center rounded-full bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

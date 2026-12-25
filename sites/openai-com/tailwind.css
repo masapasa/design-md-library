@@ -1,0 +1,62 @@
+/* Tailwind CSS v4 theme of openai.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #ffffff;
+  --color-text: #000000;
+  --color-muted: #666666;
+  --color-border: #e0e0e0;
+  --color-primary: #000000;
+  --color-on-primary: #ffffff;
+
+  --font-sans: "OpenAI Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "OpenAI Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(32.2px, 1.646rem + 1.505vw, 48px);
+  --text-display--line-height: 1.2;
+  --text-display--letter-spacing: -0.02em;
+  --text-display--font-weight: 500;
+  --text-h2: clamp(32.2px, 1.646rem + 1.505vw, 48px);
+  --text-h2--line-height: 1.2;
+  --text-h2--letter-spacing: -0.02em;
+  --text-h2--font-weight: 500;
+  --text-h3: 24px;
+  --text-h3--line-height: 1.1;
+  --text-h3--letter-spacing: -0.02em;
+  --text-h3--font-weight: 500;
+  --text-body: 20px;
+  --text-body--line-height: 1.1;
+  --text-body--letter-spacing: -0.018em;
+  --text-body--font-weight: 500;
+  --text-small: 14px;
+  --text-small--line-height: 1.4;
+  --text-small--font-weight: 500;
+  --text-nav: 13px;
+  --text-nav--line-height: 1.51;
+  --text-nav--font-weight: 500;
+  --text-button: 14px;
+  --text-button--line-height: 1;
+  --text-button--font-weight: 500;
+
+  --radius-md: 8px;
+  --radius-full: 9999px;
+  --shadow-sm: 0 4px 6px rgba(0, 0, 0, 0.02), 0 0 2px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 3px 6px rgba(0, 0, 0, 0.04), 0 4px 80px 8px rgba(0, 0, 0, 0.04), 0 0 1px rgba(0, 0, 0, 0.62);
+  --container-page: 1376px;
+  --spacing: 4px;
+}
+
+@layer theme {
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --color-background: #000000;
+      --color-text: #ffffff;
+      --color-muted: #999999;
+      --color-border: #333333;
+      --color-primary: #ffffff;
+      --color-on-primary: #000000;
+    }
+  }
+}
+
+/* Example: <a class="inline-flex items-center rounded-full bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

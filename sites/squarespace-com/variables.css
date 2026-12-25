@@ -1,0 +1,95 @@
+/* Design tokens of squarespace.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+:root {
+  color-scheme: dark;
+
+  --color-background: #000000;
+  --color-inverse: #ffffff;
+  --color-text: #ffffff;
+  --color-muted: #898989;
+  --color-primary: #ffffff;
+  --color-on-primary: #000000;
+
+  --font-heading: "Clarkson", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "Clarkson", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(42.4px, 2.149rem + 2.057vw, 64px);
+  --text-h2: clamp(26px, 1.3rem + 1.333vw, 40px);
+  --text-h3: clamp(18px, 1.079rem + 0.19vw, 20px);
+  --text-body: 15px;
+  --text-small: 12px;
+  --text-nav: 14px;
+  --text-button: 14px;
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-full: 9999px;
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 23px;
+  --space-xl: 30px;
+  --space-2xl: 40px;
+  --space-3xl: 77px;
+  --container: 893px;
+  --transition: 300ms ease;
+}
+
+/* The page in these tokens. Take what you need. */
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font: 400 var(--text-body)/1.4 var(--font-body);
+  letter-spacing: -0.001em;
+}
+h1 {
+  font: 300 var(--text-display)/1.04 var(--font-heading);
+  letter-spacing: -0.06em;
+  text-wrap: balance;
+}
+h2 {
+  font: 400 var(--text-h2)/1.08 var(--font-heading);
+  letter-spacing: -0.04em;
+  text-wrap: balance;
+}
+h3 {
+  font: 500 var(--text-h3)/1.2 var(--font-heading);
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+small {
+  color: var(--color-muted);
+  font: 400 var(--text-small)/1.4 var(--font-body);
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 60px;
+  padding: 23px 28px;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font: 500 14px "Clarkson", system-ui, -apple-system, "Segoe UI", sans-serif;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+.card {
+  padding: 24px;
+  border: 0;
+  border-radius: var(--radius-md);
+  background: #2f2f2f;
+}
+input,
+textarea,
+select {
+  min-height: 62px;
+  padding: 0 0px;
+  border: 0;
+  border-radius: 8px;
+  background: #333333;
+  color: #ffffff;
+  font: inherit;
+}

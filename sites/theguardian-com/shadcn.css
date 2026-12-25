@@ -1,0 +1,41 @@
+/* shadcn/ui theme of theguardian.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.625rem;
+  --background: #ffffff;
+  --foreground: #121212;
+  --card: #ffffff;
+  --card-foreground: #121212;
+  --popover: #ffffff;
+  --popover-foreground: #121212;
+  --primary: #ffe500;
+  --primary-foreground: #052962;
+  --secondary: #f6f6f6;
+  --secondary-foreground: #121212;
+  --muted: #f6f6f6;
+  --muted-foreground: #707070;
+  --accent: #f6f6f6;
+  --accent-foreground: #121212;
+  --destructive: #dc2626;
+  --border: #bababa;
+  --input: #bababa;
+  --ring: #ffe500;
+  --chart-1: #ffe500;
+  --chart-2: #052962;
+  --chart-3: #c74600;
+  --chart-4: #0077b6;
+  --chart-5: #bb3b80;
+  --sidebar: #f6f6f6;
+  --sidebar-foreground: #121212;
+  --sidebar-primary: #ffe500;
+  --sidebar-primary-foreground: #052962;
+  --sidebar-accent: #ececec;
+  --sidebar-accent-foreground: #121212;
+  --sidebar-border: #bababa;
+  --sidebar-ring: #ffe500;
+}
+
+@theme inline {
+  --font-sans: "Guardian Text Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "GH Guardian Headline", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

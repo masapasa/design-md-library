@@ -1,0 +1,134 @@
+/* Design tokens of coursera.org, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+:root {
+  color-scheme: light;
+
+  --color-background: #ffffff;
+  --color-surface: #f0f6ff;
+  --color-inverse: #0d0f12;
+  --color-text: #0d0f12;
+  --color-muted: #48546e;
+  --color-border: #c1cbdb;
+  --color-primary: #0056d2;
+  --color-on-primary: #ffffff;
+  --color-accent-1: #002457;
+  --color-accent-2: #1e6a16;
+  --color-accent-3: #841525;
+  --color-accent-4: #8e4209;
+
+  --font-heading: "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(20px, 1.064rem + 0.762vw, 28px);
+  --text-h2: 28px;
+  --text-h3: 20px;
+  --text-h4: 16px;
+  --text-body: 16px;
+  --text-small: 14px;
+  --text-nav: 16px;
+  --text-button: 14px;
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 10px;
+  --radius-xl: 16px;
+  --radius-full: 9999px;
+  --space-xs: 4px;
+  --space-sm: 6px;
+  --space-md: 8px;
+  --space-lg: 10px;
+  --space-xl: 14px;
+  --space-2xl: 48px;
+  --container: 1313px;
+  --transition: 300ms cubic-bezier(0, 0, 0.5, 1);
+}
+
+.dark {
+  color-scheme: dark;
+  --color-background: #000000;
+  --color-inverse: #ffffff;
+  --color-text: #f2f5fa;
+  --color-heading: #ffffff;
+  --color-muted: #8495b0;
+  --color-border: #31394a;
+  --color-primary: #87b8ff;
+  --color-on-primary: #000000;
+}
+
+/* The page in these tokens. Take what you need. */
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font: 400 var(--text-body)/1.5 var(--font-body);
+}
+h1 {
+  color: var(--color-heading);
+  font: 600 var(--text-display)/1.14 var(--font-heading);
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+h2 {
+  color: var(--color-heading);
+  font: 600 var(--text-h2)/1.14 var(--font-heading);
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+h3 {
+  color: var(--color-heading);
+  font: 600 var(--text-h3)/1.2 var(--font-heading);
+  letter-spacing: -0.003em;
+  text-wrap: balance;
+}
+h4 {
+  color: var(--color-heading);
+  font: 600 var(--text-h4)/1.25 var(--font-heading);
+  letter-spacing: -0.003em;
+  text-wrap: balance;
+}
+small {
+  color: var(--color-muted);
+  font: 400 var(--text-small)/1.43 var(--font-body);
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 36px;
+  padding: 8px 16px;
+  border: 1px solid #0056d2;
+  border-radius: var(--radius-md);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font: 600 14px "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.button-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 38px;
+  padding: 8px 12px;
+  border: 1px solid #f0f6ff;
+  border-radius: var(--radius-full);
+  background: #f0f6ff;
+  color: #0d0f12;
+  font: 400 14px "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.card {
+  padding: 8px;
+  border: 0;
+  border-radius: var(--radius-md);
+  background: var(--color-background);
+}
+input,
+textarea,
+select {
+  min-height: 44px;
+  padding: 0 12px;
+  border: 1px solid #e9eef7;
+  border-radius: 9999px;
+  background: #ffffff;
+  color: #0d0f12;
+  font: inherit;
+}

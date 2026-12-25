@@ -1,0 +1,54 @@
+/* Tailwind CSS v4 theme of gusto.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #fdfdfb;
+  --color-surface: #f7f5f2;
+  --color-inverse: #03393d;
+  --color-text: #1c1b1a;
+  --color-muted: #6f6965;
+  --color-border: #d1cecc;
+  --color-primary: #0f6469;
+  --color-on-primary: #ffffff;
+  --color-accent-1: #84dbc5;
+
+  --font-sans: "Matter", "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Boogy Brut", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(52px, 1.904rem + 5.524vw, 110px);
+  --text-display--line-height: 1.05;
+  --text-display--letter-spacing: -0.023em;
+  --text-display--font-weight: 500;
+  --text-h2: clamp(52px, 2.786rem + 1.905vw, 72px);
+  --text-h2--line-height: 1;
+  --text-h2--font-weight: 500;
+  --text-h3: 20px;
+  --text-h3--line-height: 1.2;
+  --text-h3--font-weight: 500;
+  --text-h4: 16px;
+  --text-h4--line-height: 1.15;
+  --text-h4--font-weight: 600;
+  --text-body: 16px;
+  --text-body--line-height: 1.4;
+  --text-body--font-weight: 400;
+  --text-small: 14px;
+  --text-small--line-height: 1.5;
+  --text-small--font-weight: 400;
+  --text-nav: 16px;
+  --text-nav--line-height: 1.5;
+  --text-nav--font-weight: 500;
+  --text-button: 16px;
+  --text-button--line-height: 1.5;
+  --text-button--font-weight: 500;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-full: 9999px;
+  --shadow-sm: 0 2px 12px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 -2px 16px rgba(28, 28, 28, 0.08), 0 12px 24px rgba(28, 28, 28, 0.12), 0 8px 16px rgba(28, 28, 28, 0.08);
+  --container-page: 1408px;
+  --spacing: 4px;
+}
+
+/* Example: <a class="inline-flex items-center rounded-md bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

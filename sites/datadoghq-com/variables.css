@@ -1,0 +1,104 @@
+/* Design tokens of datadoghq.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+:root {
+  color-scheme: light;
+
+  --color-background: #ffffff;
+  --color-surface: #f6f5f4;
+  --color-inverse: #110617;
+  --color-text: #000000;
+  --color-muted: #616161;
+  --color-border: #e0e0e0;
+  --color-primary: #000000;
+  --color-on-primary: #ffffff;
+  --color-accent-1: #0e0029;
+  --color-accent-2: #00204f;
+  --color-accent-3: #b37bff;
+  --color-accent-4: #c3b5ff;
+  --color-accent-5: #5cb6ff;
+
+  --font-heading: "National", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "National", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(54px, 2.771rem + 2.476vw, 80px);
+  --text-h2: clamp(36px, 1.693rem + 2.286vw, 60px);
+  --text-h3: clamp(24px, 1.407rem + 0.381vw, 28px);
+  --text-body: clamp(16px, 0.907rem + 0.381vw, 20px);
+  --text-small: 14px;
+  --text-nav: 18px;
+  --text-button: 16px;
+
+  --radius-none: 0px;
+  --radius-md: 4px;
+  --radius-full: 9999px;
+  --shadow-md: 0 0 8px 8px rgba(0, 0, 0, 0.07);
+  --space-2xs: 4px;
+  --space-xs: 6px;
+  --space-sm: 8px;
+  --space-md: 12px;
+  --space-lg: 16px;
+  --space-xl: 20px;
+  --space-2xl: 28px;
+  --space-3xl: 36px;
+  --transition: 240ms cubic-bezier(0, 0, 0.2, 1);
+}
+
+/* The page in these tokens. Take what you need. */
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font: 400 var(--text-body)/1.4 var(--font-body);
+}
+h1 {
+  font: 700 var(--text-display)/0.9 var(--font-heading);
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+h2 {
+  font: 700 var(--text-h2)/0.93 var(--font-heading);
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+h3 {
+  font: 700 var(--text-h3)/1 var(--font-heading);
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+small {
+  color: var(--color-muted);
+  font: 400 var(--text-small)/1.29 var(--font-body);
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  padding: 0px 20px;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font: 700 16px "National", system-ui, -apple-system, "Segoe UI", sans-serif;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+.button-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  padding: 0px 20px;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: #ffffff;
+  color: #000000;
+  font: 700 16px "National", system-ui, -apple-system, "Segoe UI", sans-serif;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+.card {
+  padding: 28px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-none);
+  background: #fafafa;
+}

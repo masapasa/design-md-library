@@ -1,0 +1,74 @@
+/* shadcn/ui theme of raycast.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.5rem;
+  --background: #07080a;
+  --foreground: #ffffff;
+  --card: #07080a;
+  --card-foreground: #ffffff;
+  --popover: #07080a;
+  --popover-foreground: #ffffff;
+  --primary: #e6e6e6;
+  --primary-foreground: #2f3031;
+  --secondary: #202123;
+  --secondary-foreground: #ffffff;
+  --muted: #202123;
+  --muted-foreground: #6a6b6c;
+  --accent: #202123;
+  --accent-foreground: #ffffff;
+  --destructive: #f87171;
+  --border: #161719;
+  --input: #050608;
+  --ring: #e6e6e6;
+  --chart-1: #e6e6e6;
+  --chart-2: #8cd6ff;
+  --chart-3: #aeafaf;
+  --chart-4: #828283;
+  --chart-5: #606162;
+  --sidebar: #202123;
+  --sidebar-foreground: #ffffff;
+  --sidebar-primary: #e6e6e6;
+  --sidebar-primary-foreground: #2f3031;
+  --sidebar-accent: #1b1c1e;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #161719;
+  --sidebar-ring: #e6e6e6;
+}
+
+.dark {
+  --background: #07080a;
+  --foreground: #ffffff;
+  --card: #07080a;
+  --card-foreground: #ffffff;
+  --popover: #07080a;
+  --popover-foreground: #ffffff;
+  --primary: #e6e6e6;
+  --primary-foreground: #2f3031;
+  --secondary: #202123;
+  --secondary-foreground: #ffffff;
+  --muted: #202123;
+  --muted-foreground: #6a6b6c;
+  --accent: #202123;
+  --accent-foreground: #ffffff;
+  --destructive: #f87171;
+  --border: #161719;
+  --input: #050608;
+  --ring: #e6e6e6;
+  --chart-1: #e6e6e6;
+  --chart-2: #8cd6ff;
+  --chart-3: #aeafaf;
+  --chart-4: #828283;
+  --chart-5: #606162;
+  --sidebar: #202123;
+  --sidebar-foreground: #ffffff;
+  --sidebar-primary: #e6e6e6;
+  --sidebar-primary-foreground: #2f3031;
+  --sidebar-accent: #1b1c1e;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #161719;
+  --sidebar-ring: #e6e6e6;
+}
+
+@theme inline {
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

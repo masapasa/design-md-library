@@ -1,0 +1,44 @@
+/* Tailwind CSS v4 theme of theguardian.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #ffffff;
+  --color-surface: #f6f6f6;
+  --color-text: #121212;
+  --color-muted: #707070;
+  --color-border: #bababa;
+  --color-primary: #ffe500;
+  --color-on-primary: #052962;
+  --color-accent-1: #052962;
+  --color-accent-2: #c74600;
+  --color-accent-3: #0077b6;
+  --color-accent-4: #bb3b80;
+  --color-primary-hover: #ffd213;
+
+  --font-sans: "Guardian Text Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "GH Guardian Headline", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: 28px;
+  --text-display--line-height: 1.15;
+  --text-display--font-weight: 500;
+  --text-h2: 20px;
+  --text-h2--line-height: 1.3;
+  --text-h2--font-weight: 700;
+  --text-h3: 15px;
+  --text-h3--line-height: 1;
+  --text-h3--font-weight: 400;
+  --text-body: 14px;
+  --text-body--line-height: 1.3;
+  --text-body--font-weight: 400;
+  --text-small: 12px;
+  --text-small--line-height: 1.3;
+  --text-small--font-weight: 700;
+  --text-button: 14px;
+  --text-button--line-height: 1.3;
+  --text-button--font-weight: 700;
+
+  --radius-full: 9999px;
+  --spacing: 4px;
+}
+
+/* Example: <a class="inline-flex items-center rounded-full bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

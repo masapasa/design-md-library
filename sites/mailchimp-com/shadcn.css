@@ -1,0 +1,41 @@
+/* shadcn/ui theme of mailchimp.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 1rem;
+  --background: #f5f5f5;
+  --foreground: #231e15;
+  --card: #ffffff;
+  --card-foreground: #231e15;
+  --popover: #ffffff;
+  --popover-foreground: #231e15;
+  --primary: #ffe01b;
+  --primary-foreground: #231e15;
+  --secondary: #231e15;
+  --secondary-foreground: #ffffff;
+  --muted: #ffffff;
+  --muted-foreground: #6d6963;
+  --accent: #ffffff;
+  --accent-foreground: #231e15;
+  --destructive: #dc2626;
+  --border: #ffffff;
+  --input: #bdbcb9;
+  --ring: #ffe01b;
+  --chart-1: #ffe01b;
+  --chart-2: #e7b75f;
+  --chart-3: #ac8949;
+  --chart-4: #fde552;
+  --chart-5: #fbe97d;
+  --sidebar: #ffffff;
+  --sidebar-foreground: #231e15;
+  --sidebar-primary: #ffe01b;
+  --sidebar-primary-foreground: #231e15;
+  --sidebar-accent: #e4e4e3;
+  --sidebar-accent-foreground: #231e15;
+  --sidebar-border: #ffffff;
+  --sidebar-ring: #ffe01b;
+}
+
+@theme inline {
+  --font-sans: "Tally", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Means", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

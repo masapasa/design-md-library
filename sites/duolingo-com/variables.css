@@ -1,0 +1,82 @@
+/* Design tokens of duolingo.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+:root {
+  color-scheme: light;
+
+  --color-background: #ffffff;
+  --color-inverse: #100f3e;
+  --color-text: #777777;
+  --color-heading: #58cc02;
+  --color-muted: #afafaf;
+  --color-border: #e5e5e5;
+  --color-primary: #58cc02;
+  --color-on-primary: #ffffff;
+  --color-accent-1: #a5ed6e;
+  --color-accent-2: #100f3e;
+  --color-accent-3: #1cb0f6;
+  --color-accent-4: #d7ffb8;
+  --color-accent-5: #042c60;
+
+  --font-heading: "Duolingo Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "Duolingo Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: 32px;
+  --text-body: 17px;
+  --text-small: 15px;
+  --text-nav: 15px;
+  --text-button: 15px;
+
+  --radius-md: 12px;
+  --space-2xs: 8px;
+  --space-xs: 10px;
+  --space-sm: 16px;
+  --space-md: 24px;
+  --space-lg: 32px;
+  --space-xl: 40px;
+  --space-2xl: 80px;
+  --space-3xl: 101px;
+  --transition: 200ms ease;
+}
+
+/* The page in these tokens. Take what you need. */
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font: 400 var(--text-body)/1.41 var(--font-body);
+}
+h1 {
+  color: var(--color-heading);
+  font: 700 var(--text-display) var(--font-heading);
+  text-wrap: balance;
+}
+small {
+  color: var(--color-muted);
+  font: 700 var(--text-small)/1.47 var(--font-body);
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 50px;
+  padding: 0px 16px;
+  border: 0;
+  border-radius: var(--radius-md);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font: 700 15px "Duolingo Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+.button-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 63px;
+  padding: 10px 14px;
+  border: 2px solid #e5e5e5;
+  border-radius: var(--radius-md);
+  background: #ffffff;
+  color: #4b4b4b;
+  font: 700 17px "Duolingo Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}

@@ -1,0 +1,41 @@
+/* shadcn/ui theme of heroku.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.25rem;
+  --background: #ffffff;
+  --foreground: #181818;
+  --card: #ffffff;
+  --card-foreground: #181818;
+  --popover: #ffffff;
+  --popover-foreground: #181818;
+  --primary: #0176d3;
+  --primary-foreground: #ffffff;
+  --secondary: #f9f9fb;
+  --secondary-foreground: #181818;
+  --muted: #f9f9fb;
+  --muted-foreground: #333d47;
+  --accent: #f9f9fb;
+  --accent-foreground: #181818;
+  --destructive: #dc2626;
+  --border: #dddddd;
+  --input: #dddddd;
+  --ring: #0176d3;
+  --chart-1: #0176d3;
+  --chart-2: #300b60;
+  --chart-3: #5a1ba9;
+  --chart-4: #4198de;
+  --chart-5: #73b4e7;
+  --sidebar: #f9f9fb;
+  --sidebar-foreground: #181818;
+  --sidebar-primary: #0176d3;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #ededed;
+  --sidebar-accent-foreground: #181818;
+  --sidebar-border: #dddddd;
+  --sidebar-ring: #0176d3;
+}
+
+@theme inline {
+  --font-sans: "Salesforce Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "ITC Avant Garde", "Poppins", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

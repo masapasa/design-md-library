@@ -1,0 +1,57 @@
+/* Tailwind CSS v4 theme of spiegel.de, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #f1efed;
+  --color-surface: #ffffff;
+  --color-text: #000000;
+  --color-muted: #5c5a58;
+  --color-border: #dddbd9;
+  --color-primary: #e64415;
+  --color-on-primary: #ffffff;
+
+  --font-sans: "DER SPIEGEL Sans UI", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "DER SPIEGEL Slab Cd UI", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(28px, 1.564rem + 0.762vw, 36px);
+  --text-display--line-height: 1.08;
+  --text-display--font-weight: 800;
+  --text-h2: clamp(24px, 1.314rem + 0.762vw, 32px);
+  --text-h2--line-height: 1.08;
+  --text-h2--font-weight: 700;
+  --text-h3: 20px;
+  --text-h3--line-height: 1.26;
+  --text-h3--font-weight: 700;
+  --text-body: 16px;
+  --text-body--line-height: 1.38;
+  --text-body--font-weight: 400;
+  --text-small: 14px;
+  --text-small--line-height: 1.26;
+  --text-small--font-weight: 400;
+  --text-nav: 16px;
+  --text-nav--line-height: 1.26;
+  --text-nav--font-weight: 700;
+  --text-button: 14px;
+  --text-button--line-height: 1.29;
+  --text-button--font-weight: 700;
+
+  --radius-md: 1.5px;
+  --radius-full: 9999px;
+  --shadow-md: 0 1px 4px rgba(0, 0, 0, 0.1);
+  --container-page: 1008px;
+  --spacing: 4px;
+}
+
+@layer theme {
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --color-background: #000000;
+      --color-text: #f1efed;
+      --color-muted: #bbb9b7;
+      --color-primary: #ffffff;
+      --color-on-primary: #e64415;
+    }
+  }
+}
+
+/* Example: <a class="inline-flex items-center rounded-md bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

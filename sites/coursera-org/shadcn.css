@@ -1,0 +1,74 @@
+/* shadcn/ui theme of coursera.org, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.5rem;
+  --background: #ffffff;
+  --foreground: #0d0f12;
+  --card: #ffffff;
+  --card-foreground: #0d0f12;
+  --popover: #ffffff;
+  --popover-foreground: #0d0f12;
+  --primary: #0056d2;
+  --primary-foreground: #ffffff;
+  --secondary: #f0f6ff;
+  --secondary-foreground: #0d0f12;
+  --muted: #f0f6ff;
+  --muted-foreground: #48546e;
+  --accent: #f0f6ff;
+  --accent-foreground: #0d0f12;
+  --destructive: #dc2626;
+  --border: #c1cbdb;
+  --input: #e9eef7;
+  --ring: #0056d2;
+  --chart-1: #0056d2;
+  --chart-2: #002457;
+  --chart-3: #1e6a16;
+  --chart-4: #841525;
+  --chart-5: #8e4209;
+  --sidebar: #f0f6ff;
+  --sidebar-foreground: #0d0f12;
+  --sidebar-primary: #0056d2;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #ececec;
+  --sidebar-accent-foreground: #0d0f12;
+  --sidebar-border: #c1cbdb;
+  --sidebar-ring: #0056d2;
+}
+
+.dark {
+  --background: #000000;
+  --foreground: #f2f5fa;
+  --card: #0a0a0a;
+  --card-foreground: #f2f5fa;
+  --popover: #0a0a0a;
+  --popover-foreground: #f2f5fa;
+  --primary: #87b8ff;
+  --primary-foreground: #000000;
+  --secondary: #0a0a0a;
+  --secondary-foreground: #f2f5fa;
+  --muted: #0a0a0a;
+  --muted-foreground: #8495b0;
+  --accent: #0a0a0a;
+  --accent-foreground: #f2f5fa;
+  --destructive: #f87171;
+  --border: #31394a;
+  --input: #31394a;
+  --ring: #87b8ff;
+  --chart-1: #87b8ff;
+  --chart-2: #002457;
+  --chart-3: #0056d2;
+  --chart-4: #7ed874;
+  --chart-5: #fbb1bc;
+  --sidebar: #0a0a0a;
+  --sidebar-foreground: #f2f5fa;
+  --sidebar-primary: #87b8ff;
+  --sidebar-primary-foreground: #000000;
+  --sidebar-accent: #131414;
+  --sidebar-accent-foreground: #f2f5fa;
+  --sidebar-border: #31394a;
+  --sidebar-ring: #87b8ff;
+}
+
+@theme inline {
+  --font-sans: "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

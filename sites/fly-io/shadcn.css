@@ -1,0 +1,41 @@
+/* shadcn/ui theme of fly.io, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 1.5rem;
+  --background: #ffffff;
+  --foreground: #22183c;
+  --card: #ffffff;
+  --card-foreground: #22183c;
+  --popover: #ffffff;
+  --popover-foreground: #22183c;
+  --primary: #f86d60;
+  --primary-foreground: #ffffff;
+  --secondary: #7c3aed;
+  --secondary-foreground: #ffffff;
+  --muted: #faf8ff;
+  --muted-foreground: #564c73;
+  --accent: #faf8ff;
+  --accent-foreground: #22183c;
+  --destructive: #f86d60;
+  --border: #e7e6f4;
+  --input: #42385f;
+  --ring: #f86d60;
+  --chart-1: #f86d60;
+  --chart-2: #5b21b6;
+  --chart-3: #6ee7b7;
+  --chart-4: #fa9288;
+  --chart-5: #fbafa8;
+  --sidebar: #faf8ff;
+  --sidebar-foreground: #22183c;
+  --sidebar-primary: #f86d60;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #ededef;
+  --sidebar-accent-foreground: #22183c;
+  --sidebar-border: #e7e6f4;
+  --sidebar-ring: #f86d60;
+}
+
+@theme inline {
+  --font-sans: "Fricolage Grotesque", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Mackinac", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

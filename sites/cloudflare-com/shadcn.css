@@ -1,0 +1,74 @@
+/* shadcn/ui theme of cloudflare.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0rem;
+  --background: #ffffff;
+  --foreground: #262626;
+  --card: #ffffff;
+  --card-foreground: #262626;
+  --popover: #ffffff;
+  --popover-foreground: #262626;
+  --primary: #ff5e1f;
+  --primary-foreground: #ffffff;
+  --secondary: #ffffff;
+  --secondary-foreground: #1f1f1f;
+  --muted: #ffefea;
+  --muted-foreground: #676767;
+  --accent: #ffefea;
+  --accent-foreground: #262626;
+  --destructive: #dc2626;
+  --border: #f0f0f0;
+  --input: #f0f0f0;
+  --ring: #ff5e1f;
+  --chart-1: #ff5e1f;
+  --chart-2: #6e60ee;
+  --chart-3: #bf4c14;
+  --chart-4: #ff8d60;
+  --chart-5: #ff8657;
+  --sidebar: #ffefea;
+  --sidebar-foreground: #262626;
+  --sidebar-primary: #ff5e1f;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #eeeeee;
+  --sidebar-accent-foreground: #262626;
+  --sidebar-border: #f0f0f0;
+  --sidebar-ring: #ff5e1f;
+}
+
+.dark {
+  --background: #151414;
+  --foreground: #f0e3de;
+  --card: #191817;
+  --card-foreground: #f0e3de;
+  --popover: #191817;
+  --popover-foreground: #f0e3de;
+  --primary: #fffbf5;
+  --primary-foreground: #1f1f1f;
+  --secondary: #191817;
+  --secondary-foreground: #f0e3de;
+  --muted: #191817;
+  --muted-foreground: #aea5a2;
+  --accent: #191817;
+  --accent-foreground: #f0e3de;
+  --destructive: #f87171;
+  --border: #302e2d;
+  --input: #302e2d;
+  --ring: #fffbf5;
+  --chart-1: #fffbf5;
+  --chart-2: #ff5e1f;
+  --chart-3: #5b2a17;
+  --chart-4: #6e60ee;
+  --chart-5: #c04a1d;
+  --sidebar: #191817;
+  --sidebar-foreground: #f0e3de;
+  --sidebar-primary: #fffbf5;
+  --sidebar-primary-foreground: #1f1f1f;
+  --sidebar-accent: #272524;
+  --sidebar-accent-foreground: #f0e3de;
+  --sidebar-border: #302e2d;
+  --sidebar-ring: #fffbf5;
+}
+
+@theme inline {
+  --font-sans: "STK Bureau Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

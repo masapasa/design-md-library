@@ -1,0 +1,61 @@
+/* Design tokens of telegram.org, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+:root {
+  color-scheme: light;
+
+  --color-background: #ffffff;
+  --color-text: #333333;
+  --color-heading: #0088cc;
+  --color-muted: #888888;
+  --color-border: #e8e8e8;
+  --color-primary: #0088cc;
+  --color-on-primary: #111111;
+
+  --font-heading: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  --text-display: clamp(16px, 0.838rem + 0.667vw, 23px);
+  --text-h4: 16px;
+  --text-body: 15px;
+  --text-small: 12px;
+
+  --space-xs: 5px;
+  --space-sm: 9px;
+  --space-md: 15px;
+  --space-lg: 20px;
+  --space-xl: 40px;
+  --space-2xl: 160px;
+  --transition: 200ms ease-in-out;
+}
+
+.dark {
+  color-scheme: dark;
+  --color-background: #17212b;
+  --color-text: #e9edf1;
+  --color-heading: #5eb0f3;
+  --color-muted: #828d99;
+  --color-border: #2a333c;
+  --color-primary: #5eb0f3;
+  --color-on-primary: #111111;
+}
+
+/* The page in these tokens. Take what you need. */
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font: 400 var(--text-body)/1.58 var(--font-body);
+}
+h1 {
+  color: var(--color-heading);
+  font: 600 var(--text-display)/1.1 var(--font-heading);
+  text-wrap: balance;
+}
+h4 {
+  color: var(--color-heading);
+  font: 600 var(--text-h4)/1.6 var(--font-heading);
+  text-wrap: balance;
+}
+small {
+  color: var(--color-muted);
+  font: 400 var(--text-small)/1.5 var(--font-body);
+}

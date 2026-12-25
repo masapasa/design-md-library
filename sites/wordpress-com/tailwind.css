@@ -1,0 +1,48 @@
+/* Tailwind CSS v4 theme of wordpress.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #ffffff;
+  --color-surface: #f6f7f7;
+  --color-text: #101517;
+  --color-muted: #3c434a;
+  --color-border: #c3c4c7;
+  --color-primary: #3858e9;
+  --color-on-primary: #ffffff;
+
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Recoleta", "Fraunces", Georgia, serif;
+
+  --text-display: clamp(60px, 2.821rem + 3.81vw, 100px);
+  --text-display--line-height: 1;
+  --text-display--font-weight: 400;
+  --text-h2: clamp(32px, 1.443rem + 2.286vw, 56px);
+  --text-h2--line-height: 1.14;
+  --text-h2--font-weight: 400;
+  --text-h3: clamp(20px, 0.971rem + 1.143vw, 32px);
+  --text-h3--line-height: 1.25;
+  --text-h3--font-weight: 400;
+  --text-body: clamp(16px, 0.954rem + 0.19vw, 18px);
+  --text-body--line-height: 1.44;
+  --text-body--font-weight: 400;
+  --text-small: 14px;
+  --text-small--line-height: 2;
+  --text-small--letter-spacing: 0.01em;
+  --text-small--font-weight: 400;
+  --text-nav: 13px;
+  --text-nav--line-height: 1.54;
+  --text-nav--font-weight: 500;
+  --text-button: 16px;
+  --text-button--line-height: 1.5;
+  --text-button--font-weight: 500;
+
+  --radius-sm: 4px;
+  --radius-md: 9px;
+  --radius-lg: 16px;
+  --radius-full: 9999px;
+  --shadow-sm: 0 11px 28px rgba(0, 0, 0, 0.35), 0 1px 4px rgba(0, 0, 0, 0.2);
+  --shadow-md: 0 10px 30px rgba(16, 21, 23, 0.18);
+  --spacing: 4px;
+}
+
+/* Example: <a class="inline-flex items-center rounded-sm bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

@@ -1,0 +1,75 @@
+/* shadcn/ui theme of discord.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.75rem;
+  --background: #1a2081;
+  --foreground: #ffffff;
+  --card: #1a2081;
+  --card-foreground: #ffffff;
+  --popover: #1a2081;
+  --popover-foreground: #ffffff;
+  --primary: #ffffff;
+  --primary-foreground: #23272a;
+  --secondary: #5865f2;
+  --secondary-foreground: #ffffff;
+  --muted: #1a1a1a;
+  --muted-foreground: #afb1d3;
+  --accent: #1a1a1a;
+  --accent-foreground: #ffffff;
+  --destructive: #f87171;
+  --border: #353b90;
+  --input: #353b90;
+  --ring: #ffffff;
+  --chart-1: #ffffff;
+  --chart-2: #5865f2;
+  --chart-3: #c6c7e0;
+  --chart-4: #989bc6;
+  --chart-5: #7679b3;
+  --sidebar: #1a1a1a;
+  --sidebar-foreground: #ffffff;
+  --sidebar-primary: #ffffff;
+  --sidebar-primary-foreground: #23272a;
+  --sidebar-accent: #2c328b;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #353b90;
+  --sidebar-ring: #ffffff;
+}
+
+.dark {
+  --background: #1a2081;
+  --foreground: #ffffff;
+  --card: #1a2081;
+  --card-foreground: #ffffff;
+  --popover: #1a2081;
+  --popover-foreground: #ffffff;
+  --primary: #ffffff;
+  --primary-foreground: #23272a;
+  --secondary: #5865f2;
+  --secondary-foreground: #ffffff;
+  --muted: #1a1a1a;
+  --muted-foreground: #afb1d3;
+  --accent: #1a1a1a;
+  --accent-foreground: #ffffff;
+  --destructive: #f87171;
+  --border: #353b90;
+  --input: #353b90;
+  --ring: #ffffff;
+  --chart-1: #ffffff;
+  --chart-2: #5865f2;
+  --chart-3: #c6c7e0;
+  --chart-4: #989bc6;
+  --chart-5: #7679b3;
+  --sidebar: #1a1a1a;
+  --sidebar-foreground: #ffffff;
+  --sidebar-primary: #ffffff;
+  --sidebar-primary-foreground: #23272a;
+  --sidebar-accent: #2c328b;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #353b90;
+  --sidebar-ring: #ffffff;
+}
+
+@theme inline {
+  --font-sans: "Abcgintodiscord", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Abcgintodiscordnord", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

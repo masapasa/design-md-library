@@ -1,0 +1,41 @@
+/* shadcn/ui theme of grafana.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.5rem;
+  --background: #f4f4f6;
+  --foreground: #000000;
+  --card: #f4f4f6;
+  --card-foreground: #000000;
+  --popover: #f4f4f6;
+  --popover-foreground: #000000;
+  --primary: #1b55f5;
+  --primary-foreground: #ffffff;
+  --secondary: #ffffff;
+  --secondary-foreground: #000000;
+  --muted: #f9f9fa;
+  --muted-foreground: #454554;
+  --accent: #f9f9fa;
+  --accent-foreground: #000000;
+  --destructive: #dc2626;
+  --border: #e8e8e9;
+  --input: #d8d8df;
+  --ring: #1b55f5;
+  --chart-1: #1b55f5;
+  --chart-2: #517df5;
+  --chart-3: #7d9df5;
+  --chart-4: #9db4f6;
+  --chart-5: #beccf6;
+  --sidebar: #f9f9fa;
+  --sidebar-foreground: #000000;
+  --sidebar-primary: #1b55f5;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #e0e0e2;
+  --sidebar-accent-foreground: #000000;
+  --sidebar-border: #e8e8e9;
+  --sidebar-ring: #1b55f5;
+}
+
+@theme inline {
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Poppins", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

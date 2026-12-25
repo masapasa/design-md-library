@@ -1,0 +1,75 @@
+/* shadcn/ui theme of docker.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.188rem;
+  --background: #fffdfa;
+  --foreground: #101010;
+  --card: #6172ff;
+  --card-foreground: #101010;
+  --popover: #6172ff;
+  --popover-foreground: #101010;
+  --primary: #475bff;
+  --primary-foreground: #ffffff;
+  --secondary: #141414;
+  --secondary-foreground: #fffdfa;
+  --muted: #f5f2ee;
+  --muted-foreground: #3f4348;
+  --accent: #f5f2ee;
+  --accent-foreground: #101010;
+  --destructive: #dc2626;
+  --border: #eceae7;
+  --input: #eceae7;
+  --ring: #475bff;
+  --chart-1: #475bff;
+  --chart-2: #6172ff;
+  --chart-3: #7584fe;
+  --chart-4: #9aa4fd;
+  --chart-5: #b5bcfc;
+  --sidebar: #f5f2ee;
+  --sidebar-foreground: #101010;
+  --sidebar-primary: #475bff;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #eceae7;
+  --sidebar-accent-foreground: #101010;
+  --sidebar-border: #eceae7;
+  --sidebar-ring: #475bff;
+}
+
+.dark {
+  --background: #101010;
+  --foreground: #fffdfa;
+  --card: #1d1d1d;
+  --card-foreground: #fffdfa;
+  --popover: #1d1d1d;
+  --popover-foreground: #fffdfa;
+  --primary: #475bff;
+  --primary-foreground: #ffffff;
+  --secondary: #1d1d1d;
+  --secondary-foreground: #fffdfa;
+  --muted: #1d1d1d;
+  --muted-foreground: #babec4;
+  --accent: #1d1d1d;
+  --accent-foreground: #fffdfa;
+  --destructive: #f87171;
+  --border: #666564;
+  --input: #666564;
+  --ring: #475bff;
+  --chart-1: #475bff;
+  --chart-2: #6172ff;
+  --chart-3: #3948c3;
+  --chart-4: #2e3993;
+  --chart-5: #262e70;
+  --sidebar: #1d1d1d;
+  --sidebar-foreground: #fffdfa;
+  --sidebar-primary: #475bff;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #232323;
+  --sidebar-accent-foreground: #fffdfa;
+  --sidebar-border: #666564;
+  --sidebar-ring: #475bff;
+}
+
+@theme inline {
+  --font-sans: "GT Standard", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "GT Planar", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

@@ -1,0 +1,54 @@
+/* Tailwind CSS v4 theme of wikipedia.org, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #ffffff;
+  --color-surface: #f7d9c9;
+  --color-text: #000000;
+  --color-heading: #202122;
+  --color-muted: #54595d;
+  --color-border: #a2a9b1;
+  --color-primary: #3366cc;
+  --color-on-primary: #ffffff;
+
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-heading: "Georgia", "Gelasio", Georgia, serif;
+
+  --text-display: 32px;
+  --text-display--line-height: 1.03;
+  --text-display--font-weight: 700;
+  --text-h2: clamp(24px, 1.465rem + 0.143vw, 25.5px);
+  --text-h2--line-height: 1.15;
+  --text-h2--font-weight: 700;
+  --text-body: clamp(16px, 0.977rem + 0.095vw, 17px);
+  --text-body--line-height: 1.53;
+  --text-body--font-weight: 400;
+  --text-small: 13px;
+  --text-small--line-height: 1.5;
+  --text-small--font-weight: 400;
+  --text-nav: 13px;
+  --text-nav--line-height: 1.6;
+  --text-nav--font-weight: 400;
+
+  --radius-sm: 2px;
+  --radius-md: 10px;
+  --shadow-md: 0 0 15px rgba(50, 50, 50, 0.25);
+  --spacing: 4px;
+}
+
+@layer theme {
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --color-background: #101418;
+      --color-surface: #202122;
+      --color-text: #ffffff;
+      --color-heading: #eaecf0;
+      --color-muted: #a2a9b1;
+      --color-border: #54595d;
+      --color-primary: #88a3e8;
+      --color-on-primary: #111111;
+    }
+  }
+}
+
+/* Example: <a class="inline-flex items-center rounded-md bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

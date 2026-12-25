@@ -1,0 +1,52 @@
+/* Tailwind CSS v4 theme of neon.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #000000;
+  --color-inverse: #e4f1eb;
+  --color-text: #ffffff;
+  --color-muted: #797d86;
+  --color-border: #0d0d0d;
+  --color-primary: #ffffff;
+  --color-on-primary: #1a1a1a;
+
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(32px, 1.443rem + 2.286vw, 56px);
+  --text-display--line-height: 1.13;
+  --text-display--letter-spacing: -0.04em;
+  --text-display--font-weight: 400;
+  --text-h2: clamp(28px, 1.379rem + 1.524vw, 44px);
+  --text-h2--line-height: 1.13;
+  --text-h2--letter-spacing: -0.04em;
+  --text-h2--font-weight: 400;
+  --text-h3: clamp(24px, 1.221rem + 1.143vw, 36px);
+  --text-h3--line-height: 1.13;
+  --text-h3--letter-spacing: -0.04em;
+  --text-h3--font-weight: 400;
+  --text-body: clamp(16px, 0.954rem + 0.19vw, 18px);
+  --text-body--line-height: 1.25;
+  --text-body--letter-spacing: -0.02em;
+  --text-body--font-weight: 400;
+  --text-small: 16px;
+  --text-small--line-height: 1.25;
+  --text-small--letter-spacing: -0.02em;
+  --text-small--font-weight: 400;
+  --text-nav: 15px;
+  --text-nav--line-height: 1.5;
+  --text-nav--letter-spacing: -0.01em;
+  --text-nav--font-weight: 400;
+  --text-button: 16px;
+  --text-button--line-height: 1;
+  --text-button--letter-spacing: -0.02em;
+  --text-button--font-weight: 500;
+
+  --radius-none: 0px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-full: 9999px;
+  --spacing: 4px;
+}
+
+/* Example: <a class="inline-flex items-center rounded-full bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

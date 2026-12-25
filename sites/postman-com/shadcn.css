@@ -1,0 +1,75 @@
+/* shadcn/ui theme of postman.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.312rem;
+  --background: #0e0704;
+  --foreground: #cdbfad;
+  --card: #100805;
+  --card-foreground: #cdbfad;
+  --popover: #100805;
+  --popover-foreground: #cdbfad;
+  --primary: #e0531f;
+  --primary-foreground: #ffffff;
+  --secondary: #0e0704;
+  --secondary-foreground: #fff0de;
+  --muted: #141312;
+  --muted-foreground: #8a8178;
+  --accent: #141312;
+  --accent-foreground: #cdbfad;
+  --destructive: #f87171;
+  --border: #261d17;
+  --input: #261d17;
+  --ring: #e0531f;
+  --chart-1: #e0531f;
+  --chart-2: #ffa90a;
+  --chart-3: #ac4018;
+  --chart-4: #823113;
+  --chart-5: #62250f;
+  --sidebar: #141312;
+  --sidebar-foreground: #cdbfad;
+  --sidebar-primary: #e0531f;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #1d1612;
+  --sidebar-accent-foreground: #cdbfad;
+  --sidebar-border: #261d17;
+  --sidebar-ring: #e0531f;
+}
+
+.dark {
+  --background: #0e0704;
+  --foreground: #cdbfad;
+  --card: #100805;
+  --card-foreground: #cdbfad;
+  --popover: #100805;
+  --popover-foreground: #cdbfad;
+  --primary: #e0531f;
+  --primary-foreground: #ffffff;
+  --secondary: #0e0704;
+  --secondary-foreground: #fff0de;
+  --muted: #141312;
+  --muted-foreground: #8a8178;
+  --accent: #141312;
+  --accent-foreground: #cdbfad;
+  --destructive: #f87171;
+  --border: #261d17;
+  --input: #261d17;
+  --ring: #e0531f;
+  --chart-1: #e0531f;
+  --chart-2: #ffa90a;
+  --chart-3: #ac4018;
+  --chart-4: #823113;
+  --chart-5: #62250f;
+  --sidebar: #141312;
+  --sidebar-foreground: #cdbfad;
+  --sidebar-primary: #e0531f;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #1d1612;
+  --sidebar-accent-foreground: #cdbfad;
+  --sidebar-border: #261d17;
+  --sidebar-ring: #e0531f;
+}
+
+@theme inline {
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "GT Standard", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

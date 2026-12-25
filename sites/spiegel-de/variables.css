@@ -1,0 +1,92 @@
+/* Design tokens of spiegel.de, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+:root {
+  color-scheme: light dark;
+
+  --color-background: #f1efed;
+  --color-surface: #ffffff;
+  --color-text: #000000;
+  --color-muted: #5c5a58;
+  --color-border: #dddbd9;
+  --color-primary: #e64415;
+  --color-on-primary: #ffffff;
+
+  --font-heading: "DER SPIEGEL Slab Cd UI", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "DER SPIEGEL Sans UI", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(28px, 1.564rem + 0.762vw, 36px);
+  --text-h2: clamp(24px, 1.314rem + 0.762vw, 32px);
+  --text-h3: 20px;
+  --text-body: 16px;
+  --text-small: 14px;
+  --text-nav: 16px;
+  --text-button: 14px;
+
+  --radius-md: 1.5px;
+  --radius-full: 9999px;
+  --shadow-md: 0 1px 4px rgba(0, 0, 0, 0.1);
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 10px;
+  --space-lg: 16px;
+  --space-xl: 20px;
+  --space-2xl: 45px;
+  --container: 1008px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-background: #000000;
+    --color-text: #f1efed;
+    --color-muted: #bbb9b7;
+    --color-primary: #ffffff;
+    --color-on-primary: #e64415;
+  }
+}
+
+/* The page in these tokens. Take what you need. */
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font: 400 var(--text-body)/1.38 var(--font-body);
+}
+h1 {
+  font: 800 var(--text-display)/1.08 var(--font-heading);
+  text-wrap: balance;
+}
+h2 {
+  font: 700 var(--text-h2)/1.08 var(--font-heading);
+  text-wrap: balance;
+}
+h3 {
+  font: 700 var(--text-h3)/1.26 var(--font-body);
+  text-wrap: balance;
+}
+small {
+  color: var(--color-muted);
+  font: 400 var(--text-small)/1.26 var(--font-body);
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0px 16px;
+  border: 0;
+  border-radius: var(--radius-md);
+  background: #ffffff;
+  color: #e64415;
+  font: 700 14px "DER SPIEGEL Sans UI", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+input,
+textarea,
+select {
+  min-height: 48px;
+  padding: 0 16px;
+  border: 1px solid #000000;
+  border-radius: 1.5px;
+  background: #ffffff;
+  color: #000000;
+  font: inherit;
+}

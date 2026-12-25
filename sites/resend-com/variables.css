@@ -1,0 +1,101 @@
+/* Design tokens of resend.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+:root {
+  color-scheme: dark;
+
+  --color-background: #000000;
+  --color-text: #ebeced;
+  --color-muted: #a1a4a5;
+  --color-border: #292d30;
+  --color-primary: #ebeced;
+  --color-on-primary: #000000;
+  --color-accent-1: #9281f7;
+  --color-accent-2: #3bd88c;
+
+  --font-heading: "Domaine", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-code: "Commit Mono", ui-monospace, Menlo, Consolas, monospace;
+
+  --text-display: clamp(64px, 3.257rem + 3.048vw, 96px);
+  --text-h2: clamp(48px, 2.814rem + 0.762vw, 56px);
+  --text-h3: 20px;
+  --text-body: clamp(16px, 0.954rem + 0.19vw, 18px);
+  --text-small: 14px;
+  --text-nav: 14px;
+  --text-button: 16px;
+  --text-code: 12px;
+
+  --radius-xs: 6px;
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+  --shadow-md: 0 1px 3px rgba(0, 0, 0, 0.1), 0 1px 2px -1px rgba(0, 0, 0, 0.1);
+  --space-2xs: 4px;
+  --space-xs: 6px;
+  --space-sm: 8px;
+  --space-md: 12px;
+  --space-lg: 16px;
+  --space-xl: 20px;
+  --space-2xl: 32px;
+  --space-3xl: 48px;
+  --transition: 200ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* The page in these tokens. Take what you need. */
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font: 400 var(--text-body)/1.5 var(--font-body);
+}
+h1 {
+  font: 400 var(--text-display)/1 var(--font-heading);
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+h2 {
+  font: 400 var(--text-h2)/1.2 var(--font-body);
+  letter-spacing: -0.05em;
+  text-wrap: balance;
+}
+h3 {
+  font: 400 var(--text-h3)/1 var(--font-body);
+  text-wrap: balance;
+}
+small {
+  color: var(--color-muted);
+  font: 400 var(--text-small)/1.6 var(--font-body);
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0px 20px;
+  border: 2px solid #0d0d0d;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(104deg, rgba(253, 253, 253, 0.05) 5%, rgba(240, 240, 228, 0.1) 100%), #000000;
+  color: #ffffff;
+  font: 600 16px "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.button-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 32px;
+  padding: 5px 12px;
+  border: 1px solid #292d30;
+  border-radius: var(--radius-full);
+  background: transparent;
+  color: #f0f0f0;
+  font: 400 14px "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.card {
+  padding: 24px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  background: var(--color-background);
+}

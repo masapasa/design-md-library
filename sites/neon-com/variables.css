@@ -1,0 +1,98 @@
+/* Design tokens of neon.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+:root {
+  color-scheme: dark;
+
+  --color-background: #000000;
+  --color-inverse: #e4f1eb;
+  --color-text: #ffffff;
+  --color-muted: #797d86;
+  --color-border: #0d0d0d;
+  --color-primary: #ffffff;
+  --color-on-primary: #1a1a1a;
+
+  --font-heading: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(32px, 1.443rem + 2.286vw, 56px);
+  --text-h2: clamp(28px, 1.379rem + 1.524vw, 44px);
+  --text-h3: clamp(24px, 1.221rem + 1.143vw, 36px);
+  --text-body: clamp(16px, 0.954rem + 0.19vw, 18px);
+  --text-small: 16px;
+  --text-nav: 15px;
+  --text-button: 16px;
+
+  --radius-none: 0px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-full: 9999px;
+  --space-2xs: 4px;
+  --space-xs: 6px;
+  --space-sm: 8px;
+  --space-md: 10px;
+  --space-lg: 14px;
+  --space-xl: 20px;
+  --space-2xl: 28px;
+  --space-3xl: 48px;
+  --transition: 200ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* The page in these tokens. Take what you need. */
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font: 400 var(--text-body)/1.25 var(--font-body);
+  letter-spacing: -0.02em;
+}
+h1 {
+  font: 400 var(--text-display)/1.13 var(--font-heading);
+  letter-spacing: -0.04em;
+  text-wrap: balance;
+}
+h2 {
+  font: 400 var(--text-h2)/1.13 var(--font-heading);
+  letter-spacing: -0.04em;
+  text-wrap: balance;
+}
+h3 {
+  font: 400 var(--text-h3)/1.13 var(--font-heading);
+  letter-spacing: -0.04em;
+  text-wrap: balance;
+}
+small {
+  color: var(--color-muted);
+  font: 400 var(--text-small)/1.25 var(--font-body);
+  letter-spacing: -0.02em;
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0px 28px;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font: 500 16px "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.button-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0px 28px;
+  border: 1px solid #61646b;
+  border-radius: var(--radius-full);
+  background: transparent;
+  color: #ffffff;
+  font: 400 16px "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.card {
+  padding: 32px;
+  border: 1px solid #242628;
+  border-radius: var(--radius-none);
+  background: var(--color-background);
+}

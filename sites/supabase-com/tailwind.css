@@ -1,0 +1,70 @@
+/* Tailwind CSS v4 theme of supabase.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #fdfdfd;
+  --color-text: #030303;
+  --color-muted: #696969;
+  --color-border: #e8e8e8;
+  --color-primary: #0e7e4e;
+  --color-on-primary: #fafcfb;
+  --color-accent-1: #15593b;
+  --color-accent-2: #6b35dc;
+
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "Source Code Pro", ui-monospace, Menlo, Consolas, monospace;
+
+  --text-display: clamp(34px, 1.846rem + 1.143vw, 46px);
+  --text-display--line-height: 1;
+  --text-display--font-weight: 500;
+  --text-h2: clamp(25.6px, 1.405rem + 0.8vw, 34px);
+  --text-h2--line-height: 1.2;
+  --text-h2--font-weight: 600;
+  --text-h3: 22px;
+  --text-h3--line-height: 1.38;
+  --text-h3--font-weight: 450;
+  --text-body: 15px;
+  --text-body--line-height: 1.5;
+  --text-body--font-weight: 450;
+  --text-small: 14px;
+  --text-small--line-height: 1.43;
+  --text-small--font-weight: 450;
+  --text-nav: 13px;
+  --text-nav--line-height: 1.5;
+  --text-nav--font-weight: 500;
+  --text-button: 14px;
+  --text-button--line-height: 1.43;
+  --text-button--font-weight: 500;
+  --text-code: 13px;
+  --text-code--line-height: 1.7;
+  --text-code--font-weight: 500;
+
+  --radius-xs: 5.3px;
+  --radius-sm: 8px;
+  --radius-md: 9.3px;
+  --radius-lg: 10.7px;
+  --radius-xl: 21.3px;
+  --radius-full: 9999px;
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.04), inset 0 1px 0 rgba(0, 0, 0, 0.03), inset 0 0 0 1px rgba(0, 0, 0, 0.04), inset 0 -1px 0 rgba(0, 0, 0, 0.04), inset 0 0 0 1px rgba(0, 0, 0, 0.07);
+  --shadow-md: 0 1px 3px rgba(0, 0, 0, 0.04), inset 0 1px 0 rgba(0, 0, 0, 0.03), inset 0 0 0 1px rgba(0, 0, 0, 0.04), inset 0 0 0 1px rgba(0, 0, 0, 0.07);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+  --spacing: 4px;
+}
+
+@layer theme {
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --color-background: #131413;
+      --color-surface: #181a19;
+      --color-text: #ffffff;
+      --color-heading: #edefee;
+      --color-muted: #989a99;
+      --color-border: #242524;
+      --color-primary: #006338;
+      --color-on-primary: #edefee;
+    }
+  }
+}
+
+/* Example: <a class="inline-flex items-center rounded-md bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

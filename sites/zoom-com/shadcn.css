@@ -1,0 +1,41 @@
+/* shadcn/ui theme of zoom.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.75rem;
+  --background: #ffffff;
+  --foreground: #00031f;
+  --card: #ffffff;
+  --card-foreground: #00031f;
+  --popover: #ffffff;
+  --popover-foreground: #00031f;
+  --primary: #0b5cff;
+  --primary-foreground: #ffffff;
+  --secondary: #00053d;
+  --secondary-foreground: #ffffff;
+  --muted: #f5f5f6;
+  --muted-foreground: #696b6e;
+  --accent: #f5f5f6;
+  --accent-foreground: #00031f;
+  --destructive: #dc2626;
+  --border: #e6f0ff;
+  --input: #e6f0ff;
+  --ring: #0b5cff;
+  --chart-1: #0b5cff;
+  --chart-2: #00053d;
+  --chart-3: #9a67fb;
+  --chart-4: #1a1e50;
+  --chart-5: #4885ff;
+  --sidebar: #f5f5f6;
+  --sidebar-foreground: #00031f;
+  --sidebar-primary: #0b5cff;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #ebebed;
+  --sidebar-accent-foreground: #00031f;
+  --sidebar-border: #e6f0ff;
+  --sidebar-ring: #0b5cff;
+}
+
+@theme inline {
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Newsreader", Georgia, serif;
+}

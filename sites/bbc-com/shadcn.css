@@ -1,0 +1,40 @@
+/* shadcn/ui theme of bbc.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0rem;
+  --background: #ffffff;
+  --foreground: #202224;
+  --card: #ffffff;
+  --card-foreground: #202224;
+  --popover: #ffffff;
+  --popover-foreground: #202224;
+  --primary: #0071f1;
+  --primary-foreground: #ffffff;
+  --secondary: #ffffff;
+  --secondary-foreground: #000000;
+  --muted: #f8f8f8;
+  --muted-foreground: #545658;
+  --accent: #f8f8f8;
+  --accent-foreground: #202224;
+  --destructive: #dc2626;
+  --border: #e6e8ea;
+  --input: #e6e8ea;
+  --ring: #0071f1;
+  --chart-1: #0071f1;
+  --chart-2: #4095f5;
+  --chart-3: #73b1f7;
+  --chart-4: #99c6f9;
+  --chart-5: #bfdcfc;
+  --sidebar: #f8f8f8;
+  --sidebar-foreground: #202224;
+  --sidebar-primary: #0071f1;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #ededed;
+  --sidebar-accent-foreground: #202224;
+  --sidebar-border: #e6e8ea;
+  --sidebar-ring: #0071f1;
+}
+
+@theme inline {
+  --font-sans: "BBC Reith Serif", Georgia, serif;
+}

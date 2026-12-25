@@ -1,0 +1,53 @@
+/* Tailwind CSS v4 theme of slack.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #ffffff;
+  --color-inverse: #481a54;
+  --color-text: #181818;
+  --color-border: #e5e5e5;
+  --color-primary: #730394;
+  --color-on-primary: #ffffff;
+  --color-link: #0b5cab;
+  --color-accent-1: #481a54;
+  --color-accent-2: #9602c7;
+  --color-primary-hover: #491a55;
+
+  --font-sans: "Salesforce Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "ITC Avant Garde", "Poppins", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(32px, 1.257rem + 3.048vw, 64px);
+  --text-display--line-height: 1.06;
+  --text-display--letter-spacing: -0.012em;
+  --text-display--font-weight: 700;
+  --text-h2: clamp(28px, 1.657rem + 0.381vw, 32px);
+  --text-h2--line-height: 1.25;
+  --text-h2--letter-spacing: -0.012em;
+  --text-h2--font-weight: 700;
+  --text-h3: 24px;
+  --text-h3--line-height: 1.33;
+  --text-h3--letter-spacing: -0.004em;
+  --text-h3--font-weight: 600;
+  --text-body: 18px;
+  --text-body--font-weight: 400;
+  --text-small: 16px;
+  --text-small--line-height: 1.75;
+  --text-small--letter-spacing: -0.001em;
+  --text-small--font-weight: 400;
+  --text-nav: 15px;
+  --text-nav--font-weight: 700;
+  --text-button: 14px;
+  --text-button--line-height: 1.29;
+  --text-button--letter-spacing: 0.057em;
+  --text-button--font-weight: 700;
+
+  --radius-sm: 4px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --radius-full: 9999px;
+  --shadow-md: 0 0 32px rgba(24, 24, 24, 0.1);
+  --spacing: 4px;
+}
+
+/* Example: <a class="inline-flex items-center rounded-sm bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

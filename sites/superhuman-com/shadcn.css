@@ -1,0 +1,74 @@
+/* shadcn/ui theme of superhuman.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.75rem;
+  --background: #f7f5f2;
+  --foreground: #292827;
+  --card: #f2f0eb;
+  --card-foreground: #292827;
+  --popover: #f2f0eb;
+  --popover-foreground: #292827;
+  --primary: #714cb6;
+  --primary-foreground: #ffffff;
+  --secondary: #1b1938;
+  --secondary-foreground: #ffffff;
+  --muted: #e8e0ff;
+  --muted-foreground: #636360;
+  --accent: #e8e0ff;
+  --accent-foreground: #292827;
+  --destructive: #dc2626;
+  --border: #e3e3e2;
+  --input: #e3e3e2;
+  --ring: #714cb6;
+  --chart-1: #714cb6;
+  --chart-2: #281647;
+  --chart-3: #d4c7ff;
+  --chart-4: #9376c5;
+  --chart-5: #ad98d1;
+  --sidebar: #e8e0ff;
+  --sidebar-foreground: #292827;
+  --sidebar-primary: #714cb6;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #e7e5e2;
+  --sidebar-accent-foreground: #292827;
+  --sidebar-border: #e3e3e2;
+  --sidebar-ring: #714cb6;
+}
+
+.dark {
+  --background: #421d24;
+  --foreground: #ffffff;
+  --card: #4a262d;
+  --card-foreground: #ffffff;
+  --popover: #4a262d;
+  --popover-foreground: #ffffff;
+  --primary: #c7b7f6;
+  --primary-foreground: #292827;
+  --secondary: #4a262d;
+  --secondary-foreground: #ffffff;
+  --muted: #4a262d;
+  --muted-foreground: #ced9d9;
+  --accent: #4a262d;
+  --accent-foreground: #ffffff;
+  --destructive: #f87171;
+  --border: #67494e;
+  --input: #67494e;
+  --ring: #c7b7f6;
+  --chart-1: #c7b7f6;
+  --chart-2: #281647;
+  --chart-3: #714cb6;
+  --chart-4: #a691c2;
+  --chart-5: #8b7298;
+  --sidebar: #4a262d;
+  --sidebar-foreground: #ffffff;
+  --sidebar-primary: #c7b7f6;
+  --sidebar-primary-foreground: #292827;
+  --sidebar-accent: #512f36;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #67494e;
+  --sidebar-ring: #c7b7f6;
+}
+
+@theme inline {
+  --font-sans: "Super Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

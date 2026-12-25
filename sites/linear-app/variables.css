@@ -1,0 +1,104 @@
+/* Design tokens of linear.app, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+:root {
+  color-scheme: dark;
+
+  --color-background: #08090a;
+  --color-surface: #1a1a1b;
+  --color-inverse: #e6eeff;
+  --color-text: #f7f8f8;
+  --color-muted: #8a8f98;
+  --color-border: #1c1d1e;
+  --color-primary: #e5e5e6;
+  --color-on-primary: #08090a;
+  --color-link: #828fff;
+  --color-accent-1: #e4f222;
+  --color-accent-2: #00b8cc;
+
+  --font-heading: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(24px, 1.036rem + 1.905vw, 44px);
+  --text-h2: clamp(20px, 0.971rem + 1.143vw, 32px);
+  --text-h3: clamp(16.1px, 0.823rem + 0.752vw, 24px);
+  --text-h4: clamp(15px, 0.845rem + 0.381vw, 19px);
+  --text-body: clamp(15px, 0.868rem + 0.286vw, 18px);
+  --text-small: 15px;
+  --text-nav: 13px;
+  --text-button: 15px;
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 20px;
+  --radius-full: 9999px;
+  --shadow-sm: 0 -1px 0 #000000;
+  --shadow-md: 0 0 0 1px rgba(255, 255, 255, 0.14), 0 0.5px 1px 1px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 12px 64px #08090a;
+  --space-2xs: 4px;
+  --space-xs: 6px;
+  --space-sm: 8px;
+  --space-md: 10px;
+  --space-lg: 16px;
+  --space-xl: 20px;
+  --space-2xl: 30px;
+  --space-3xl: 46px;
+  --transition: 100ms ease;
+}
+
+/* The page in these tokens. Take what you need. */
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font: 400 var(--text-body)/1.56 var(--font-body);
+}
+h1 {
+  font: 590 var(--text-display)/1 var(--font-heading);
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+h2 {
+  font: 590 var(--text-h2)/1.25 var(--font-heading);
+  letter-spacing: -0.005em;
+  text-wrap: balance;
+}
+h3 {
+  font: 590 var(--text-h3)/1.33 var(--font-heading);
+  text-wrap: balance;
+}
+h4 {
+  font: 590 var(--text-h4)/1.26 var(--font-heading);
+  text-wrap: balance;
+}
+a {
+  color: var(--color-link);
+}
+small {
+  color: var(--color-muted);
+  font: 400 var(--text-small)/1.6 var(--font-body);
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  padding: 0px 16px;
+  border: 1px solid #e5e5e6;
+  border-radius: var(--radius-full);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font: 510 15px "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.button-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 28px;
+  padding: 0px 8px;
+  border: 1px solid #3a3b3c;
+  border-radius: var(--radius-full);
+  background: #1b1c1d;
+  color: #e3e4e6;
+  font: 510 12px "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}

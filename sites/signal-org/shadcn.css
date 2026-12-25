@@ -1,0 +1,40 @@
+/* shadcn/ui theme of signal.org, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.5rem;
+  --background: #ffffff;
+  --foreground: #1b1b1b;
+  --card: #ffffff;
+  --card-foreground: #1b1b1b;
+  --popover: #ffffff;
+  --popover-foreground: #1b1b1b;
+  --primary: #2c6bed;
+  --primary-foreground: #ffffff;
+  --secondary: #f6f6f6;
+  --secondary-foreground: #2c6bed;
+  --muted: #f6f6f6;
+  --muted-foreground: #404654;
+  --accent: #f6f6f6;
+  --accent-foreground: #1b1b1b;
+  --destructive: #dc2626;
+  --border: #ebeaeb;
+  --input: #ebeaeb;
+  --ring: #2c6bed;
+  --chart-1: #2c6bed;
+  --chart-2: #9dbbf8;
+  --chart-3: #6190f2;
+  --chart-4: #8baef5;
+  --chart-5: #abc4f8;
+  --sidebar: #f6f6f6;
+  --sidebar-foreground: #1b1b1b;
+  --sidebar-primary: #2c6bed;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #ededed;
+  --sidebar-accent-foreground: #1b1b1b;
+  --sidebar-border: #ebeaeb;
+  --sidebar-ring: #2c6bed;
+}
+
+@theme inline {
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

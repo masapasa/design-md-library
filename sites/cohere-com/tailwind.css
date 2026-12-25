@@ -1,0 +1,54 @@
+/* Tailwind CSS v4 theme of cohere.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #ffffff;
+  --color-surface: #f0eee9;
+  --color-inverse: #17171c;
+  --color-text: #17171c;
+  --color-heading: #212121;
+  --color-muted: #73738a;
+  --color-border: #e5e7eb;
+  --color-primary: #17171c;
+  --color-on-primary: #ffffff;
+
+  --font-sans: "Unica77", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Cohere Text", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(60px, 2.914rem + 3.429vw, 96px);
+  --text-display--line-height: 1;
+  --text-display--letter-spacing: -0.02em;
+  --text-display--font-weight: 400;
+  --text-h2: clamp(28px, 1.007rem + 3.048vw, 60px);
+  --text-h2--line-height: 1;
+  --text-h2--letter-spacing: -0.02em;
+  --text-h2--font-weight: 400;
+  --text-h3: clamp(20px, 0.6rem + 2.667vw, 48px);
+  --text-h3--line-height: 1.2;
+  --text-h3--letter-spacing: -0.01em;
+  --text-h3--font-weight: 400;
+  --text-h4: 32px;
+  --text-h4--line-height: 1.2;
+  --text-h4--letter-spacing: -0.01em;
+  --text-h4--font-weight: 400;
+  --text-body: clamp(16px, 0.954rem + 0.19vw, 18px);
+  --text-body--line-height: 1.4;
+  --text-body--font-weight: 400;
+  --text-small: 14px;
+  --text-small--line-height: 1.4;
+  --text-small--font-weight: 400;
+  --text-nav: 14px;
+  --text-nav--line-height: 1.4;
+  --text-nav--font-weight: 400;
+  --text-button: 14px;
+  --text-button--line-height: 1.4;
+  --text-button--font-weight: 400;
+
+  --radius-sm: 8px;
+  --radius-md: 20px;
+  --radius-lg: 22px;
+  --radius-full: 9999px;
+  --spacing: 4px;
+}
+
+/* Example: <a class="inline-flex items-center rounded-full bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

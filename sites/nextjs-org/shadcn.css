@@ -1,0 +1,74 @@
+/* shadcn/ui theme of nextjs.org, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.125rem;
+  --background: #fafafa;
+  --foreground: #171717;
+  --card: #fafafa;
+  --card-foreground: #171717;
+  --popover: #fafafa;
+  --popover-foreground: #171717;
+  --primary: #0057ff;
+  --primary-foreground: #ffffff;
+  --secondary: #f1f1f1;
+  --secondary-foreground: #171717;
+  --muted: #f1f1f1;
+  --muted-foreground: #4d4d4d;
+  --accent: #f1f1f1;
+  --accent-foreground: #171717;
+  --destructive: #dc2626;
+  --border: #e6e6e6;
+  --input: #e6e6e6;
+  --ring: #0057ff;
+  --chart-1: #0057ff;
+  --chart-2: #3f80fe;
+  --chart-3: #71a0fd;
+  --chart-4: #96b9fc;
+  --chart-5: #bcd1fb;
+  --sidebar: #f1f1f1;
+  --sidebar-foreground: #171717;
+  --sidebar-primary: #0057ff;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #e8e8e8;
+  --sidebar-accent-foreground: #171717;
+  --sidebar-border: #e6e6e6;
+  --sidebar-ring: #0057ff;
+}
+
+.dark {
+  --background: #000000;
+  --foreground: #ededed;
+  --card: #090909;
+  --card-foreground: #ededed;
+  --popover: #090909;
+  --popover-foreground: #ededed;
+  --primary: #0057ff;
+  --primary-foreground: #ffffff;
+  --secondary: #090909;
+  --secondary-foreground: #ededed;
+  --muted: #090909;
+  --muted-foreground: #a1a1a1;
+  --accent: #090909;
+  --accent-foreground: #ededed;
+  --destructive: #f87171;
+  --border: #292929;
+  --input: #292929;
+  --ring: #0057ff;
+  --chart-1: #0057ff;
+  --chart-2: #0041bf;
+  --chart-3: #00308c;
+  --chart-4: #002366;
+  --chart-5: #001640;
+  --sidebar: #090909;
+  --sidebar-foreground: #ededed;
+  --sidebar-primary: #0057ff;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #131313;
+  --sidebar-accent-foreground: #ededed;
+  --sidebar-border: #292929;
+  --sidebar-ring: #0057ff;
+}
+
+@theme inline {
+  --font-sans: "Geist", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

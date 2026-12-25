@@ -1,0 +1,55 @@
+/* Tailwind CSS v4 theme of twitch.tv, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #f7f7f8;
+  --color-surface: #ededef;
+  --color-inverse: #451093;
+  --color-text: #0e0e10;
+  --color-heading: #5c16c5;
+  --color-muted: #3b3b44;
+  --color-primary: #9147ff;
+  --color-on-primary: #ffffff;
+  --color-link: #5c16c5;
+  --color-accent-1: #451093;
+  --color-accent-2: #eb0400;
+
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Roobert", "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: 18px;
+  --text-display--line-height: 1.1;
+  --text-display--letter-spacing: -0.01em;
+  --text-display--font-weight: 500;
+  --text-h2: 18px;
+  --text-h2--line-height: 1.1;
+  --text-h2--letter-spacing: -0.01em;
+  --text-h2--font-weight: 500;
+  --text-h4: 14px;
+  --text-h4--line-height: 1.4;
+  --text-h4--font-weight: 600;
+  --text-body: 14px;
+  --text-body--line-height: 1.4;
+  --text-body--font-weight: 400;
+  --text-small: 12px;
+  --text-small--line-height: 1.4;
+  --text-small--font-weight: 600;
+  --text-nav: 18px;
+  --text-nav--line-height: 1.1;
+  --text-nav--letter-spacing: -0.01em;
+  --text-nav--font-weight: 500;
+  --text-button: 14px;
+  --text-button--line-height: 1;
+  --text-button--font-weight: 600;
+
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-lg: 6px;
+  --radius-xl: 8px;
+  --radius-full: 9999px;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.13), 0 0 2px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 6px 16px rgba(0, 0, 0, 0.22), 0 0 4px rgba(0, 0, 0, 0.08);
+  --spacing: 4px;
+}
+
+/* Example: <a class="inline-flex items-center rounded-full bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

@@ -1,0 +1,74 @@
+/* shadcn/ui theme of netlify.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.706rem;
+  --background: #f7f6f4;
+  --foreground: #131619;
+  --card: #ffffff;
+  --card-foreground: #131619;
+  --popover: #ffffff;
+  --popover-foreground: #131619;
+  --primary: #01d4e5;
+  --primary-foreground: #131619;
+  --secondary: #ffffff;
+  --secondary-foreground: #131619;
+  --muted: #ffffff;
+  --muted-foreground: #56534c;
+  --accent: #ffffff;
+  --accent-foreground: #131619;
+  --destructive: #dc2626;
+  --border: #e7e5e0;
+  --input: #e7e5e0;
+  --ring: #01d4e5;
+  --chart-1: #01d4e5;
+  --chart-2: #317149;
+  --chart-3: #065eff;
+  --chart-4: #3fdde9;
+  --chart-5: #70e3ec;
+  --sidebar: #ffffff;
+  --sidebar-foreground: #131619;
+  --sidebar-primary: #01d4e5;
+  --sidebar-primary-foreground: #131619;
+  --sidebar-accent: #e5e4e2;
+  --sidebar-accent-foreground: #131619;
+  --sidebar-border: #e7e5e0;
+  --sidebar-ring: #01d4e5;
+}
+
+.dark {
+  --background: #1b1a17;
+  --foreground: #f0eeea;
+  --card: #282622;
+  --card-foreground: #f0eeea;
+  --popover: #282622;
+  --popover-foreground: #f0eeea;
+  --primary: #01d4e5;
+  --primary-foreground: #131619;
+  --secondary: #282622;
+  --secondary-foreground: #f0eeea;
+  --muted: #282622;
+  --muted-foreground: #b8b4ad;
+  --accent: #282622;
+  --accent-foreground: #f0eeea;
+  --destructive: #f87171;
+  --border: #3d3a35;
+  --input: #3d3a35;
+  --ring: #01d4e5;
+  --chart-1: #01d4e5;
+  --chart-2: #90cd9e;
+  --chart-3: #065eff;
+  --chart-4: #08a6b2;
+  --chart-5: #0d8088;
+  --sidebar: #282622;
+  --sidebar-foreground: #f0eeea;
+  --sidebar-primary: #01d4e5;
+  --sidebar-primary-foreground: #131619;
+  --sidebar-accent: #2c2b28;
+  --sidebar-accent-foreground: #f0eeea;
+  --sidebar-border: #3d3a35;
+  --sidebar-ring: #01d4e5;
+}
+
+@theme inline {
+  --font-sans: "Systemia", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

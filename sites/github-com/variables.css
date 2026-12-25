@@ -1,0 +1,112 @@
+/* Design tokens of github.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+:root {
+  color-scheme: light;
+
+  --color-background: #ffffff;
+  --color-surface: #f2f5f3;
+  --color-text: #000000;
+  --color-muted: #58635b;
+  --color-border: #e4ebe6;
+  --color-primary: #08872b;
+  --color-on-primary: #ffffff;
+  --color-accent-1: #0055d5;
+  --color-primary-hover: #077124;
+
+  --font-heading: "Mona Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "Mona Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-code: "Mona Sans Mono", ui-monospace, Menlo, Consolas, monospace;
+
+  --text-display: clamp(36px, 1.786rem + 1.905vw, 56px);
+  --text-h2: clamp(28px, 1.471rem + 1.143vw, 40px);
+  --text-h3: 20px;
+  --text-body: 18px;
+  --text-small: 11.7px;
+  --text-nav: 14px;
+  --text-button: 16px;
+  --text-code: 11px;
+
+  --radius-none: 0px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-full: 9999px;
+  --space-2xs: 4px;
+  --space-xs: 6px;
+  --space-sm: 8px;
+  --space-md: 12px;
+  --space-lg: 16px;
+  --space-xl: 20px;
+  --space-2xl: 32px;
+  --space-3xl: 48px;
+}
+
+/* The page in these tokens. Take what you need. */
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font: 400 var(--text-body)/1.5 var(--font-body);
+  letter-spacing: 0.01em;
+}
+h1 {
+  font: 440 var(--text-display)/1.1 var(--font-heading);
+  text-wrap: balance;
+}
+h2 {
+  font: 400 var(--text-h2)/1.2 var(--font-heading);
+  text-wrap: balance;
+}
+h3 {
+  font: 400 var(--text-h3)/1.3 var(--font-heading);
+  text-wrap: balance;
+}
+small {
+  color: var(--color-muted);
+  font: 400 var(--text-small)/1.3 var(--font-body);
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 43px;
+  padding: 6px 20px;
+  border: 0;
+  border-radius: var(--radius-md);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font: 500 16px "Mona Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.button:hover {
+  background: var(--color-primary-hover);
+}
+.button-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 53px;
+  padding: 6px 20px;
+  border: 1px solid #d2d9d4;
+  border-radius: var(--radius-md);
+  background: #f0f0f0;
+  color: #000000;
+  font: 500 16px "Mona Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.card {
+  padding: 39px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-none);
+  background: var(--color-background);
+}
+input,
+textarea,
+select {
+  min-height: 53px;
+  padding: 0 16px;
+  border: 1px solid #d2d9d4;
+  border-radius: 8px;
+  background: #f2f5f3;
+  color: #000000;
+  font: inherit;
+}

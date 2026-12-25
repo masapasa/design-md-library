@@ -1,0 +1,94 @@
+/* Design tokens of whatsapp.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+:root {
+  color-scheme: light;
+
+  --color-background: #fcf5eb;
+  --color-inverse: #111b21;
+  --color-text: #1c1e21;
+  --color-muted: #5e5e5e;
+  --color-primary: #25d366;
+  --color-on-primary: #1c1e21;
+
+  --font-heading: "WhatsApp Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "WhatsApp Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(44px, 1.914rem + 3.429vw, 80px);
+  --text-h2: clamp(32px, 1.35rem + 2.667vw, 60px);
+  --text-h3: clamp(24px, 1.314rem + 0.762vw, 32px);
+  --text-body: clamp(16px, 0.954rem + 0.19vw, 18px);
+  --text-small: 16px;
+  --text-nav: 16px;
+  --text-button: 16px;
+
+  --radius-full: 9999px;
+  --space-2xs: 5px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 20px;
+  --space-xl: 32px;
+  --space-2xl: 40px;
+  --space-3xl: 56px;
+  --transition: 330ms linear;
+}
+
+/* The page in these tokens. Take what you need. */
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font: 400 var(--text-body)/1.39 var(--font-body);
+}
+h1 {
+  font: 400 var(--text-display)/1 var(--font-heading);
+  text-wrap: balance;
+}
+h2 {
+  font: 400 var(--text-h2)/1 var(--font-heading);
+  text-wrap: balance;
+}
+h3 {
+  font: 400 var(--text-h3)/1 var(--font-heading);
+  text-wrap: balance;
+}
+small {
+  color: var(--color-muted);
+  font: 500 var(--text-small)/1 var(--font-body);
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 45px;
+  padding: 12px 20px;
+  border: 1px solid #1c1e21;
+  border-radius: var(--radius-full);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font: 500 16px "WhatsApp Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.button-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 14px 20px;
+  border: 1px solid #111b21;
+  border-radius: var(--radius-full);
+  background: #ffffff;
+  color: #1c1e21;
+  font: 500 16px "WhatsApp Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+input,
+textarea,
+select {
+  min-height: 48px;
+  padding: 0 20px;
+  border: 1px solid #0a1014;
+  border-radius: 9999px;
+  background: #ffffff;
+  color: #1c1e21;
+  font: inherit;
+}

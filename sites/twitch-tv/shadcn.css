@@ -1,0 +1,41 @@
+/* shadcn/ui theme of twitch.tv, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.625rem;
+  --background: #f7f7f8;
+  --foreground: #0e0e10;
+  --card: #f7f7f8;
+  --card-foreground: #0e0e10;
+  --popover: #f7f7f8;
+  --popover-foreground: #0e0e10;
+  --primary: #9147ff;
+  --primary-foreground: #ffffff;
+  --secondary: #ededef;
+  --secondary-foreground: #0e0e10;
+  --muted: #ededef;
+  --muted-foreground: #3b3b44;
+  --accent: #ededef;
+  --accent-foreground: #0e0e10;
+  --destructive: #eb0400;
+  --border: #dbdbdc;
+  --input: #808084;
+  --ring: #9147ff;
+  --chart-1: #9147ff;
+  --chart-2: #451093;
+  --chart-3: #eb0400;
+  --chart-4: #ab73fd;
+  --chart-5: #bf96fc;
+  --sidebar: #ededef;
+  --sidebar-foreground: #0e0e10;
+  --sidebar-primary: #9147ff;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #e4e4e5;
+  --sidebar-accent-foreground: #0e0e10;
+  --sidebar-border: #dbdbdc;
+  --sidebar-ring: #9147ff;
+}
+
+@theme inline {
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Roobert", "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

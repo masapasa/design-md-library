@@ -1,0 +1,46 @@
+/* Tailwind CSS v4 theme of penpot.app, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #f5f8fb;
+  --color-inverse: #151035;
+  --color-text: #151035;
+  --color-muted: #6b7280;
+  --color-border: #d1d5db;
+  --color-primary: #14ceca;
+  --color-on-primary: #151035;
+  --color-link: #151035;
+  --color-primary-hover: #151035;
+
+  --font-sans: "Work Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Work Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(48px, 2.443rem + 2.286vw, 72px);
+  --text-display--line-height: 1.2;
+  --text-display--font-weight: 400;
+  --text-h2: clamp(32px, 1.234rem + 3.143vw, 65px);
+  --text-h2--line-height: 1.2;
+  --text-h2--font-weight: 400;
+  --text-h3: 48px;
+  --text-h3--line-height: 1.2;
+  --text-h3--font-weight: 400;
+  --text-body: 16px;
+  --text-body--line-height: 1.5;
+  --text-body--font-weight: 400;
+  --text-small: 12px;
+  --text-small--line-height: 1.5;
+  --text-small--font-weight: 500;
+  --text-nav: 16px;
+  --text-nav--line-height: 1.5;
+  --text-nav--font-weight: 500;
+  --text-button: 16px;
+  --text-button--line-height: 1.5;
+  --text-button--font-weight: 500;
+
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius-full: 9999px;
+  --spacing: 4px;
+}
+
+/* Example: <a class="inline-flex items-center rounded-sm bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

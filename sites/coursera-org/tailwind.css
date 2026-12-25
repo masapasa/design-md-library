@@ -1,0 +1,75 @@
+/* Tailwind CSS v4 theme of coursera.org, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #ffffff;
+  --color-surface: #f0f6ff;
+  --color-inverse: #0d0f12;
+  --color-text: #0d0f12;
+  --color-muted: #48546e;
+  --color-border: #c1cbdb;
+  --color-primary: #0056d2;
+  --color-on-primary: #ffffff;
+  --color-accent-1: #002457;
+  --color-accent-2: #1e6a16;
+  --color-accent-3: #841525;
+  --color-accent-4: #8e4209;
+
+  --font-sans: "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(20px, 1.064rem + 0.762vw, 28px);
+  --text-display--line-height: 1.14;
+  --text-display--letter-spacing: -0.01em;
+  --text-display--font-weight: 600;
+  --text-h2: 28px;
+  --text-h2--line-height: 1.14;
+  --text-h2--letter-spacing: -0.01em;
+  --text-h2--font-weight: 600;
+  --text-h3: 20px;
+  --text-h3--line-height: 1.2;
+  --text-h3--letter-spacing: -0.003em;
+  --text-h3--font-weight: 600;
+  --text-h4: 16px;
+  --text-h4--line-height: 1.25;
+  --text-h4--letter-spacing: -0.003em;
+  --text-h4--font-weight: 600;
+  --text-body: 16px;
+  --text-body--line-height: 1.5;
+  --text-body--font-weight: 400;
+  --text-small: 14px;
+  --text-small--line-height: 1.43;
+  --text-small--font-weight: 400;
+  --text-nav: 16px;
+  --text-nav--line-height: 2.5;
+  --text-nav--font-weight: 400;
+  --text-button: 14px;
+  --text-button--line-height: 1.43;
+  --text-button--letter-spacing: 0.01em;
+  --text-button--font-weight: 600;
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 10px;
+  --radius-xl: 16px;
+  --radius-full: 9999px;
+  --container-page: 1313px;
+  --spacing: 4px;
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer theme {
+  .dark {
+    --color-background: #000000;
+    --color-inverse: #ffffff;
+    --color-text: #f2f5fa;
+    --color-heading: #ffffff;
+    --color-muted: #8495b0;
+    --color-border: #31394a;
+    --color-primary: #87b8ff;
+    --color-on-primary: #000000;
+  }
+}
+
+/* Example: <a class="inline-flex items-center rounded-md bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

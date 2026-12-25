@@ -1,0 +1,40 @@
+/* Tailwind CSS v4 theme of ghost.org, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #ffffff;
+  --color-surface: #e2e8f0;
+  --color-inverse: #0f172a;
+  --color-text: #000000;
+  --color-heading: #112220;
+  --color-muted: #334155;
+  --color-primary: #15171a;
+  --color-on-primary: #ffffff;
+  --color-accent-1: #f8b1e2;
+  --color-accent-2: #d1ff19;
+
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(25.4px, -0.051rem + 6.724vw, 96px);
+  --text-display--line-height: 1;
+  --text-display--letter-spacing: -0.025em;
+  --text-display--font-weight: 700;
+  --text-h2: 24px;
+  --text-h2--line-height: 1.5;
+  --text-h2--font-weight: 400;
+  --text-nav: 15px;
+  --text-nav--line-height: 1.5;
+  --text-nav--font-weight: 500;
+  --text-button: 14px;
+  --text-button--line-height: 1.5;
+  --text-button--font-weight: 400;
+
+  --radius-sm: 6px;
+  --radius-md: 16px;
+  --radius-full: 9999px;
+  --shadow-md: 0 0 1px rgba(0, 0, 0, 0.1), 0 2px 6px rgba(0, 0, 0, 0.03);
+  --spacing: 4px;
+}
+
+/* Example: <a class="inline-flex items-center rounded-sm bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

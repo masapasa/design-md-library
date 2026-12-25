@@ -1,0 +1,50 @@
+/* Tailwind CSS v4 theme of jetbrains.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #000000;
+  --color-text: #ffffff;
+  --color-muted: #808080;
+  --color-border: #333333;
+  --color-primary: #ffffff;
+  --color-on-primary: #19191c;
+  --color-accent-1: #6b57ff;
+  --color-accent-2: #00d886;
+  --color-accent-3: #089e8c;
+
+  --font-sans: "JetBrains Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "JetBrains Modul", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(32px, 1.721rem + 1.143vw, 44px);
+  --text-display--line-height: 1;
+  --text-display--font-weight: 250;
+  --text-h2: clamp(28px, 1.587rem + 0.667vw, 35px);
+  --text-h2--line-height: 1.2;
+  --text-h2--font-weight: 600;
+  --text-h4: 20px;
+  --text-h4--line-height: 1.4;
+  --text-h4--font-weight: 600;
+  --text-body: 20px;
+  --text-body--line-height: 1.4;
+  --text-body--font-weight: 400;
+  --text-small: 16px;
+  --text-small--line-height: 1.5;
+  --text-small--letter-spacing: 0.002em;
+  --text-small--font-weight: 400;
+  --text-nav: 20px;
+  --text-nav--line-height: 1.4;
+  --text-nav--font-weight: 400;
+  --text-button: 16px;
+  --text-button--line-height: 1.5;
+  --text-button--letter-spacing: 0.002em;
+  --text-button--font-weight: 400;
+
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 16px;
+  --radius-full: 9999px;
+  --spacing: 4px;
+}
+
+/* Example: <a class="inline-flex items-center rounded-full bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

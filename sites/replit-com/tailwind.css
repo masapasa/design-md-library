@@ -1,0 +1,52 @@
+/* Tailwind CSS v4 theme of Replit.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #faf6f1;
+  --color-surface: #ffffff;
+  --color-text: #312e2e;
+  --color-muted: #6f6c6a;
+  --color-border: #dcdcdc;
+  --color-primary: #ff3c00;
+  --color-on-primary: #ffffff;
+  --color-accent-1: #ffb199;
+  --color-accent-2: #ff764d;
+
+  --font-sans: "ABC Diatype", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "ABC Diatype", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(32px, 1.257rem + 3.048vw, 64px);
+  --text-display--line-height: 1;
+  --text-display--letter-spacing: -0.06em;
+  --text-display--font-weight: 400;
+  --text-h2: 32px;
+  --text-h2--line-height: 1.25;
+  --text-h2--font-weight: 460;
+  --text-h3: clamp(22px, 1.236rem + 0.571vw, 28px);
+  --text-h3--line-height: 0.83;
+  --text-h3--letter-spacing: -0.04em;
+  --text-h3--font-weight: 400;
+  --text-body: 16px;
+  --text-body--line-height: 1.1;
+  --text-body--letter-spacing: -0.02em;
+  --text-body--font-weight: 400;
+  --text-small: 14px;
+  --text-small--line-height: 1.71;
+  --text-small--font-weight: 400;
+  --text-nav: 14px;
+  --text-nav--line-height: 1.43;
+  --text-nav--font-weight: 400;
+  --text-button: 14px;
+  --text-button--line-height: 1.43;
+  --text-button--letter-spacing: -0.02em;
+  --text-button--font-weight: 500;
+
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+  --spacing: 4px;
+}
+
+/* Example: <a class="inline-flex items-center rounded-md bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

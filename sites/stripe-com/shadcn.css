@@ -1,0 +1,40 @@
+/* shadcn/ui theme of stripe.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.25rem;
+  --background: #ffffff;
+  --foreground: #061b31;
+  --card: #fcfdfe;
+  --card-foreground: #061b31;
+  --popover: #fcfdfe;
+  --popover-foreground: #061b31;
+  --primary: #533afd;
+  --primary-foreground: #ffffff;
+  --secondary: #ffffff;
+  --secondary-foreground: #533afd;
+  --muted: #f8fafd;
+  --muted-foreground: #50617a;
+  --accent: #f8fafd;
+  --accent-foreground: #061b31;
+  --destructive: #ce0045;
+  --border: #e5edf5;
+  --input: #e5edf5;
+  --ring: #533afd;
+  --chart-1: #533afd;
+  --chart-2: #81b81a;
+  --chart-3: #8087ff;
+  --chart-4: #ff6118;
+  --chart-5: #ce0045;
+  --sidebar: #f8fafd;
+  --sidebar-foreground: #061b31;
+  --sidebar-primary: #533afd;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #ebedef;
+  --sidebar-accent-foreground: #061b31;
+  --sidebar-border: #e5edf5;
+  --sidebar-ring: #533afd;
+}
+
+@theme inline {
+  --font-sans: "Söhne", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

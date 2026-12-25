@@ -1,0 +1,85 @@
+/* Design tokens of behance.net, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+:root {
+  color-scheme: light;
+
+  --color-background: #ffffff;
+  --color-surface: #f9f9f9;
+  --color-inverse: #191919;
+  --color-text: #191919;
+  --color-border: #e8e8e8;
+  --color-primary: #0057ff;
+  --color-on-primary: #ffffff;
+  --color-primary-hover: #0056fc;
+
+  --font-heading: "Acumin Pro", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "Acumin Pro", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(60px, 3.286rem + 1.905vw, 80px);
+  --text-h2: 20px;
+  --text-body: 15px;
+  --text-small: 12px;
+  --text-nav: 16px;
+  --text-button: 16px;
+
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-full: 9999px;
+  --shadow-sm: 0 1px 4px rgba(255, 255, 255, 0.05);
+  --shadow-md: 0 1px 15px rgba(0, 87, 255, 0.1);
+  --space-2xs: 4px;
+  --space-xs: 6px;
+  --space-sm: 8px;
+  --space-md: 10px;
+  --space-lg: 14px;
+  --space-xl: 19px;
+  --space-2xl: 24px;
+  --space-3xl: 57px;
+  --transition: 200ms ease-in-out;
+}
+
+/* The page in these tokens. Take what you need. */
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font: 700 var(--text-body)/1.2 var(--font-body);
+}
+h1 {
+  font: 600 var(--text-display)/0.85 var(--font-heading);
+  letter-spacing: -0.05em;
+  text-wrap: balance;
+}
+h2 {
+  font: 400 var(--text-h2)/1.5 var(--font-heading);
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  padding: 0px 28px;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font: 600 16px "Acumin Pro", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.button:hover {
+  background: var(--color-primary-hover);
+}
+.button-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 32px;
+  padding: 0px 20px;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: linear-gradient(to right, rgb(1, 136, 253) 0%, rgb(0, 59, 255) 25%, rgb(0, 31, 170) 50%), #004be2;
+  color: #ffffff;
+  font: 600 14px "Acumin Pro", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}

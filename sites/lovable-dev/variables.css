@@ -1,0 +1,103 @@
+/* Design tokens of lovable.dev, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+:root {
+  color-scheme: light;
+
+  --color-background: #fcfbf8;
+  --color-surface: #f7f4ed;
+  --color-inverse: #151412;
+  --color-text: #1b1b1b;
+  --color-muted: #636363;
+  --color-border: #d7d6d2;
+  --color-primary: #1f1f1e;
+  --color-on-primary: #fafafa;
+  --color-accent-1: #ff0178;
+  --color-accent-2: #ff6d1b;
+
+  --font-heading: "Camera Plain", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "Camera Plain", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(36px, 1.879rem + 1.524vw, 52px);
+  --text-h2: clamp(30px, 1.736rem + 0.571vw, 36px);
+  --text-h3: 18px;
+  --text-body: 16px;
+  --text-small: 11px;
+  --text-nav: 14px;
+  --text-button: 16px;
+
+  --radius-sm: 10px;
+  --radius-md: 12.8px;
+  --radius-lg: 20px;
+  --radius-xl: 26px;
+  --radius-full: 9999px;
+  --shadow-sm: 0 0 0 0.5px rgba(119, 119, 111, 0.28), 0 1px 1px rgba(0, 0, 0, 0.04), inset 0 0 0 0.5px #ffffff;
+  --shadow-md: 0 1.21529px 1.82349px -0.608194px rgba(0, 0, 0, 0.03), 0 2.43059px 3.64588px -1.21529px rgba(0, 0, 0, 0.02), inset 0 0.304097px 0 rgba(0, 0, 0, 0.04), inset 0 -0.304097px 0 rgba(0, 0, 0, 0.08), inset 0 0 0 0.304097px rgba(0, 0, 0, 0.08), inset 0 0.608194px 0 #ffffff, inset 0 -0.608194px 0 rgba(255, 255, 255, 0.8);
+  --shadow-lg: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  --space-2xs: 4px;
+  --space-xs: 5px;
+  --space-sm: 8px;
+  --space-md: 10px;
+  --space-lg: 16px;
+  --space-xl: 24px;
+  --space-2xl: 32px;
+  --space-3xl: 120px;
+  --container: 1174px;
+  --transition: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* The page in these tokens. Take what you need. */
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font: 400 var(--text-body)/1.5 var(--font-body);
+}
+h1 {
+  font: 600 var(--text-display)/1 var(--font-heading);
+  letter-spacing: -0.04em;
+  text-wrap: balance;
+}
+h2 {
+  font: 600 var(--text-h2)/1.16 var(--font-heading);
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+h3 {
+  font: 480 var(--text-h3)/1.2 var(--font-heading);
+  text-wrap: balance;
+}
+small {
+  color: var(--color-muted);
+  font: 400 var(--text-small)/1.73 var(--font-body);
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  padding: 0px 20px;
+  border: 1px solid #000000;
+  border-radius: var(--radius-full);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font: 400 16px "Camera Plain", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.button-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  padding: 0px 20px;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: #ffffff;
+  color: #1b1b1b;
+  font: 400 16px "Camera Plain", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.card {
+  padding: 28px;
+  border: 0;
+  border-radius: var(--radius-xl);
+  background: #f7f6f1;
+}

@@ -1,0 +1,75 @@
+/* shadcn/ui theme of sentry.io, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.625rem;
+  --background: #efefef;
+  --foreground: #191919;
+  --card: #efefef;
+  --card-foreground: #191919;
+  --popover: #efefef;
+  --popover-foreground: #191919;
+  --primary: #ff4bc1;
+  --primary-foreground: #000000;
+  --secondary: #000000;
+  --secondary-foreground: #ffffff;
+  --muted: #e6e6e6;
+  --muted-foreground: #646464;
+  --accent: #e6e6e6;
+  --accent-foreground: #191919;
+  --destructive: #dc2626;
+  --border: #e5e5e5;
+  --input: #e5e5e5;
+  --ring: #ff4bc1;
+  --chart-1: #ff4bc1;
+  --chart-2: #a3e81c;
+  --chart-3: #fabd01;
+  --chart-4: #98c379;
+  --chart-5: #7553ff;
+  --sidebar: #e6e6e6;
+  --sidebar-foreground: #191919;
+  --sidebar-primary: #ff4bc1;
+  --sidebar-primary-foreground: #000000;
+  --sidebar-accent: #dedede;
+  --sidebar-accent-foreground: #191919;
+  --sidebar-border: #e5e5e5;
+  --sidebar-ring: #ff4bc1;
+}
+
+.dark {
+  --background: #191919;
+  --foreground: #ffffff;
+  --card: #181225;
+  --card-foreground: #ffffff;
+  --popover: #181225;
+  --popover-foreground: #ffffff;
+  --primary: #ff4bc1;
+  --primary-foreground: #000000;
+  --secondary: #181225;
+  --secondary-foreground: #ffffff;
+  --muted: #181225;
+  --muted-foreground: #7f848e;
+  --accent: #181225;
+  --accent-foreground: #ffffff;
+  --destructive: #f87171;
+  --border: #000000;
+  --input: #000000;
+  --ring: #ff4bc1;
+  --chart-1: #ff4bc1;
+  --chart-2: #a3e81c;
+  --chart-3: #fabd01;
+  --chart-4: #98c379;
+  --chart-5: #7553ff;
+  --sidebar: #181225;
+  --sidebar-foreground: #ffffff;
+  --sidebar-primary: #ff4bc1;
+  --sidebar-primary-foreground: #000000;
+  --sidebar-accent: #2b2b2b;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #000000;
+  --sidebar-ring: #ff4bc1;
+}
+
+@theme inline {
+  --font-sans: "Rubik", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Wonky Chonk", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

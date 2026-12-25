@@ -1,0 +1,50 @@
+/* Tailwind CSS v4 theme of grammarly.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #ffffff;
+  --color-inverse: #027e6f;
+  --color-text: #1f243c;
+  --color-muted: #545454;
+  --color-border: #d9d9d9;
+  --color-primary: #027e6f;
+  --color-on-primary: #ffffff;
+  --color-primary-hover: #014c43;
+
+  --font-sans: "Glyph", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Matter", "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(30px, 1.504rem + 1.524vw, 46px);
+  --text-display--line-height: 1.09;
+  --text-display--letter-spacing: -0.01em;
+  --text-display--font-weight: 670;
+  --text-h2: clamp(28px, 1.564rem + 0.762vw, 36px);
+  --text-h2--line-height: 1.11;
+  --text-h2--letter-spacing: -0.01em;
+  --text-h2--font-weight: 670;
+  --text-h4: 20px;
+  --text-h4--line-height: 1.2;
+  --text-h4--font-weight: 600;
+  --text-body: clamp(18px, 1.079rem + 0.19vw, 20px);
+  --text-body--line-height: 1.5;
+  --text-body--font-weight: 400;
+  --text-small: 14px;
+  --text-small--line-height: 1.25;
+  --text-small--font-weight: 400;
+  --text-nav: 46px;
+  --text-nav--line-height: 1.09;
+  --text-nav--letter-spacing: -0.01em;
+  --text-nav--font-weight: 670;
+  --text-button: 14px;
+  --text-button--line-height: 1.71;
+  --text-button--font-weight: 400;
+
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 10px;
+  --radius-full: 9999px;
+  --spacing: 4px;
+}
+
+/* Example: <a class="inline-flex items-center rounded-md bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

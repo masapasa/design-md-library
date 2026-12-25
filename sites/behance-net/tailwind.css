@@ -1,0 +1,46 @@
+/* Tailwind CSS v4 theme of behance.net, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #ffffff;
+  --color-surface: #f9f9f9;
+  --color-inverse: #191919;
+  --color-text: #191919;
+  --color-border: #e8e8e8;
+  --color-primary: #0057ff;
+  --color-on-primary: #ffffff;
+  --color-primary-hover: #0056fc;
+
+  --font-sans: "Acumin Pro", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Acumin Pro", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(60px, 3.286rem + 1.905vw, 80px);
+  --text-display--line-height: 0.85;
+  --text-display--letter-spacing: -0.05em;
+  --text-display--font-weight: 600;
+  --text-h2: 20px;
+  --text-h2--line-height: 1.5;
+  --text-h2--letter-spacing: -0.02em;
+  --text-h2--font-weight: 400;
+  --text-body: 15px;
+  --text-body--line-height: 1.2;
+  --text-body--font-weight: 700;
+  --text-small: 12px;
+  --text-small--line-height: 1.2;
+  --text-small--font-weight: 400;
+  --text-nav: 16px;
+  --text-nav--line-height: 1.3;
+  --text-nav--font-weight: 600;
+  --text-button: 16px;
+  --text-button--line-height: 1;
+  --text-button--font-weight: 600;
+
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-full: 9999px;
+  --shadow-sm: 0 1px 4px rgba(255, 255, 255, 0.05);
+  --shadow-md: 0 1px 15px rgba(0, 87, 255, 0.1);
+  --spacing: 4px;
+}
+
+/* Example: <a class="inline-flex items-center rounded-full bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

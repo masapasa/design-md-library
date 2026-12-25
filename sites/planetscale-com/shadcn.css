@@ -1,0 +1,74 @@
+/* shadcn/ui theme of planetscale.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0rem;
+  --background: #fafafa;
+  --foreground: #000000;
+  --card: #fafafa;
+  --card-foreground: #000000;
+  --popover: #fafafa;
+  --popover-foreground: #000000;
+  --primary: #f35815;
+  --primary-foreground: #ffffff;
+  --secondary: #f0f0f0;
+  --secondary-foreground: #414141;
+  --muted: #f0f0f0;
+  --muted-foreground: #414141;
+  --accent: #f0f0f0;
+  --accent-foreground: #000000;
+  --destructive: #dc2626;
+  --border: #dcdcdc;
+  --input: #dcdcdc;
+  --ring: #f35815;
+  --chart-1: #f35815;
+  --chart-2: #fbca00;
+  --chart-3: #f5814e;
+  --chart-4: #f6a17c;
+  --chart-5: #f7b99e;
+  --sidebar: #f0f0f0;
+  --sidebar-foreground: #000000;
+  --sidebar-primary: #f35815;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #e6e6e6;
+  --sidebar-accent-foreground: #000000;
+  --sidebar-border: #dcdcdc;
+  --sidebar-ring: #f35815;
+}
+
+.dark {
+  --background: #111111;
+  --foreground: #e1e1e1;
+  --card: #191919;
+  --card-foreground: #e1e1e1;
+  --popover: #191919;
+  --popover-foreground: #e1e1e1;
+  --primary: #f35815;
+  --primary-foreground: #ffffff;
+  --secondary: #191919;
+  --secondary-foreground: #e1e1e1;
+  --muted: #191919;
+  --muted-foreground: #a1a1a1;
+  --accent: #191919;
+  --accent-foreground: #e1e1e1;
+  --destructive: #f87171;
+  --border: #2a2a2a;
+  --input: #2a2a2a;
+  --ring: #f35815;
+  --chart-1: #f35815;
+  --chart-2: #fbca00;
+  --chart-3: #bb4614;
+  --chart-4: #8d3813;
+  --chart-5: #6b2d13;
+  --sidebar: #191919;
+  --sidebar-foreground: #e1e1e1;
+  --sidebar-primary: #f35815;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #222222;
+  --sidebar-accent-foreground: #e1e1e1;
+  --sidebar-border: #2a2a2a;
+  --sidebar-ring: #f35815;
+}
+
+@theme inline {
+  --font-sans: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}

@@ -1,0 +1,40 @@
+/* shadcn/ui theme of Replit.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.5rem;
+  --background: #faf6f1;
+  --foreground: #312e2e;
+  --card: #ffffff;
+  --card-foreground: #312e2e;
+  --popover: #ffffff;
+  --popover-foreground: #312e2e;
+  --primary: #ff3c00;
+  --primary-foreground: #ffffff;
+  --secondary: #ffffff;
+  --secondary-foreground: #3a3a3a;
+  --muted: #ffffff;
+  --muted-foreground: #6f6c6a;
+  --accent: #ffffff;
+  --accent-foreground: #312e2e;
+  --destructive: #ff3c00;
+  --border: #dcdcdc;
+  --input: #dcdcdc;
+  --ring: #ff3c00;
+  --chart-1: #ff3c00;
+  --chart-2: #ffb199;
+  --chart-3: #ff764d;
+  --chart-4: #fe6b3c;
+  --chart-5: #fd906c;
+  --sidebar: #ffffff;
+  --sidebar-foreground: #312e2e;
+  --sidebar-primary: #ff3c00;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #eae6e1;
+  --sidebar-accent-foreground: #312e2e;
+  --sidebar-border: #dcdcdc;
+  --sidebar-ring: #ff3c00;
+}
+
+@theme inline {
+  --font-sans: "ABC Diatype", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

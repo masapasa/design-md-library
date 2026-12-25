@@ -1,0 +1,40 @@
+/* shadcn/ui theme of lego.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0rem;
+  --background: #ffffff;
+  --foreground: #141414;
+  --card: #ffffff;
+  --card-foreground: #141414;
+  --popover: #ffffff;
+  --popover-foreground: #141414;
+  --primary: #f47d20;
+  --primary-foreground: #000000;
+  --secondary: #f0d9d9;
+  --secondary-foreground: #141414;
+  --muted: #f2f2f2;
+  --muted-foreground: #636363;
+  --accent: #f2f2f2;
+  --accent-foreground: #141414;
+  --destructive: #bd0000;
+  --border: #f0f0f0;
+  --input: #f0f0f0;
+  --ring: #f47d20;
+  --chart-1: #f47d20;
+  --chart-2: #004a2d;
+  --chart-3: #ffd502;
+  --chart-4: #bd0000;
+  --chart-5: #f79e58;
+  --sidebar: #f2f2f2;
+  --sidebar-foreground: #141414;
+  --sidebar-primary: #f47d20;
+  --sidebar-primary-foreground: #000000;
+  --sidebar-accent: #ececec;
+  --sidebar-accent-foreground: #141414;
+  --sidebar-border: #f0f0f0;
+  --sidebar-ring: #f47d20;
+}
+
+@theme inline {
+  --font-sans: "Cera Pro", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

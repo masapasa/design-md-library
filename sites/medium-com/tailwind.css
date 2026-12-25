@@ -1,0 +1,52 @@
+/* Tailwind CSS v4 theme of medium.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #f7f4ed;
+  --color-text: #242424;
+  --color-heading: #000000;
+  --color-muted: #6b6b6b;
+  --color-primary: #191919;
+  --color-on-primary: #ffffff;
+  --color-primary-hover: #080808;
+
+  --font-sans: "Söhne", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "GT Super", "DM Serif Display", Georgia, serif;
+
+  --text-display: clamp(80px, 4.071rem + 3.81vw, 120px);
+  --text-display--line-height: 0.83;
+  --text-display--letter-spacing: -0.055em;
+  --text-display--font-weight: 400;
+  --text-h2: clamp(80px, 4.071rem + 3.81vw, 120px);
+  --text-h2--line-height: 0.83;
+  --text-h2--letter-spacing: -0.055em;
+  --text-h2--font-weight: 400;
+  --text-h3: clamp(20px, 1.204rem + 0.19vw, 22px);
+  --text-h3--line-height: 1.27;
+  --text-h3--font-weight: 400;
+  --text-body: 13px;
+  --text-body--line-height: 1.54;
+  --text-body--font-weight: 400;
+  --text-button: 20px;
+  --text-button--line-height: 1.4;
+  --text-button--font-weight: 400;
+
+  --radius-full: 9999px;
+  --container-page: 1192px;
+  --spacing: 4px;
+}
+
+@layer theme {
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --color-background: #121212;
+      --color-text: #e5e5e5;
+      --color-heading: #ffffff;
+      --color-muted: #b3b3b3;
+      --color-primary: #ffffff;
+      --color-on-primary: #121212;
+    }
+  }
+}
+
+/* Example: <a class="inline-flex items-center rounded-full bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

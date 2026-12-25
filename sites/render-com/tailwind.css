@@ -1,0 +1,71 @@
+/* Tailwind CSS v4 theme of render.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #ffffff;
+  --color-surface: #efefff;
+  --color-text: #0d0d0d;
+  --color-muted: #4d4d4d;
+  --color-border: #e6e6e6;
+  --color-primary: #0d0d0d;
+  --color-on-primary: #ffffff;
+  --color-link: #581ccb;
+  --color-accent-1: #6c35f5;
+  --color-accent-2: #0b7d55;
+  --color-accent-3: #5cffb8;
+  --color-accent-4: #009e7a;
+
+  --font-sans: "PP Neue Montreal", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "PP Neue Montreal", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(44px, 1.914rem + 3.429vw, 80px);
+  --text-display--line-height: 1;
+  --text-display--letter-spacing: -0.03em;
+  --text-display--font-weight: 500;
+  --text-h2: clamp(40px, 1.943rem + 2.286vw, 64px);
+  --text-h2--line-height: 1.06;
+  --text-h2--letter-spacing: -0.03em;
+  --text-h2--font-weight: 500;
+  --text-h3: 20px;
+  --text-h3--line-height: 1.2;
+  --text-h3--letter-spacing: -0.015em;
+  --text-h3--font-weight: 500;
+  --text-body: 18px;
+  --text-body--line-height: 1.44;
+  --text-body--letter-spacing: 0.005em;
+  --text-body--font-weight: 400;
+  --text-small: 16px;
+  --text-small--line-height: 1.5;
+  --text-small--letter-spacing: 0.01em;
+  --text-small--font-weight: 400;
+  --text-nav: 14px;
+  --text-nav--line-height: 1.43;
+  --text-nav--font-weight: 500;
+  --text-button: 14px;
+  --text-button--line-height: 1.43;
+  --text-button--font-weight: 500;
+
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --shadow-sm: 0 1px 1px rgba(0, 0, 0, 0.05), 0 10px 12px rgba(0, 0, 0, 0.22);
+  --shadow-md: 0 0 0 3px rgba(106, 50, 248, 0.14), 0 10px 24px -14px rgba(0, 0, 0, 0.22);
+  --shadow-lg: 0 10px 30px -16px rgba(0, 0, 0, 0.3);
+  --spacing: 4px;
+}
+
+@layer theme {
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --color-background: #0d0d0d;
+      --color-surface: #141414;
+      --color-text: #ffffff;
+      --color-muted: #c7c7c7;
+      --color-border: #252525;
+      --color-primary: #ffffff;
+      --color-on-primary: #0d0d0d;
+      --color-link: #b3b1fa;
+    }
+  }
+}
+
+/* Example: <a class="inline-flex items-center rounded-sm bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

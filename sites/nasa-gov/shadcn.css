@@ -1,0 +1,41 @@
+/* shadcn/ui theme of nasa.gov, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.25rem;
+  --background: #ffffff;
+  --foreground: #1b1b1b;
+  --card: #000000;
+  --card-foreground: #ffffff;
+  --popover: #000000;
+  --popover-foreground: #ffffff;
+  --primary: #d83933;
+  --primary-foreground: #ffffff;
+  --secondary: #f6f6f6;
+  --secondary-foreground: #1b1b1b;
+  --muted: #f6f6f6;
+  --muted-foreground: #58585b;
+  --accent: #f6f6f6;
+  --accent-foreground: #1b1b1b;
+  --destructive: #f64137;
+  --border: #f6f6f6;
+  --input: #565c65;
+  --ring: #d83933;
+  --chart-1: #d83933;
+  --chart-2: #f64137;
+  --chart-3: #e26b66;
+  --chart-4: #ea928f;
+  --chart-5: #efb0ad;
+  --sidebar: #f6f6f6;
+  --sidebar-foreground: #1b1b1b;
+  --sidebar-primary: #d83933;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #ededed;
+  --sidebar-accent-foreground: #1b1b1b;
+  --sidebar-border: #f6f6f6;
+  --sidebar-ring: #d83933;
+}
+
+@theme inline {
+  --font-sans: "Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

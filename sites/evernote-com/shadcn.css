@@ -1,0 +1,74 @@
+/* shadcn/ui theme of evernote.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.312rem;
+  --background: #f9f6f2;
+  --foreground: #141414;
+  --card: #ffffff;
+  --card-foreground: #141414;
+  --popover: #ffffff;
+  --popover-foreground: #141414;
+  --primary: #141414;
+  --primary-foreground: #ffffff;
+  --secondary: #f4eee5;
+  --secondary-foreground: #141414;
+  --muted: #f4eee5;
+  --muted-foreground: #4e4d4c;
+  --accent: #f4eee5;
+  --accent-foreground: #141414;
+  --destructive: #dc2626;
+  --border: #a1a1a1;
+  --input: #a1a1a1;
+  --ring: #141414;
+  --chart-1: #141414;
+  --chart-2: #94e130;
+  --chart-3: #4d4d4c;
+  --chart-4: #7b7a78;
+  --chart-5: #9d9c99;
+  --sidebar: #f4eee5;
+  --sidebar-foreground: #141414;
+  --sidebar-primary: #141414;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #e7e4e0;
+  --sidebar-accent-foreground: #141414;
+  --sidebar-border: #a1a1a1;
+  --sidebar-ring: #141414;
+}
+
+.dark {
+  --background: #141414;
+  --foreground: #ffffff;
+  --card: #262626;
+  --card-foreground: #ffffff;
+  --popover: #262626;
+  --popover-foreground: #ffffff;
+  --primary: #94e130;
+  --primary-foreground: #141414;
+  --secondary: #262626;
+  --secondary-foreground: #ffffff;
+  --muted: #262626;
+  --muted-foreground: #adadad;
+  --accent: #262626;
+  --accent-foreground: #ffffff;
+  --destructive: #f87171;
+  --border: #434343;
+  --input: #434343;
+  --ring: #94e130;
+  --chart-1: #94e130;
+  --chart-2: #74ae29;
+  --chart-3: #5a8523;
+  --chart-4: #47661f;
+  --chart-5: #34471b;
+  --sidebar: #262626;
+  --sidebar-foreground: #ffffff;
+  --sidebar-primary: #94e130;
+  --sidebar-primary-foreground: #141414;
+  --sidebar-accent: #272727;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #434343;
+  --sidebar-ring: #94e130;
+}
+
+@theme inline {
+  --font-sans: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

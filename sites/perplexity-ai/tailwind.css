@@ -1,0 +1,54 @@
+/* Tailwind CSS v4 theme of perplexity.ai, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #fbfbfb;
+  --color-surface: #efefef;
+  --color-text: #0b2833;
+  --color-muted: #839197;
+  --color-border: #d8dcde;
+  --color-primary: #0b2833;
+  --color-on-primary: #fbfbfb;
+  --color-link: #839197;
+
+  --font-sans: "Pplx Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Pplx Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: 26px;
+  --text-display--line-height: 1.5;
+  --text-display--letter-spacing: -0.005em;
+  --text-display--font-weight: 400;
+  --text-body: 14px;
+  --text-body--line-height: 1.43;
+  --text-body--font-weight: 400;
+  --text-small: 12px;
+  --text-small--line-height: 1.38;
+  --text-small--font-weight: 400;
+  --text-nav: 14px;
+  --text-nav--line-height: 1;
+  --text-nav--font-weight: 400;
+  --text-button: 14px;
+  --text-button--line-height: 2;
+  --text-button--font-weight: 500;
+
+  --radius-sm: 10px;
+  --radius-md: 20px;
+  --radius-full: 9999px;
+  --shadow-md: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --spacing: 4px;
+}
+
+@layer theme {
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --color-background: #15171b;
+      --color-surface: #1b1d21;
+      --color-text: #dbdee3;
+      --color-muted: #787a7f;
+      --color-border: #313337;
+      --color-link: #787a7f;
+    }
+  }
+}
+
+/* Example: <a class="inline-flex items-center rounded-sm bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

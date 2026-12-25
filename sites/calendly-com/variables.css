@@ -1,0 +1,109 @@
+/* Design tokens of calendly.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+:root {
+  color-scheme: light;
+
+  --color-background: #fcfbf8;
+  --color-surface: #e4e6e9;
+  --color-text: #071a31;
+  --color-muted: #5f6d77;
+  --color-border: #d8dce0;
+  --color-primary: #071a31;
+  --color-on-primary: #fcfbf8;
+  --color-accent-1: #6bb1ff;
+
+  --font-heading: "Calendly Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "Geist", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(40px, 1.757rem + 3.048vw, 72px);
+  --text-h2: clamp(28px, 1.007rem + 3.048vw, 60px);
+  --text-h3: clamp(18px, 1.079rem + 0.19vw, 20px);
+  --text-body: clamp(14px, 0.829rem + 0.19vw, 16px);
+  --text-small: 14px;
+  --text-nav: 14px;
+  --text-button: 14px;
+
+  --radius-xs: 8px;
+  --radius-sm: 16px;
+  --radius-md: 20px;
+  --radius-lg: 24px;
+  --radius-xl: 48px;
+  --radius-full: 9999px;
+  --shadow-sm: 0 20px 48px -12px rgba(11, 53, 88, 0.16);
+  --shadow-md: 0 4px 5px rgba(95, 109, 119, 0.04), 0 10px 15px rgba(95, 109, 119, 0.04), 0 40px 50px rgba(95, 109, 119, 0.1);
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 40px;
+  --space-3xl: 56px;
+  --transition: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.dark {
+  color-scheme: dark;
+  --color-background: #071a31;
+  --color-surface: #13253b;
+  --color-inverse: #e4e6e9;
+  --color-text: #fcfbf8;
+  --color-muted: #5f6d77;
+}
+
+/* The page in these tokens. Take what you need. */
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font: 400 var(--text-body)/1.4 var(--font-body);
+}
+h1 {
+  font: 500 var(--text-display)/1.1 var(--font-heading);
+  letter-spacing: -0.028em;
+  text-wrap: balance;
+}
+h2 {
+  font: 500 var(--text-h2)/1.1 var(--font-heading);
+  letter-spacing: -0.033em;
+  text-wrap: balance;
+}
+h3 {
+  font: 500 var(--text-h3)/1.4 var(--font-heading);
+  text-wrap: balance;
+}
+small {
+  color: var(--color-muted);
+  font: 400 var(--text-small)/1.4 var(--font-body);
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 12px 16px;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font: 400 14px "Geist", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.button-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 12px 16px;
+  border: 1px solid #071a31;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: #071a31;
+  font: 400 14px "Geist", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.card {
+  padding: 32px;
+  border: 0;
+  border-radius: var(--radius-xl);
+  background: #ffffff;
+}

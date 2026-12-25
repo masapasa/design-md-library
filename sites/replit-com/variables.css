@@ -1,0 +1,99 @@
+/* Design tokens of Replit.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+:root {
+  color-scheme: light;
+
+  --color-background: #faf6f1;
+  --color-surface: #ffffff;
+  --color-text: #312e2e;
+  --color-muted: #6f6c6a;
+  --color-border: #dcdcdc;
+  --color-primary: #ff3c00;
+  --color-on-primary: #ffffff;
+  --color-accent-1: #ffb199;
+  --color-accent-2: #ff764d;
+
+  --font-heading: "ABC Diatype", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "ABC Diatype", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(32px, 1.257rem + 3.048vw, 64px);
+  --text-h2: 32px;
+  --text-h3: clamp(22px, 1.236rem + 0.571vw, 28px);
+  --text-body: 16px;
+  --text-small: 14px;
+  --text-nav: 14px;
+  --text-button: 14px;
+
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 10px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 40px;
+  --space-3xl: 64px;
+  --transition: 200ms ease;
+}
+
+/* The page in these tokens. Take what you need. */
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font: 400 var(--text-body)/1.1 var(--font-body);
+  letter-spacing: -0.02em;
+}
+h1 {
+  font: 400 var(--text-display)/1 var(--font-heading);
+  letter-spacing: -0.06em;
+  text-wrap: balance;
+}
+h2 {
+  font: 460 var(--text-h2)/1.25 var(--font-heading);
+  text-wrap: balance;
+}
+h3 {
+  font: 400 var(--text-h3)/0.83 var(--font-heading);
+  letter-spacing: -0.04em;
+  text-wrap: balance;
+}
+small {
+  color: var(--color-muted);
+  font: 400 var(--text-small)/1.71 var(--font-body);
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 38px;
+  padding: 8px 12px;
+  border: 0;
+  border-radius: var(--radius-md);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font: 500 14px "ABC Diatype", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.button-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0px 0px;
+  border: 1px solid #dcdcdc;
+  border-radius: var(--radius-lg);
+  background: transparent;
+  color: #3a3a3a;
+  font: 400 12px "ABC Diatype", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.card {
+  padding: 40px;
+  border: 0;
+  border-radius: var(--radius-xl);
+  background: var(--color-surface);
+}

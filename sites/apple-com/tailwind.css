@@ -1,0 +1,46 @@
+/* Tailwind CSS v4 theme of apple.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #f5f5f7;
+  --color-surface: #ffffff;
+  --color-text: #000000;
+  --color-border: #d6d6d6;
+  --color-primary: #0071e3;
+  --color-on-primary: #ffffff;
+  --color-accent-1: #7424b5;
+  --color-primary-hover: #0076df;
+
+  --font-sans: "SF Pro Display", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "SF Pro Display", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(32px, 1.443rem + 2.286vw, 56px);
+  --text-display--line-height: 1.07;
+  --text-display--letter-spacing: -0.005em;
+  --text-display--font-weight: 600;
+  --text-h2: clamp(32px, 1.443rem + 2.286vw, 56px);
+  --text-h2--line-height: 1.07;
+  --text-h2--letter-spacing: -0.005em;
+  --text-h2--font-weight: 600;
+  --text-h3: 40px;
+  --text-h3--line-height: 1.1;
+  --text-h3--font-weight: 600;
+  --text-body: clamp(19px, 1.141rem + 0.19vw, 21px);
+  --text-body--line-height: 1.19;
+  --text-body--letter-spacing: 0.011em;
+  --text-body--font-weight: 400;
+  --text-small: 12px;
+  --text-small--line-height: 1.33;
+  --text-small--letter-spacing: -0.01em;
+  --text-small--font-weight: 400;
+  --text-button: 17px;
+  --text-button--line-height: 1.18;
+  --text-button--letter-spacing: -0.022em;
+  --text-button--font-weight: 400;
+
+  --radius-full: 9999px;
+  --shadow-md: 3px 5px 30px rgba(0, 0, 0, 0.22);
+  --spacing: 4px;
+}
+
+/* Example: <a class="inline-flex items-center rounded-full bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

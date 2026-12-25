@@ -1,0 +1,78 @@
+/* Tailwind CSS v4 theme of zed.dev, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #f5f5f3;
+  --color-surface: #fafaf9;
+  --color-inverse: #0d0e11;
+  --color-text: #242529;
+  --color-heading: #000000;
+  --color-muted: #393b43;
+  --color-border: #cbcdd3;
+  --color-primary: #1348dc;
+  --color-on-primary: #ffffff;
+  --color-accent-1: #3882b7;
+  --color-accent-2: #5b79e3;
+  --color-accent-3: #a449ab;
+  --color-accent-4: #d3604f;
+
+  --font-sans: "Writer", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "IBM Plex Serif", Georgia, serif;
+  --font-mono: "Zed Mono", ui-monospace, Menlo, Consolas, monospace;
+
+  --text-display: clamp(41.8px, 2.543rem + 0.286vw, 44.8px);
+  --text-display--line-height: 1.2;
+  --text-display--letter-spacing: -0.02em;
+  --text-display--font-weight: 340;
+  --text-h2: 25.6px;
+  --text-h2--line-height: 1.25;
+  --text-h2--font-weight: 390;
+  --text-h3: 15px;
+  --text-h3--line-height: 1.38;
+  --text-h3--font-weight: 400;
+  --text-body: 13px;
+  --text-body--line-height: 1.5;
+  --text-body--font-weight: 400;
+  --text-small: 11px;
+  --text-small--line-height: 1.63;
+  --text-small--font-weight: 400;
+  --text-nav: 14px;
+  --text-nav--line-height: 1.43;
+  --text-nav--letter-spacing: -0.025em;
+  --text-nav--font-weight: 400;
+  --text-button: 14px;
+  --text-button--line-height: 1.43;
+  --text-button--letter-spacing: -0.025em;
+  --text-button--font-weight: 400;
+  --text-code: 12px;
+  --text-code--line-height: 1.67;
+  --text-code--font-weight: 400;
+
+  --radius-none: 0px;
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 9px;
+  --radius-xl: 12px;
+  --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+  --shadow-md: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 25px 50px -12px rgba(115, 120, 135, 0.2);
+  --spacing: 4px;
+}
+
+@layer theme {
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --color-background: #101115;
+      --color-surface: #131519;
+      --color-text: #dee0e2;
+      --color-heading: #ffffff;
+      --color-muted: #a8abb5;
+      --color-border: #1b1d21;
+      --color-primary: #8ec5ff;
+      --color-on-primary: #111111;
+    }
+  }
+}
+
+/* Example: <a class="inline-flex items-center rounded-sm bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

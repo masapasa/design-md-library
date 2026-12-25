@@ -1,0 +1,74 @@
+/* shadcn/ui theme of railway.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.75rem;
+  --background: #13111c;
+  --foreground: #f7f7f8;
+  --card: #181622;
+  --card-foreground: #f7f7f8;
+  --popover: #181622;
+  --popover-foreground: #f7f7f8;
+  --primary: #f7f7f8;
+  --primary-foreground: #13111c;
+  --secondary: #0a132c;
+  --secondary-foreground: #f7f7f8;
+  --muted: #181622;
+  --muted-foreground: #a1a0ab;
+  --accent: #181622;
+  --accent-foreground: #f7f7f8;
+  --destructive: #f87171;
+  --border: #33323e;
+  --input: #33323e;
+  --ring: #f7f7f8;
+  --chart-1: #f7f7f8;
+  --chart-2: #6b42c2;
+  --chart-3: #bebec1;
+  --chart-4: #909095;
+  --chart-5: #6e6d74;
+  --sidebar: #181622;
+  --sidebar-foreground: #f7f7f8;
+  --sidebar-primary: #f7f7f8;
+  --sidebar-primary-foreground: #13111c;
+  --sidebar-accent: #25232e;
+  --sidebar-accent-foreground: #f7f7f8;
+  --sidebar-border: #33323e;
+  --sidebar-ring: #f7f7f8;
+}
+
+.dark {
+  --background: #13111c;
+  --foreground: #f7f7f8;
+  --card: #181622;
+  --card-foreground: #f7f7f8;
+  --popover: #181622;
+  --popover-foreground: #f7f7f8;
+  --primary: #f7f7f8;
+  --primary-foreground: #13111c;
+  --secondary: #0a132c;
+  --secondary-foreground: #f7f7f8;
+  --muted: #181622;
+  --muted-foreground: #a1a0ab;
+  --accent: #181622;
+  --accent-foreground: #f7f7f8;
+  --destructive: #f87171;
+  --border: #33323e;
+  --input: #33323e;
+  --ring: #f7f7f8;
+  --chart-1: #f7f7f8;
+  --chart-2: #6b42c2;
+  --chart-3: #bebec1;
+  --chart-4: #909095;
+  --chart-5: #6e6d74;
+  --sidebar: #181622;
+  --sidebar-foreground: #f7f7f8;
+  --sidebar-primary: #f7f7f8;
+  --sidebar-primary-foreground: #13111c;
+  --sidebar-accent: #25232e;
+  --sidebar-accent-foreground: #f7f7f8;
+  --sidebar-border: #33323e;
+  --sidebar-ring: #f7f7f8;
+}
+
+@theme inline {
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

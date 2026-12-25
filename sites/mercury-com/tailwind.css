@@ -1,0 +1,50 @@
+/* Tailwind CSS v4 theme of mercury.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #fbfcfd;
+  --color-surface: #ecedf4;
+  --color-text: #272735;
+  --color-muted: #535461;
+  --color-border: #e0e1ec;
+  --color-primary: #5266eb;
+  --color-on-primary: #ffffff;
+  --color-link: #272735;
+
+  --font-sans: "Arcadia", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Arcadia Display", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(65.1px, 2.794rem + 5.229vw, 120px);
+  --text-display--line-height: 0.9;
+  --text-display--font-weight: 500;
+  --text-h2: clamp(28px, 1.425rem + 1.333vw, 42px);
+  --text-h2--line-height: 1.15;
+  --text-h2--letter-spacing: 0.01em;
+  --text-h2--font-weight: 480;
+  --text-h3: clamp(21px, 1.057rem + 1.048vw, 32px);
+  --text-h3--line-height: 1.15;
+  --text-h3--letter-spacing: 0.015em;
+  --text-h3--font-weight: 480;
+  --text-body: clamp(14px, 0.782rem + 0.381vw, 18px);
+  --text-body--line-height: 1.35;
+  --text-body--font-weight: 360;
+  --text-small: 16px;
+  --text-small--line-height: 1.4;
+  --text-small--font-weight: 400;
+  --text-nav: 14px;
+  --text-nav--line-height: 1;
+  --text-nav--letter-spacing: 0.005em;
+  --text-nav--font-weight: 420;
+  --text-button: 16px;
+  --text-button--line-height: 1;
+  --text-button--font-weight: 420;
+
+  --radius-sm: 4px;
+  --radius-md: 12px;
+  --radius-full: 9999px;
+  --shadow-sm: 0 10px 16px rgba(28, 28, 35, 0.02), 0 6px 10px rgba(28, 28, 35, 0.04), 0 0 3px rgba(28, 28, 35, 0.09);
+  --shadow-md: 0 0 3px rgba(0, 0, 0, 0.05), 0 8px 12px rgba(0, 0, 0, 0.05), 0 12px 20px rgba(0, 0, 0, 0.05);
+  --spacing: 4px;
+}
+
+/* Example: <a class="inline-flex items-center rounded-full bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

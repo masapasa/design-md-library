@@ -1,0 +1,74 @@
+/* Tailwind CSS v4 theme of netlify.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #f7f6f4;
+  --color-surface: #ffffff;
+  --color-text: #131619;
+  --color-muted: #56534c;
+  --color-border: #e7e5e0;
+  --color-primary: #01d4e5;
+  --color-on-primary: #131619;
+  --color-accent-1: #317149;
+  --color-accent-2: #065eff;
+  --color-primary-hover: #60deec;
+
+  --font-sans: "Systemia", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Systemia", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(49.1px, 2.351rem + 2.943vw, 80px);
+  --text-display--line-height: 1;
+  --text-display--letter-spacing: -0.04em;
+  --text-display--font-weight: 600;
+  --text-h2: clamp(40.7px, 2.096rem + 1.838vw, 60px);
+  --text-h2--line-height: 1;
+  --text-h2--letter-spacing: -0.04em;
+  --text-h2--font-weight: 600;
+  --text-h3: clamp(32px, 1.701rem + 1.229vw, 44.9px);
+  --text-h3--line-height: 1;
+  --text-h3--letter-spacing: -0.04em;
+  --text-h3--font-weight: 600;
+  --text-h4: 32px;
+  --text-h4--line-height: 1;
+  --text-h4--letter-spacing: -0.02em;
+  --text-h4--font-weight: 600;
+  --text-body: 16px;
+  --text-body--line-height: 1.5;
+  --text-body--font-weight: 400;
+  --text-small: 12px;
+  --text-small--line-height: 1.35;
+  --text-small--font-weight: 400;
+  --text-nav: 16px;
+  --text-nav--line-height: 1.5;
+  --text-nav--font-weight: 500;
+  --text-button: 15px;
+  --text-button--line-height: 1;
+  --text-button--font-weight: 500;
+
+  --radius-xs: 2.8px;
+  --radius-sm: 11.3px;
+  --radius-md: 12px;
+  --radius-lg: 30px;
+  --radius-xl: 37px;
+  --radius-full: 9999px;
+  --shadow-sm: 0 10px 20px -5px rgba(19, 22, 25, 0.06);
+  --shadow-md: 0 0 0 1px rgba(255, 255, 255, 0.3), 0 12px 40px -12px rgba(19, 22, 25, 0.12);
+  --shadow-lg: 0 12px 40px -12px rgba(19, 22, 25, 0.12);
+  --spacing: 4px;
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer theme {
+  .dark {
+    --color-background: #1b1a17;
+    --color-surface: #282622;
+    --color-text: #f0eeea;
+    --color-muted: #b8b4ad;
+    --color-border: #3d3a35;
+    --color-primary: #01d4e5;
+    --color-on-primary: #131619;
+  }
+}
+
+/* Example: <a class="inline-flex items-center rounded-full bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

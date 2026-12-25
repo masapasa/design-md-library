@@ -1,0 +1,41 @@
+/* shadcn/ui theme of wordpress.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.25rem;
+  --background: #ffffff;
+  --foreground: #101517;
+  --card: #ffffff;
+  --card-foreground: #101517;
+  --popover: #ffffff;
+  --popover-foreground: #101517;
+  --primary: #3858e9;
+  --primary-foreground: #ffffff;
+  --secondary: #101517;
+  --secondary-foreground: #ffffff;
+  --muted: #f6f7f7;
+  --muted-foreground: #3c434a;
+  --accent: #f6f7f7;
+  --accent-foreground: #101517;
+  --destructive: #dc2626;
+  --border: #c3c4c7;
+  --input: #c3c4c7;
+  --ring: #3858e9;
+  --chart-1: #3858e9;
+  --chart-2: #6a82ef;
+  --chart-3: #92a3f3;
+  --chart-4: #afbcf6;
+  --chart-5: #cdd5fa;
+  --sidebar: #f6f7f7;
+  --sidebar-foreground: #101517;
+  --sidebar-primary: #3858e9;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #ececec;
+  --sidebar-accent-foreground: #101517;
+  --sidebar-border: #c3c4c7;
+  --sidebar-ring: #3858e9;
+}
+
+@theme inline {
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Recoleta", "Fraunces", Georgia, serif;
+}

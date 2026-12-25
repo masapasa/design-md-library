@@ -1,0 +1,74 @@
+/* shadcn/ui theme of cursor.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.25rem;
+  --background: #f7f7f4;
+  --foreground: #26251e;
+  --card: #f2f1ed;
+  --card-foreground: #26251e;
+  --popover: #f2f1ed;
+  --popover-foreground: #26251e;
+  --primary: #26251e;
+  --primary-foreground: #f7f7f4;
+  --secondary: #e6e5e0;
+  --secondary-foreground: #26251e;
+  --muted: #f2f1ed;
+  --muted-foreground: #787771;
+  --accent: #f2f1ed;
+  --accent-foreground: #26251e;
+  --destructive: #dc2626;
+  --border: #e2e2de;
+  --input: #dddcd8;
+  --ring: #26251e;
+  --chart-1: #26251e;
+  --chart-2: #c08532;
+  --chart-3: #5a5a54;
+  --chart-4: #84847e;
+  --chart-5: #a3a39e;
+  --sidebar: #f2f1ed;
+  --sidebar-foreground: #26251e;
+  --sidebar-primary: #26251e;
+  --sidebar-primary-foreground: #f7f7f4;
+  --sidebar-accent: #e6e6e3;
+  --sidebar-accent-foreground: #26251e;
+  --sidebar-border: #e2e2de;
+  --sidebar-ring: #26251e;
+}
+
+.dark {
+  --background: #14120b;
+  --foreground: #edecec;
+  --card: #1b1913;
+  --card-foreground: #edecec;
+  --popover: #1b1913;
+  --popover-foreground: #edecec;
+  --primary: #edecec;
+  --primary-foreground: #14120b;
+  --secondary: #1b1913;
+  --secondary-foreground: #edecec;
+  --muted: #1b1913;
+  --muted-foreground: #999896;
+  --accent: #1b1913;
+  --accent-foreground: #edecec;
+  --destructive: #f87171;
+  --border: #2a2822;
+  --input: #2a2822;
+  --ring: #edecec;
+  --chart-1: #edecec;
+  --chart-2: #c08532;
+  --chart-3: #54b9a6;
+  --chart-4: #885cf5;
+  --chart-5: #b7b6b4;
+  --sidebar: #1b1913;
+  --sidebar-foreground: #edecec;
+  --sidebar-primary: #edecec;
+  --sidebar-primary-foreground: #14120b;
+  --sidebar-accent: #25231d;
+  --sidebar-accent-foreground: #edecec;
+  --sidebar-border: #2a2822;
+  --sidebar-ring: #edecec;
+}
+
+@theme inline {
+  --font-sans: "Cursor Gothic", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

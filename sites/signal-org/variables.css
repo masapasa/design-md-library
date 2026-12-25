@@ -1,0 +1,103 @@
+/* Design tokens of signal.org, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+:root {
+  color-scheme: light;
+
+  --color-background: #ffffff;
+  --color-surface: #f6f6f6;
+  --color-inverse: #3c3744;
+  --color-text: #1b1b1b;
+  --color-muted: #404654;
+  --color-border: #ebeaeb;
+  --color-primary: #2c6bed;
+  --color-on-primary: #ffffff;
+  --color-link: #3b45fd;
+  --color-accent-1: #9dbbf8;
+  --color-primary-hover: #1851b4;
+
+  --font-heading: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(40px, 2.036rem + 1.905vw, 60px);
+  --text-h2: clamp(28px, 1.471rem + 1.143vw, 40px);
+  --text-h3: 28px;
+  --text-body: clamp(16px, 0.907rem + 0.381vw, 20px);
+  --text-small: 16px;
+  --text-nav: 16px;
+  --text-button: 16px;
+
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --shadow-sm: 0 1.25px 2.5px rgba(51, 51, 51, 0.05), 0 2.5px 5px rgba(51, 51, 51, 0.05);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.12), 0 0 2px rgba(0, 0, 0, 0.08);
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 12px;
+  --space-lg: 16px;
+  --space-xl: 24px;
+  --space-2xl: 30px;
+  --space-3xl: 48px;
+  --transition: 294ms ease;
+}
+
+/* The page in these tokens. Take what you need. */
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font: 400 var(--text-body)/1.4 var(--font-body);
+}
+h1 {
+  font: 800 var(--text-display)/1.07 var(--font-heading);
+  text-wrap: balance;
+}
+h2 {
+  font: 800 var(--text-h2)/1.1 var(--font-heading);
+  text-wrap: balance;
+}
+h3 {
+  font: 800 var(--text-h3)/1.14 var(--font-heading);
+  text-wrap: balance;
+}
+a {
+  color: var(--color-link);
+}
+small {
+  color: var(--color-muted);
+  font: 400 var(--text-small)/1.38 var(--font-body);
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  padding: 8px 16px;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font: 600 16px "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.button:hover {
+  background: var(--color-primary-hover);
+}
+.button-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 50px;
+  padding: 9px 19px;
+  border: 2px solid #2c6bed;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: #2c6bed;
+  font: 600 20px "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.card {
+  padding: 30px;
+  border: 0;
+  border-radius: var(--radius-md);
+  background: var(--color-background);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12), 0 0 2px rgba(0, 0, 0, 0.08);
+}

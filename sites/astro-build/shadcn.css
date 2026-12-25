@@ -1,0 +1,75 @@
+/* shadcn/ui theme of astro.build, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 1rem;
+  --background: #060913;
+  --foreground: #ffffff;
+  --card: #0c0f19;
+  --card-foreground: #ffffff;
+  --popover: #0c0f19;
+  --popover-foreground: #ffffff;
+  --primary: #ffffff;
+  --primary-foreground: #7545f6;
+  --secondary: #11141b;
+  --secondary-foreground: #bfc1c9;
+  --muted: #0d0f14;
+  --muted-foreground: #bfc1c9;
+  --accent: #0d0f14;
+  --accent-foreground: #ffffff;
+  --destructive: #f87171;
+  --border: #1f232e;
+  --input: #23262d;
+  --ring: #ffffff;
+  --chart-1: #ffffff;
+  --chart-2: #4af2c8;
+  --chart-3: #ffd493;
+  --chart-4: #3178c6;
+  --chart-5: #54b9ff;
+  --sidebar: #0d0f14;
+  --sidebar-foreground: #ffffff;
+  --sidebar-primary: #ffffff;
+  --sidebar-primary-foreground: #7545f6;
+  --sidebar-accent: #1a1d26;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #1f232e;
+  --sidebar-ring: #ffffff;
+}
+
+.dark {
+  --background: #060913;
+  --foreground: #ffffff;
+  --card: #0c0f19;
+  --card-foreground: #ffffff;
+  --popover: #0c0f19;
+  --popover-foreground: #ffffff;
+  --primary: #ffffff;
+  --primary-foreground: #7545f6;
+  --secondary: #11141b;
+  --secondary-foreground: #bfc1c9;
+  --muted: #0d0f14;
+  --muted-foreground: #bfc1c9;
+  --accent: #0d0f14;
+  --accent-foreground: #ffffff;
+  --destructive: #f87171;
+  --border: #1f232e;
+  --input: #23262d;
+  --ring: #ffffff;
+  --chart-1: #ffffff;
+  --chart-2: #4af2c8;
+  --chart-3: #ffd493;
+  --chart-4: #3178c6;
+  --chart-5: #54b9ff;
+  --sidebar: #0d0f14;
+  --sidebar-foreground: #ffffff;
+  --sidebar-primary: #ffffff;
+  --sidebar-primary-foreground: #7545f6;
+  --sidebar-accent: #1a1d26;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #1f232e;
+  --sidebar-ring: #ffffff;
+}
+
+@theme inline {
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-heading: "Obviously", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

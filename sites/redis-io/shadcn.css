@@ -1,0 +1,75 @@
+/* shadcn/ui theme of redis.io, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.312rem;
+  --background: #091a23;
+  --foreground: #ffffff;
+  --card: #0d212c;
+  --card-foreground: #ffffff;
+  --popover: #0d212c;
+  --popover-foreground: #ffffff;
+  --primary: #ff4438;
+  --primary-foreground: #111111;
+  --secondary: #163341;
+  --secondary-foreground: #ffffff;
+  --muted: #0d212c;
+  --muted-foreground: #b9c2c6;
+  --accent: #0d212c;
+  --accent-foreground: #ffffff;
+  --destructive: #ff4438;
+  --border: #163341;
+  --input: #163341;
+  --ring: #ff4438;
+  --chart-1: #ff4438;
+  --chart-2: #dcff1e;
+  --chart-3: #c23a33;
+  --chart-4: #90312f;
+  --chart-5: #6b2b2b;
+  --sidebar: #0d212c;
+  --sidebar-foreground: #ffffff;
+  --sidebar-primary: #ff4438;
+  --sidebar-primary-foreground: #111111;
+  --sidebar-accent: #1d2c35;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #163341;
+  --sidebar-ring: #ff4438;
+}
+
+.dark {
+  --background: #091a23;
+  --foreground: #ffffff;
+  --card: #0d212c;
+  --card-foreground: #ffffff;
+  --popover: #0d212c;
+  --popover-foreground: #ffffff;
+  --primary: #ff4438;
+  --primary-foreground: #111111;
+  --secondary: #163341;
+  --secondary-foreground: #ffffff;
+  --muted: #0d212c;
+  --muted-foreground: #b9c2c6;
+  --accent: #0d212c;
+  --accent-foreground: #ffffff;
+  --destructive: #ff4438;
+  --border: #163341;
+  --input: #163341;
+  --ring: #ff4438;
+  --chart-1: #ff4438;
+  --chart-2: #dcff1e;
+  --chart-3: #c23a33;
+  --chart-4: #90312f;
+  --chart-5: #6b2b2b;
+  --sidebar: #0d212c;
+  --sidebar-foreground: #ffffff;
+  --sidebar-primary: #ff4438;
+  --sidebar-primary-foreground: #111111;
+  --sidebar-accent: #1d2c35;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #163341;
+  --sidebar-ring: #ff4438;
+}
+
+@theme inline {
+  --font-sans: "Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Primary", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

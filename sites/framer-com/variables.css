@@ -1,0 +1,99 @@
+/* Design tokens of framer.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+:root {
+  color-scheme: dark;
+
+  --color-background: #000000;
+  --color-text: #ffffff;
+  --color-muted: #999999;
+  --color-border: #0f0f0f;
+  --color-primary: #ffffff;
+  --color-on-primary: #000000;
+  --color-accent-1: #d67a5c;
+  --color-accent-2: #0099ff;
+  --color-accent-3: #00bb88;
+
+  --font-heading: "GT Walsheim", "Poppins", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-code: "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace;
+
+  --text-display: clamp(36px, 1.832rem + 1.714vw, 54px);
+  --text-h2: clamp(28px, 1.379rem + 1.524vw, 44px);
+  --text-body: 18px;
+  --text-small: 12px;
+  --text-nav: 54px;
+  --text-button: 14px;
+  --text-code: 13px;
+
+  --radius-xs: 5px;
+  --radius-sm: 8px;
+  --radius-md: 15px;
+  --radius-lg: 18px;
+  --radius-xl: 20px;
+  --radius-full: 9999px;
+  --shadow-sm: 0 10px 20px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 37.4068px 59.8509px rgba(0, 0, 0, 0.2);
+  --shadow-lg: 0 39.8054px 63.6886px rgba(0, 0, 0, 0.2);
+  --space-2xs: 4px;
+  --space-xs: 5px;
+  --space-sm: 7px;
+  --space-md: 10px;
+  --space-lg: 15px;
+  --space-xl: 20px;
+  --space-2xl: 25px;
+  --space-3xl: 120px;
+}
+
+/* The page in these tokens. Take what you need. */
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font: 400 var(--text-body)/1.35 var(--font-body);
+  letter-spacing: -0.011em;
+}
+h1 {
+  font: 500 var(--text-display)/1 var(--font-heading);
+  letter-spacing: -0.04em;
+  text-wrap: balance;
+}
+h2 {
+  font: 500 var(--text-h2)/1.1 var(--font-heading);
+  letter-spacing: -0.04em;
+  text-wrap: balance;
+}
+small {
+  color: var(--color-muted);
+  font: 400 var(--text-small)/1.33 var(--font-body);
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 34px;
+  padding: 10px 14px;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font: 400 14px "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.button-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 34px;
+  padding: 10px 14px;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: #1a1a1a;
+  color: #ffffff;
+  font: 400 14px "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.card {
+  padding: 30px;
+  border: 0;
+  border-radius: var(--radius-lg);
+  background: #111111;
+}

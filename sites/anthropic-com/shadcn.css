@@ -1,0 +1,40 @@
+/* shadcn/ui theme of anthropic.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.625rem;
+  --background: #faf9f5;
+  --foreground: #30302e;
+  --card: #f5f4ed;
+  --card-foreground: #30302e;
+  --popover: #f5f4ed;
+  --popover-foreground: #30302e;
+  --primary: #30302e;
+  --primary-foreground: #faf9f5;
+  --secondary: #30302e;
+  --secondary-foreground: #faf9f5;
+  --muted: #f5f4ed;
+  --muted-foreground: #5e5d59;
+  --accent: #f5f4ed;
+  --accent-foreground: #30302e;
+  --destructive: #dc2626;
+  --border: #dedcd1;
+  --input: #e8e6dc;
+  --ring: #30302e;
+  --chart-1: #30302e;
+  --chart-2: #636260;
+  --chart-3: #8b8a88;
+  --chart-4: #a9a9a5;
+  --chart-5: #c8c7c3;
+  --sidebar: #f5f4ed;
+  --sidebar-foreground: #30302e;
+  --sidebar-primary: #30302e;
+  --sidebar-primary-foreground: #faf9f5;
+  --sidebar-accent: #eae9e5;
+  --sidebar-accent-foreground: #30302e;
+  --sidebar-border: #dedcd1;
+  --sidebar-ring: #30302e;
+}
+
+@theme inline {
+  --font-sans: "Anthropic Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

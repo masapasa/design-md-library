@@ -1,0 +1,63 @@
+/* Tailwind CSS v4 theme of vercel.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #fafafa;
+  --color-surface: #ffffff;
+  --color-text: #171717;
+  --color-muted: #4d4d4d;
+  --color-border: #e6e6e6;
+  --color-primary: #171717;
+  --color-on-primary: #ffffff;
+
+  --font-sans: "Geist", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Geist", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(48px, 2.629rem + 1.524vw, 64px);
+  --text-display--line-height: 1;
+  --text-display--letter-spacing: -0.06em;
+  --text-display--font-weight: 400;
+  --text-h2: clamp(32px, 1.443rem + 2.286vw, 56px);
+  --text-h2--line-height: 1;
+  --text-h2--letter-spacing: -0.06em;
+  --text-h2--font-weight: 450;
+  --text-h3: 24px;
+  --text-h3--line-height: 1.33;
+  --text-h3--letter-spacing: -0.04em;
+  --text-h3--font-weight: 450;
+  --text-body: 14px;
+  --text-body--line-height: 1.43;
+  --text-body--font-weight: 400;
+  --text-small: 13px;
+  --text-small--line-height: 1.38;
+  --text-small--font-weight: 400;
+  --text-nav: 14px;
+  --text-nav--line-height: 1.43;
+  --text-nav--font-weight: 400;
+  --text-button: 16px;
+  --text-button--line-height: 1.5;
+  --text-button--font-weight: 500;
+
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 20px;
+  --radius-full: 9999px;
+  --shadow-md: 0 0 0 1px rgba(0, 0, 0, 0.08), 0 2px 2px rgba(0, 0, 0, 0.04), 0 0 0 1px #fafafa;
+  --spacing: 4px;
+}
+
+@layer theme {
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --color-background: #000000;
+      --color-surface: #0a0a0a;
+      --color-text: #ededed;
+      --color-muted: #a1a1a1;
+      --color-border: #2e2e2e;
+      --color-primary: #ededed;
+      --color-on-primary: #0a0a0a;
+    }
+  }
+}
+
+/* Example: <a class="inline-flex items-center rounded-full bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

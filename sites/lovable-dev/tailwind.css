@@ -1,0 +1,55 @@
+/* Tailwind CSS v4 theme of lovable.dev, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #fcfbf8;
+  --color-surface: #f7f4ed;
+  --color-inverse: #151412;
+  --color-text: #1b1b1b;
+  --color-muted: #636363;
+  --color-border: #d7d6d2;
+  --color-primary: #1f1f1e;
+  --color-on-primary: #fafafa;
+  --color-accent-1: #ff0178;
+  --color-accent-2: #ff6d1b;
+
+  --font-sans: "Camera Plain", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Camera Plain", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(36px, 1.879rem + 1.524vw, 52px);
+  --text-display--line-height: 1;
+  --text-display--letter-spacing: -0.04em;
+  --text-display--font-weight: 600;
+  --text-h2: clamp(30px, 1.736rem + 0.571vw, 36px);
+  --text-h2--line-height: 1.16;
+  --text-h2--letter-spacing: -0.03em;
+  --text-h2--font-weight: 600;
+  --text-h3: 18px;
+  --text-h3--line-height: 1.2;
+  --text-h3--font-weight: 480;
+  --text-body: 16px;
+  --text-body--line-height: 1.5;
+  --text-body--font-weight: 400;
+  --text-small: 11px;
+  --text-small--line-height: 1.73;
+  --text-small--font-weight: 400;
+  --text-nav: 14px;
+  --text-nav--line-height: 1.5;
+  --text-nav--font-weight: 400;
+  --text-button: 16px;
+  --text-button--line-height: 1.25;
+  --text-button--font-weight: 400;
+
+  --radius-sm: 10px;
+  --radius-md: 12.8px;
+  --radius-lg: 20px;
+  --radius-xl: 26px;
+  --radius-full: 9999px;
+  --shadow-sm: 0 0 0 0.5px rgba(119, 119, 111, 0.28), 0 1px 1px rgba(0, 0, 0, 0.04), inset 0 0 0 0.5px #ffffff;
+  --shadow-md: 0 1.21529px 1.82349px -0.608194px rgba(0, 0, 0, 0.03), 0 2.43059px 3.64588px -1.21529px rgba(0, 0, 0, 0.02), inset 0 0.304097px 0 rgba(0, 0, 0, 0.04), inset 0 -0.304097px 0 rgba(0, 0, 0, 0.08), inset 0 0 0 0.304097px rgba(0, 0, 0, 0.08), inset 0 0.608194px 0 #ffffff, inset 0 -0.608194px 0 rgba(255, 255, 255, 0.8);
+  --shadow-lg: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  --container-page: 1174px;
+  --spacing: 4px;
+}
+
+/* Example: <a class="inline-flex items-center rounded-full bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

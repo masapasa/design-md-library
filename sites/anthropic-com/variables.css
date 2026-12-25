@@ -1,0 +1,109 @@
+/* Design tokens of anthropic.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+:root {
+  color-scheme: light;
+
+  --color-background: #faf9f5;
+  --color-surface: #f5f4ed;
+  --color-inverse: #141413;
+  --color-text: #30302e;
+  --color-heading: #141413;
+  --color-muted: #5e5d59;
+  --color-border: #dedcd1;
+  --color-primary: #30302e;
+  --color-on-primary: #faf9f5;
+  --color-primary-hover: #dedcd1;
+
+  --font-heading: "Anthropic Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "Anthropic Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(25px, 1.2rem + 1.486vw, 40.6px);
+  --text-h2: clamp(20px, 1.218rem + 0.133vw, 21.4px);
+  --text-body: clamp(14px, 0.859rem + 0.067vw, 14.7px);
+  --text-small: 13px;
+  --text-button: 16.7px;
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 10px;
+  --radius-xl: 16px;
+  --radius-full: 9999px;
+  --space-2xs: 4px;
+  --space-xs: 5px;
+  --space-sm: 8px;
+  --space-md: 12px;
+  --space-lg: 16px;
+  --space-xl: 24px;
+  --space-2xl: 32px;
+  --space-3xl: 48px;
+  --transition: 200ms ease;
+}
+
+/* The page in these tokens. Take what you need. */
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font: 400 var(--text-body)/1.5 var(--font-body);
+}
+h1 {
+  color: var(--color-heading);
+  font: 600 var(--text-display)/1.25 var(--font-heading);
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+h2 {
+  color: var(--color-heading);
+  font: 700 var(--text-h2)/1.25 var(--font-heading);
+  text-wrap: balance;
+}
+small {
+  color: var(--color-muted);
+  font: 400 var(--text-small)/1.54 var(--font-body);
+  letter-spacing: 0.01em;
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 36px;
+  padding: 12px 24px;
+  border: 1px solid #dedcd1;
+  border-radius: var(--radius-lg);
+  background: #e8e6dc;
+  color: #30302e;
+  font: 400 16.7px "Anthropic Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.button:hover {
+  background: var(--color-primary-hover);
+}
+.button-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 36px;
+  padding: 12px 24px;
+  border: 1px solid #30302e;
+  border-radius: var(--radius-lg);
+  background: #30302e;
+  color: #faf9f5;
+  font: 400 16.7px "Anthropic Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.card {
+  padding: 32px;
+  border: 0;
+  border-radius: var(--radius-xl);
+  background: var(--color-surface);
+}
+input,
+textarea,
+select {
+  min-height: 30px;
+  padding: 0 36px;
+  border: 1px solid #e8e6dc;
+  border-radius: 8px;
+  background: #f5f4ed;
+  color: #141413;
+  font: inherit;
+}

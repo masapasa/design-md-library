@@ -1,0 +1,64 @@
+/* Tailwind CSS v4 theme of fly.io, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #ffffff;
+  --color-surface: #faf8ff;
+  --color-inverse: #191034;
+  --color-text: #22183c;
+  --color-muted: #564c73;
+  --color-border: #e7e6f4;
+  --color-primary: #f86d60;
+  --color-on-primary: #ffffff;
+  --color-link: #6d28d9;
+  --color-accent-1: #5b21b6;
+  --color-accent-2: #6ee7b7;
+
+  --font-sans: "Fricolage Grotesque", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Mackinac", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --text-display: clamp(35.4px, 1.463rem + 3.076vw, 67.7px);
+  --text-display--line-height: 1.1;
+  --text-display--letter-spacing: -0.04em;
+  --text-display--font-weight: 500;
+  --text-h2: clamp(34px, 1.707rem + 1.714vw, 52px);
+  --text-h2--line-height: 1.38;
+  --text-h2--letter-spacing: -0.025em;
+  --text-h2--font-weight: 500;
+  --text-h3: clamp(24px, 1.407rem + 0.381vw, 28px);
+  --text-h3--line-height: 1.33;
+  --text-h3--letter-spacing: -0.025em;
+  --text-h3--font-weight: 500;
+  --text-h4: 19px;
+  --text-h4--line-height: 1.5;
+  --text-h4--letter-spacing: -0.025em;
+  --text-h4--font-weight: 500;
+  --text-body: 16px;
+  --text-body--line-height: 1.5;
+  --text-body--font-weight: 325;
+  --text-small: 15px;
+  --text-small--line-height: 1.5;
+  --text-small--font-weight: 325;
+  --text-nav: 14.5px;
+  --text-nav--line-height: 1.5;
+  --text-nav--font-weight: 450;
+  --text-button: 15.5px;
+  --text-button--line-height: 1.5;
+  --text-button--font-weight: 450;
+  --text-code: 16.6px;
+  --text-code--line-height: 1.5;
+  --text-code--font-weight: 325;
+
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 24px;
+  --radius-xl: 28px;
+  --radius-full: 9999px;
+  --shadow-sm: 0 0 0 1px rgba(38, 26, 64, 0.08), 0 1px 3px rgba(0, 0, 0, 0.1), 0 1px 2px -1px rgba(0, 0, 0, 0.1);
+  --shadow-md: 0 0 0 1px rgba(27, 40, 54, 0.08), 0 10px 15px -3px rgba(39, 39, 59, 0.05), 0 4px 6px -4px rgba(39, 39, 59, 0.05);
+  --shadow-lg: 0 12px 32px -18px rgba(36, 23, 91, 0.1);
+  --spacing: 4px;
+}
+
+/* Example: <a class="inline-flex items-center rounded-full bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

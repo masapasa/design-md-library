@@ -1,0 +1,74 @@
+/* shadcn/ui theme of render.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.125rem;
+  --background: #ffffff;
+  --foreground: #0d0d0d;
+  --card: #ffffff;
+  --card-foreground: #0d0d0d;
+  --popover: #ffffff;
+  --popover-foreground: #0d0d0d;
+  --primary: #0d0d0d;
+  --primary-foreground: #ffffff;
+  --secondary: #efefff;
+  --secondary-foreground: #581ccb;
+  --muted: #efefff;
+  --muted-foreground: #4d4d4d;
+  --accent: #efefff;
+  --accent-foreground: #0d0d0d;
+  --destructive: #dc2626;
+  --border: #e6e6e6;
+  --input: #e6e6e6;
+  --ring: #0d0d0d;
+  --chart-1: #0d0d0d;
+  --chart-2: #6c35f5;
+  --chart-3: #0b7d55;
+  --chart-4: #5cffb8;
+  --chart-5: #009e7a;
+  --sidebar: #efefff;
+  --sidebar-foreground: #0d0d0d;
+  --sidebar-primary: #0d0d0d;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #ececec;
+  --sidebar-accent-foreground: #0d0d0d;
+  --sidebar-border: #e6e6e6;
+  --sidebar-ring: #0d0d0d;
+}
+
+.dark {
+  --background: #0d0d0d;
+  --foreground: #ffffff;
+  --card: #141414;
+  --card-foreground: #ffffff;
+  --popover: #141414;
+  --popover-foreground: #ffffff;
+  --primary: #ffffff;
+  --primary-foreground: #0d0d0d;
+  --secondary: #141414;
+  --secondary-foreground: #ffffff;
+  --muted: #141414;
+  --muted-foreground: #c7c7c7;
+  --accent: #141414;
+  --accent-foreground: #ffffff;
+  --destructive: #f87171;
+  --border: #252525;
+  --input: #252525;
+  --ring: #ffffff;
+  --chart-1: #ffffff;
+  --chart-2: #6c35f5;
+  --chart-3: #45c98f;
+  --chart-4: #5cffb8;
+  --chart-5: #009e7a;
+  --sidebar: #141414;
+  --sidebar-foreground: #ffffff;
+  --sidebar-primary: #ffffff;
+  --sidebar-primary-foreground: #0d0d0d;
+  --sidebar-accent: #202020;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #252525;
+  --sidebar-ring: #ffffff;
+}
+
+@theme inline {
+  --font-sans: "PP Neue Montreal", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

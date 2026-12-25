@@ -1,0 +1,75 @@
+/* shadcn/ui theme of digitalocean.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 1rem;
+  --background: #000000;
+  --foreground: #e5eceb;
+  --card: #000f0f;
+  --card-foreground: #e5eceb;
+  --popover: #000f0f;
+  --popover-foreground: #e5eceb;
+  --primary: #6fe0ed;
+  --primary-foreground: #000000;
+  --secondary: #f4f5f5;
+  --secondary-foreground: #000000;
+  --muted: #000f0f;
+  --muted-foreground: #959999;
+  --accent: #000f0f;
+  --accent-foreground: #e5eceb;
+  --destructive: #f87171;
+  --border: #181919;
+  --input: #181919;
+  --ring: #6fe0ed;
+  --chart-1: #6fe0ed;
+  --chart-2: #45cac1;
+  --chart-3: #daa549;
+  --chart-4: #53a8b2;
+  --chart-5: #3d7b82;
+  --sidebar: #000f0f;
+  --sidebar-foreground: #e5eceb;
+  --sidebar-primary: #6fe0ed;
+  --sidebar-primary-foreground: #000000;
+  --sidebar-accent: #121313;
+  --sidebar-accent-foreground: #e5eceb;
+  --sidebar-border: #181919;
+  --sidebar-ring: #6fe0ed;
+}
+
+.dark {
+  --background: #000000;
+  --foreground: #e5eceb;
+  --card: #000f0f;
+  --card-foreground: #e5eceb;
+  --popover: #000f0f;
+  --popover-foreground: #e5eceb;
+  --primary: #6fe0ed;
+  --primary-foreground: #000000;
+  --secondary: #f4f5f5;
+  --secondary-foreground: #000000;
+  --muted: #000f0f;
+  --muted-foreground: #959999;
+  --accent: #000f0f;
+  --accent-foreground: #e5eceb;
+  --destructive: #f87171;
+  --border: #181919;
+  --input: #181919;
+  --ring: #6fe0ed;
+  --chart-1: #6fe0ed;
+  --chart-2: #45cac1;
+  --chart-3: #daa549;
+  --chart-4: #53a8b2;
+  --chart-5: #3d7b82;
+  --sidebar: #000f0f;
+  --sidebar-foreground: #e5eceb;
+  --sidebar-primary: #6fe0ed;
+  --sidebar-primary-foreground: #000000;
+  --sidebar-accent: #121313;
+  --sidebar-accent-foreground: #e5eceb;
+  --sidebar-border: #181919;
+  --sidebar-ring: #6fe0ed;
+}
+
+@theme inline {
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

@@ -1,0 +1,46 @@
+/* Tailwind CSS v4 theme of telegram.org, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #ffffff;
+  --color-text: #333333;
+  --color-heading: #0088cc;
+  --color-muted: #888888;
+  --color-border: #e8e8e8;
+  --color-primary: #0088cc;
+  --color-on-primary: #111111;
+
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-heading: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  --text-display: clamp(16px, 0.838rem + 0.667vw, 23px);
+  --text-display--line-height: 1.1;
+  --text-display--font-weight: 600;
+  --text-h4: 16px;
+  --text-h4--line-height: 1.6;
+  --text-h4--font-weight: 600;
+  --text-body: 15px;
+  --text-body--line-height: 1.58;
+  --text-body--font-weight: 400;
+  --text-small: 12px;
+  --text-small--line-height: 1.5;
+  --text-small--font-weight: 400;
+
+  --spacing: 4px;
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer theme {
+  .dark {
+    --color-background: #17212b;
+    --color-text: #e9edf1;
+    --color-heading: #5eb0f3;
+    --color-muted: #828d99;
+    --color-border: #2a333c;
+    --color-primary: #5eb0f3;
+    --color-on-primary: #111111;
+  }
+}
+
+/* Example: <a class="inline-flex items-center rounded-md bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

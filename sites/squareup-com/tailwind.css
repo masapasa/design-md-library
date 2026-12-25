@@ -1,0 +1,45 @@
+/* Tailwind CSS v4 theme of squareup.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #ffffff;
+  --color-surface: #f7f6f5;
+  --color-inverse: #000000;
+  --color-text: #000000;
+  --color-muted: #707070;
+  --color-border: #cccccc;
+  --color-primary: #006aff;
+  --color-on-primary: #ffffff;
+
+  --font-sans: "Cash Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Cash Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(56px, 2.92rem + 2.381vw, 81px);
+  --text-display--line-height: 1;
+  --text-display--letter-spacing: -0.036em;
+  --text-display--font-weight: 400;
+  --text-h2: clamp(32px, 1.814rem + 0.762vw, 40px);
+  --text-h2--line-height: 1.13;
+  --text-h2--letter-spacing: -0.02em;
+  --text-h2--font-weight: 400;
+  --text-h3: 24px;
+  --text-h3--line-height: 1.2;
+  --text-h3--letter-spacing: -0.01em;
+  --text-h3--font-weight: 400;
+  --text-body: 14px;
+  --text-body--line-height: 1.5;
+  --text-body--letter-spacing: 0.02em;
+  --text-body--font-weight: 400;
+  --text-small: 12px;
+  --text-small--letter-spacing: 0.02em;
+  --text-small--font-weight: 400;
+  --text-nav: 15px;
+  --text-nav--line-height: 1.5;
+  --text-nav--font-weight: 400;
+
+  --radius-sm: 10px;
+  --radius-md: 24px;
+  --spacing: 5px;
+}
+
+/* Example: <a class="inline-flex items-center rounded-md bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

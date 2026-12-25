@@ -1,0 +1,74 @@
+/* shadcn/ui theme of tailwindcss.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.75rem;
+  --background: #ffffff;
+  --foreground: #030712;
+  --card: #030712;
+  --card-foreground: #ffffff;
+  --popover: #030712;
+  --popover-foreground: #ffffff;
+  --primary: #000000;
+  --primary-foreground: #ffffff;
+  --secondary: #f6339a;
+  --secondary-foreground: #ffffff;
+  --muted: #f2f2f3;
+  --muted-foreground: #4a5565;
+  --accent: #f2f2f3;
+  --accent-foreground: #030712;
+  --destructive: #dc2626;
+  --border: #e5e6e7;
+  --input: #e5e6e7;
+  --ring: #000000;
+  --chart-1: #000000;
+  --chart-2: #74d4ff;
+  --chart-3: #96f7e4;
+  --chart-4: #fb64b6;
+  --chart-5: #00a6f4;
+  --sidebar: #f2f2f3;
+  --sidebar-foreground: #030712;
+  --sidebar-primary: #000000;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #ebebec;
+  --sidebar-accent-foreground: #030712;
+  --sidebar-border: #e5e6e7;
+  --sidebar-ring: #000000;
+}
+
+.dark {
+  --background: #030712;
+  --foreground: #ffffff;
+  --card: #1d202a;
+  --card-foreground: #ffffff;
+  --popover: #1d202a;
+  --popover-foreground: #ffffff;
+  --primary: #364153;
+  --primary-foreground: #ffffff;
+  --secondary: #1d202a;
+  --secondary-foreground: #ffffff;
+  --muted: #1d202a;
+  --muted-foreground: #99a1af;
+  --accent: #1d202a;
+  --accent-foreground: #ffffff;
+  --destructive: #f87171;
+  --border: #1d202a;
+  --input: #1d202a;
+  --ring: #364153;
+  --chart-1: #364153;
+  --chart-2: #96f7e4;
+  --chart-3: #fb64b6;
+  --chart-4: #00bcff;
+  --chart-5: #293343;
+  --sidebar: #1d202a;
+  --sidebar-foreground: #ffffff;
+  --sidebar-primary: #364153;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #171b25;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #1d202a;
+  --sidebar-ring: #364153;
+}
+
+@theme inline {
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

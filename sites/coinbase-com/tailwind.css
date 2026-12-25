@@ -1,0 +1,50 @@
+/* Tailwind CSS v4 theme of coinbase.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #ffffff;
+  --color-surface: #eef0f3;
+  --color-inverse: #0a0b0d;
+  --color-text: #0a0b0d;
+  --color-muted: #5b616e;
+  --color-border: #dedfe2;
+  --color-primary: #0052ff;
+  --color-on-primary: #ffffff;
+  --color-link: #5b616e;
+  --color-accent-1: #f0616d;
+  --color-accent-2: #27ad75;
+  --color-accent-3: #11206b;
+
+  --font-sans: "Coinbase Text", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Coinbase Display", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(52px, 2.6rem + 2.667vw, 80px);
+  --text-display--line-height: 1;
+  --text-display--font-weight: 400;
+  --text-h2: clamp(36px, 2.064rem + 0.762vw, 44px);
+  --text-h2--line-height: 1.09;
+  --text-h2--font-weight: 400;
+  --text-h3: 20px;
+  --text-h3--line-height: 1.4;
+  --text-h3--font-weight: 600;
+  --text-body: 16px;
+  --text-body--line-height: 1.5;
+  --text-body--font-weight: 400;
+  --text-small: 13px;
+  --text-small--line-height: 1.54;
+  --text-small--font-weight: 400;
+  --text-nav: 16px;
+  --text-nav--line-height: 1.25;
+  --text-nav--font-weight: 600;
+  --text-button: 18px;
+  --text-button--line-height: 1.33;
+  --text-button--font-weight: 600;
+
+  --radius-sm: 40px;
+  --radius-md: 56px;
+  --radius-full: 9999px;
+  --container-page: 1200px;
+  --spacing: 4px;
+}
+
+/* Example: <a class="inline-flex items-center rounded-full bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

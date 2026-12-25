@@ -1,0 +1,120 @@
+/* Design tokens of mailchimp.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+:root {
+  color-scheme: light;
+
+  --color-background: #f5f5f5;
+  --color-surface: #ffffff;
+  --color-inverse: #1a1710;
+  --color-text: #231e15;
+  --color-muted: #6d6963;
+  --color-border: #ffffff;
+  --color-primary: #ffe01b;
+  --color-on-primary: #231e15;
+  --color-link: #004e56;
+  --color-accent-1: #e7b75f;
+  --color-accent-2: #ac8949;
+
+  --font-heading: "Means", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "Tally", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(36px, 1.6rem + 2.667vw, 64px);
+  --text-h2: clamp(29.3px, 1.583rem + 1.019vw, 40px);
+  --text-h3: 16px;
+  --text-body: 14px;
+  --text-small: 11px;
+  --text-nav: 13px;
+  --text-button: 15px;
+
+  --radius-xs: 4px;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 26px;
+  --radius-full: 9999px;
+  --shadow-sm: 0 4px 16px rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 15.547px 44px rgba(0, 0, 0, 0.09);
+  --shadow-lg: 0 20px 60px rgba(35, 30, 21, 0.12);
+  --space-2xs: 5px;
+  --space-xs: 8px;
+  --space-sm: 10px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 40px;
+  --space-3xl: 80px;
+  --container: 1280px;
+  --transition: 200ms ease;
+}
+
+/* The page in these tokens. Take what you need. */
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font: 400 var(--text-body)/1.44 var(--font-body);
+}
+h1 {
+  font: 400 var(--text-display)/1.2 var(--font-heading);
+  letter-spacing: -0.019em;
+  text-wrap: balance;
+}
+h2 {
+  font: 400 var(--text-h2)/1 var(--font-heading);
+  letter-spacing: -0.012em;
+  text-wrap: balance;
+}
+h3 {
+  font: 400 var(--text-h3)/1.5 var(--font-body);
+  text-wrap: balance;
+}
+a {
+  color: var(--color-link);
+}
+small {
+  color: var(--color-muted);
+  font: 400 var(--text-small)/1.45 var(--font-body);
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 12px 24px;
+  border: 1px solid #231e15;
+  border-radius: var(--radius-full);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font: 600 15px "Tally", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.button-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 12px 24px;
+  border: 1px solid #231e15;
+  border-radius: var(--radius-full);
+  background: #231e15;
+  color: #ffffff;
+  font: 700 13px "Tally", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.card {
+  padding: 16px;
+  border: 0;
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  box-shadow: 0 15.547px 44px rgba(0, 0, 0, 0.09);
+}
+input,
+textarea,
+select {
+  min-height: 47px;
+  padding: 0 16px;
+  border: 1px solid #bdbcb9;
+  border-radius: 10px;
+  background: #ffffff;
+  color: #000000;
+  font: inherit;
+}

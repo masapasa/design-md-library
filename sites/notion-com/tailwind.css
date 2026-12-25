@@ -1,0 +1,57 @@
+/* Tailwind CSS v4 theme of notion.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #ffffff;
+  --color-surface: #f9f8f7;
+  --color-text: #2c2c2b;
+  --color-heading: #0d0d0d;
+  --color-muted: #5f5e59;
+  --color-border: #f0efed;
+  --color-primary: #000000;
+  --color-on-primary: #ffffff;
+  --color-accent-1: #387dc9;
+  --color-accent-2: #553b69;
+  --color-accent-3: #9a6bb4;
+  --color-accent-4: #2c8b9e;
+
+  --font-sans: "Die Grotesk", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Die Grotesk", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(40px, 1.571rem + 3.81vw, 80px);
+  --text-display--line-height: 1;
+  --text-display--font-weight: 500;
+  --text-h2: clamp(26px, 0.975rem + 2.667vw, 54px);
+  --text-h2--line-height: 1.04;
+  --text-h2--font-weight: 500;
+  --text-h3: clamp(20px, 0.971rem + 1.143vw, 32px);
+  --text-h3--line-height: 1.25;
+  --text-h3--font-weight: 700;
+  --text-h4: 16px;
+  --text-h4--line-height: 1.5;
+  --text-h4--font-weight: 500;
+  --text-body: 16px;
+  --text-body--line-height: 1.5;
+  --text-body--font-weight: 400;
+  --text-small: 14px;
+  --text-small--line-height: 1.43;
+  --text-small--font-weight: 450;
+  --text-nav: 14px;
+  --text-nav--line-height: 1.43;
+  --text-nav--font-weight: 420;
+  --text-button: 16px;
+  --text-button--line-height: 1.5;
+  --text-button--font-weight: 500;
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 9999px;
+  --shadow-sm: 0 0 0 0.5px rgba(0, 0, 0, 0.08), 0 2px 6px -2px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 0.7px 1.462px rgba(0, 0, 0, 0.02), 0 3px 9px rgba(0, 0, 0, 0.03);
+  --shadow-lg: 0 0.8px 2.925px rgba(0, 0, 0, 0.02), 0 2.025px 7.847px rgba(0, 0, 0, 0.03), 0 4px 18px rgba(0, 0, 0, 0.04);
+  --spacing: 4px;
+}
+
+/* Example: <a class="inline-flex items-center rounded-full bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

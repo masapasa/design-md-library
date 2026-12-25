@@ -1,0 +1,59 @@
+/* Tailwind CSS v4 theme of todoist.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #fefdfc;
+  --color-surface: #f9f7f6;
+  --color-text: #25221e;
+  --color-muted: #6f6d6a;
+  --color-border: #d7d5d4;
+  --color-primary: #e34432;
+  --color-on-primary: #ffffff;
+  --color-link: #0f66ae;
+  --color-accent-1: #297abc;
+
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Graphik", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(37px, 1.895rem + 1.714vw, 55px);
+  --text-display--line-height: 1.15;
+  --text-display--letter-spacing: -0.01em;
+  --text-display--font-weight: 600;
+  --text-h2: clamp(28px, 1.518rem + 0.952vw, 38px);
+  --text-h2--line-height: 1.28;
+  --text-h2--letter-spacing: -0.005em;
+  --text-h2--font-weight: 600;
+  --text-h3: clamp(19px, 1.118rem + 0.286vw, 22px);
+  --text-h3--line-height: 1.28;
+  --text-h3--font-weight: 600;
+  --text-h4: clamp(16.5px, 0.985rem + 0.19vw, 18.5px);
+  --text-h4--line-height: 1.4;
+  --text-h4--letter-spacing: 0.01em;
+  --text-h4--font-weight: 600;
+  --text-body: clamp(17px, 1.039rem + 0.095vw, 18px);
+  --text-body--line-height: 1.75;
+  --text-body--letter-spacing: 0.005em;
+  --text-body--font-weight: 500;
+  --text-small: 16px;
+  --text-small--line-height: 1.6;
+  --text-small--letter-spacing: 0.01em;
+  --text-small--font-weight: 500;
+  --text-nav: 15.5px;
+  --text-nav--line-height: 1.35;
+  --text-nav--letter-spacing: 0.01em;
+  --text-nav--font-weight: 500;
+  --text-button: 18.5px;
+  --text-button--line-height: 1.4;
+  --text-button--letter-spacing: 0.01em;
+  --text-button--font-weight: 600;
+
+  --radius-sm: 8px;
+  --radius-md: 9px;
+  --radius-lg: 10px;
+  --radius-xl: 15px;
+  --shadow-sm: 0 1px 0 rgba(37, 34, 30, 0.04);
+  --shadow-md: 0 1px 1px rgba(37, 34, 30, 0.04), 0 1px 4px -1px rgba(37, 34, 30, 0.07);
+  --spacing: 4px;
+}
+
+/* Example: <a class="inline-flex items-center rounded-xl bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

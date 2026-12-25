@@ -1,0 +1,42 @@
+/* Tailwind CSS v4 theme of duolingo.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #ffffff;
+  --color-inverse: #100f3e;
+  --color-text: #777777;
+  --color-heading: #58cc02;
+  --color-muted: #afafaf;
+  --color-border: #e5e5e5;
+  --color-primary: #58cc02;
+  --color-on-primary: #ffffff;
+  --color-accent-1: #a5ed6e;
+  --color-accent-2: #100f3e;
+  --color-accent-3: #1cb0f6;
+  --color-accent-4: #d7ffb8;
+  --color-accent-5: #042c60;
+
+  --font-sans: "Duolingo Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Duolingo Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: 32px;
+  --text-display--font-weight: 700;
+  --text-body: 17px;
+  --text-body--line-height: 1.41;
+  --text-body--font-weight: 400;
+  --text-small: 15px;
+  --text-small--line-height: 1.47;
+  --text-small--font-weight: 700;
+  --text-nav: 15px;
+  --text-nav--line-height: 1.15;
+  --text-nav--letter-spacing: 0.053em;
+  --text-nav--font-weight: 700;
+  --text-button: 15px;
+  --text-button--letter-spacing: 0.053em;
+  --text-button--font-weight: 700;
+
+  --radius-md: 12px;
+  --spacing: 4px;
+}
+
+/* Example: <a class="inline-flex items-center rounded-md bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

@@ -1,0 +1,41 @@
+/* shadcn/ui theme of miro.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.5rem;
+  --background: #fbfaf7;
+  --foreground: #1c1c1e;
+  --card: #ffffff;
+  --card-foreground: #1c1c1e;
+  --popover: #ffffff;
+  --popover-foreground: #1c1c1e;
+  --primary: #1c1c1e;
+  --primary-foreground: #ffffff;
+  --secondary: #f9dd64;
+  --secondary-foreground: #1c1c1e;
+  --muted: #ffffff;
+  --muted-foreground: #666666;
+  --accent: #ffffff;
+  --accent-foreground: #1c1c1e;
+  --destructive: #db4f4f;
+  --border: #c7cad5;
+  --input: #e9eaef;
+  --ring: #1c1c1e;
+  --chart-1: #1c1c1e;
+  --chart-2: #db4f4f;
+  --chart-3: #d7b029;
+  --chart-4: #545454;
+  --chart-5: #808080;
+  --sidebar: #ffffff;
+  --sidebar-foreground: #1c1c1e;
+  --sidebar-primary: #1c1c1e;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #e9e8e6;
+  --sidebar-accent-foreground: #1c1c1e;
+  --sidebar-border: #c7cad5;
+  --sidebar-ring: #1c1c1e;
+}
+
+@theme inline {
+  --font-sans: "Roobert", "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Apris", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

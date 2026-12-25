@@ -1,0 +1,77 @@
+/* Design tokens of medium.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+:root {
+  color-scheme: light dark;
+
+  --color-background: #f7f4ed;
+  --color-text: #242424;
+  --color-heading: #000000;
+  --color-muted: #6b6b6b;
+  --color-primary: #191919;
+  --color-on-primary: #ffffff;
+  --color-primary-hover: #080808;
+
+  --font-heading: "GT Super", "DM Serif Display", Georgia, serif;
+  --font-body: "Söhne", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(80px, 4.071rem + 3.81vw, 120px);
+  --text-h2: clamp(80px, 4.071rem + 3.81vw, 120px);
+  --text-h3: clamp(20px, 1.204rem + 0.19vw, 22px);
+  --text-body: 13px;
+  --text-button: 20px;
+
+  --radius-full: 9999px;
+  --space-xs: 8px;
+  --container: 1192px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-background: #121212;
+    --color-text: #e5e5e5;
+    --color-heading: #ffffff;
+    --color-muted: #b3b3b3;
+    --color-primary: #ffffff;
+    --color-on-primary: #121212;
+  }
+}
+
+/* The page in these tokens. Take what you need. */
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font: 400 var(--text-body)/1.54 var(--font-body);
+}
+h1 {
+  color: var(--color-heading);
+  font: 400 var(--text-display)/0.83 var(--font-heading);
+  letter-spacing: -0.055em;
+  text-wrap: balance;
+}
+h2 {
+  color: var(--color-heading);
+  font: 400 var(--text-h2)/0.83 var(--font-heading);
+  letter-spacing: -0.055em;
+  text-wrap: balance;
+}
+h3 {
+  color: var(--color-heading);
+  font: 400 var(--text-h3)/1.27 var(--font-body);
+  text-wrap: balance;
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 8px 20px;
+  border: 1px solid #191919;
+  border-radius: var(--radius-full);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font: 400 20px "Söhne", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.button:hover {
+  background: var(--color-primary-hover);
+}

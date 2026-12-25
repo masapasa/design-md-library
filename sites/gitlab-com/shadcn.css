@@ -1,0 +1,40 @@
+/* shadcn/ui theme of about.gitlab.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0rem;
+  --background: #fcfbfc;
+  --foreground: #18171d;
+  --card: #fcfbfc;
+  --card-foreground: #18171d;
+  --popover: #fcfbfc;
+  --popover-foreground: #18171d;
+  --primary: #18171d;
+  --primary-foreground: #fcfbfc;
+  --secondary: #fcfbfc;
+  --secondary-foreground: #18171d;
+  --muted: #e8e7eb;
+  --muted-foreground: #74717a;
+  --accent: #e8e7eb;
+  --accent-foreground: #18171d;
+  --destructive: #dc2626;
+  --border: #d1d0d3;
+  --input: #d1d0d3;
+  --ring: #18171d;
+  --chart-1: #18171d;
+  --chart-2: #fc6d26;
+  --chart-3: #515055;
+  --chart-4: #7f7e81;
+  --chart-5: #a1a0a3;
+  --sidebar: #e8e7eb;
+  --sidebar-foreground: #18171d;
+  --sidebar-primary: #18171d;
+  --sidebar-primary-foreground: #fcfbfc;
+  --sidebar-accent: #eae9ea;
+  --sidebar-accent-foreground: #18171d;
+  --sidebar-border: #d1d0d3;
+  --sidebar-ring: #18171d;
+}
+
+@theme inline {
+  --font-sans: "GitLab Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

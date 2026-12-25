@@ -1,0 +1,77 @@
+/* Design tokens of svelte.dev, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+:root {
+  color-scheme: light dark;
+
+  --color-background: #ffffff;
+  --color-text: #262626;
+  --color-heading: #141414;
+  --color-muted: #666666;
+  --color-primary: #d43008;
+  --color-on-primary: #ffffff;
+
+  --font-heading: "DM Serif Display", Georgia, serif;
+  --font-body: "Georgia", "Gelasio", Georgia, serif;
+  --font-code: "Fira Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(36px, 1.832rem + 1.714vw, 54px);
+  --text-h2: clamp(30px, 1.318rem + 2.286vw, 54px);
+  --text-body: 18px;
+  --text-small: 16px;
+  --text-nav: 16px;
+  --text-code: 12px;
+
+  --radius-md: 4px;
+  --radius-full: 9999px;
+  --space-xs: 5px;
+  --space-sm: 7px;
+  --space-md: 10px;
+  --space-lg: 14px;
+  --space-xl: 40px;
+  --space-2xl: 100px;
+  --transition: 200ms ease;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-background: #1c1e22;
+    --color-surface: #23272f;
+    --color-text: #cacbce;
+    --color-heading: #e5e5e6;
+    --color-muted: #a1a4aa;
+    --color-primary: #f96743;
+    --color-on-primary: #111111;
+  }
+}
+
+/* The page in these tokens. Take what you need. */
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font: 400 var(--text-body)/1.5 var(--font-body);
+}
+h1 {
+  color: var(--color-heading);
+  font: 500 var(--text-display)/1.2 var(--font-heading);
+  text-wrap: balance;
+}
+h2 {
+  color: var(--color-heading);
+  font: 500 var(--text-h2)/1.2 var(--font-heading);
+  text-wrap: balance;
+}
+small {
+  color: var(--color-muted);
+  font: 400 var(--text-small)/1.5 var(--font-body);
+}
+input,
+textarea,
+select {
+  min-height: 34px;
+  padding: 0 28px;
+  border: 0;
+  border-radius: 9999px;
+  background: #f2f2f2;
+  color: #000000;
+  font: inherit;
+}

@@ -1,0 +1,40 @@
+/* shadcn/ui theme of adyen.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.375rem;
+  --background: #ffffff;
+  --foreground: #001222;
+  --card: #ffffff;
+  --card-foreground: #001222;
+  --popover: #ffffff;
+  --popover-foreground: #001222;
+  --primary: #00d16a;
+  --primary-foreground: #001222;
+  --secondary: #f5f6f7;
+  --secondary-foreground: #001222;
+  --muted: #f5f6f7;
+  --muted-foreground: #636f7a;
+  --accent: #f5f6f7;
+  --accent-foreground: #001222;
+  --destructive: #dc2626;
+  --border: #ecedef;
+  --input: #ecedef;
+  --ring: #00d16a;
+  --chart-1: #00d16a;
+  --chart-2: #40dd8f;
+  --chart-3: #73e6ad;
+  --chart-4: #99edc3;
+  --chart-5: #bff4da;
+  --sidebar: #f5f6f7;
+  --sidebar-foreground: #001222;
+  --sidebar-primary: #00d16a;
+  --sidebar-primary-foreground: #001222;
+  --sidebar-accent: #ebeced;
+  --sidebar-accent-foreground: #001222;
+  --sidebar-border: #ecedef;
+  --sidebar-ring: #00d16a;
+}
+
+@theme inline {
+  --font-sans: "Adyen", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

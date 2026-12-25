@@ -1,0 +1,64 @@
+/* Tailwind CSS v4 theme of calendly.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #fcfbf8;
+  --color-surface: #e4e6e9;
+  --color-text: #071a31;
+  --color-muted: #5f6d77;
+  --color-border: #d8dce0;
+  --color-primary: #071a31;
+  --color-on-primary: #fcfbf8;
+  --color-accent-1: #6bb1ff;
+
+  --font-sans: "Geist", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Calendly Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(40px, 1.757rem + 3.048vw, 72px);
+  --text-display--line-height: 1.1;
+  --text-display--letter-spacing: -0.028em;
+  --text-display--font-weight: 500;
+  --text-h2: clamp(28px, 1.007rem + 3.048vw, 60px);
+  --text-h2--line-height: 1.1;
+  --text-h2--letter-spacing: -0.033em;
+  --text-h2--font-weight: 500;
+  --text-h3: clamp(18px, 1.079rem + 0.19vw, 20px);
+  --text-h3--line-height: 1.4;
+  --text-h3--font-weight: 500;
+  --text-body: clamp(14px, 0.829rem + 0.19vw, 16px);
+  --text-body--line-height: 1.4;
+  --text-body--font-weight: 400;
+  --text-small: 14px;
+  --text-small--line-height: 1.4;
+  --text-small--font-weight: 400;
+  --text-nav: 14px;
+  --text-nav--line-height: 1.4;
+  --text-nav--font-weight: 500;
+  --text-button: 14px;
+  --text-button--line-height: 1.4;
+  --text-button--font-weight: 400;
+
+  --radius-xs: 8px;
+  --radius-sm: 16px;
+  --radius-md: 20px;
+  --radius-lg: 24px;
+  --radius-xl: 48px;
+  --radius-full: 9999px;
+  --shadow-sm: 0 20px 48px -12px rgba(11, 53, 88, 0.16);
+  --shadow-md: 0 4px 5px rgba(95, 109, 119, 0.04), 0 10px 15px rgba(95, 109, 119, 0.04), 0 40px 50px rgba(95, 109, 119, 0.1);
+  --spacing: 4px;
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer theme {
+  .dark {
+    --color-background: #071a31;
+    --color-surface: #13253b;
+    --color-inverse: #e4e6e9;
+    --color-text: #fcfbf8;
+    --color-muted: #5f6d77;
+  }
+}
+
+/* Example: <a class="inline-flex items-center rounded-sm bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

@@ -1,0 +1,74 @@
+/* Tailwind CSS v4 theme of react.dev, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #ffffff;
+  --color-text: #404756;
+  --color-heading: #23272f;
+  --color-muted: #5e687e;
+  --color-border: #ebebeb;
+  --color-primary: #087ea4;
+  --color-on-primary: #ffffff;
+  --color-accent-1: #6f42c1;
+  --color-accent-2: #58c4dc;
+  --color-accent-3: #005cc5;
+  --color-accent-4: #d73a49;
+  --color-accent-5: #032f62;
+
+  --font-sans: "Optimistic Text", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Optimistic Display", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "Source Code Pro", ui-monospace, Menlo, Consolas, monospace;
+
+  --text-display: clamp(40px, 2.221rem + 1.143vw, 52px);
+  --text-display--line-height: 1.38;
+  --text-display--font-weight: 600;
+  --text-h2: clamp(40px, 2.221rem + 1.143vw, 52px);
+  --text-h2--line-height: 1.15;
+  --text-h2--font-weight: 600;
+  --text-h3: clamp(20px, 1.064rem + 0.762vw, 28px);
+  --text-h3--line-height: 1.38;
+  --text-h3--font-weight: 600;
+  --text-body: clamp(17px, 0.993rem + 0.286vw, 20px);
+  --text-body--line-height: 1.5;
+  --text-body--font-weight: 400;
+  --text-small: 15px;
+  --text-small--line-height: 1.25;
+  --text-small--font-weight: 700;
+  --text-nav: 15px;
+  --text-nav--line-height: 2;
+  --text-nav--font-weight: 500;
+  --text-button: 17px;
+  --text-button--line-height: 1.38;
+  --text-button--font-weight: 700;
+  --text-code: 13.6px;
+  --text-code--line-height: 1.76;
+  --text-code--font-weight: 400;
+
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+  --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 16px 32px -16px rgba(0, 0, 0, 0.1), 0 0 0 1px rgba(0, 0, 0, 0.1);
+  --container-page: 1280px;
+  --spacing: 4px;
+}
+
+@layer theme {
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --color-background: #23272f;
+      --color-surface: #16181d;
+      --color-inverse: #ffffff;
+      --color-text: #ebecf0;
+      --color-heading: #f6f7f9;
+      --color-muted: #77b7d7;
+      --color-border: #20242b;
+      --color-primary: #58c4dc;
+      --color-on-primary: #23272f;
+    }
+  }
+}
+
+/* Example: <a class="inline-flex items-center rounded-full bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

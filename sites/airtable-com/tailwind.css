@@ -1,0 +1,54 @@
+/* Tailwind CSS v4 theme of airtable.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #ffffff;
+  --color-surface: #faf5e8;
+  --color-inverse: #912e1f;
+  --color-text: #181d26;
+  --color-heading: #333840;
+  --color-muted: #41454d;
+  --color-border: #e0e2e6;
+  --color-primary: #181d26;
+  --color-on-primary: #ffffff;
+  --color-accent-1: #912e1f;
+  --color-accent-2: #254fad;
+  --color-accent-3: #fa91e0;
+  --color-accent-4: #fcb42a;
+
+  --font-sans: "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(32px, 1.814rem + 0.762vw, 40px);
+  --text-display--line-height: 1.2;
+  --text-display--font-weight: 400;
+  --text-h2: clamp(18px, 0.986rem + 0.571vw, 24px);
+  --text-h2--line-height: 1.63;
+  --text-h2--font-weight: 400;
+  --text-h3: 20px;
+  --text-h3--line-height: 1.5;
+  --text-h3--font-weight: 500;
+  --text-body: 14px;
+  --text-body--line-height: 1.63;
+  --text-body--letter-spacing: 0.007em;
+  --text-body--font-weight: 400;
+  --text-nav: 14px;
+  --text-nav--line-height: 1.25;
+  --text-nav--font-weight: 400;
+  --text-button: 16px;
+  --text-button--line-height: 1.35;
+  --text-button--letter-spacing: 0.01em;
+  --text-button--font-weight: 500;
+
+  --radius-sm: 12px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --radius-full: 9999px;
+  --shadow-sm: 0 0 1px rgba(0, 0, 0, 0.32), 0 0 2px rgba(0, 0, 0, 0.08), 0 1px 3px rgba(45, 127, 249, 0.28), inset 0 0 0 0.5px rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 0 1px rgba(0, 0, 0, 0.32), 0 0 2px rgba(0, 0, 0, 0.08), 0 1px 3px rgba(0, 0, 0, 0.08), inset 0 0 0 1px rgba(1, 20, 53, 0.12);
+  --shadow-lg: 0 0 20px rgba(15, 48, 106, 0.05);
+  --spacing: 4px;
+}
+
+/* Example: <a class="inline-flex items-center rounded-sm bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

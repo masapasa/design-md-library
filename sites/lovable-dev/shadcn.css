@@ -1,0 +1,40 @@
+/* shadcn/ui theme of lovable.dev, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 1.625rem;
+  --background: #fcfbf8;
+  --foreground: #1b1b1b;
+  --card: #f7f6f1;
+  --card-foreground: #1b1b1b;
+  --popover: #f7f6f1;
+  --popover-foreground: #1b1b1b;
+  --primary: #1f1f1e;
+  --primary-foreground: #fafafa;
+  --secondary: #ffffff;
+  --secondary-foreground: #1b1b1b;
+  --muted: #f7f4ed;
+  --muted-foreground: #636363;
+  --accent: #f7f4ed;
+  --accent-foreground: #1b1b1b;
+  --destructive: #dc2626;
+  --border: #d7d6d2;
+  --input: #d7d6d2;
+  --ring: #1f1f1e;
+  --chart-1: #1f1f1e;
+  --chart-2: #ff0178;
+  --chart-3: #ff6d1b;
+  --chart-4: #565655;
+  --chart-5: #828280;
+  --sidebar: #f7f4ed;
+  --sidebar-foreground: #1b1b1b;
+  --sidebar-primary: #1f1f1e;
+  --sidebar-primary-foreground: #fafafa;
+  --sidebar-accent: #eae9e6;
+  --sidebar-accent-foreground: #1b1b1b;
+  --sidebar-border: #d7d6d2;
+  --sidebar-ring: #1f1f1e;
+}
+
+@theme inline {
+  --font-sans: "Camera Plain", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

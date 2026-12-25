@@ -1,0 +1,68 @@
+/* Design tokens of airbnb.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+:root {
+  color-scheme: light;
+
+  --color-background: #ffffff;
+  --color-surface: #f8f8f8;
+  --color-inverse: #282828;
+  --color-text: #222222;
+  --color-muted: #6c6c6c;
+  --color-border: #dddddd;
+  --color-primary: #da1249;
+  --color-on-primary: #ffffff;
+
+  --font-heading: "Airbnb Cereal", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "Airbnb Cereal", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(18px, 1.079rem + 0.19vw, 20px);
+  --text-h2: clamp(18px, 1.079rem + 0.19vw, 20px);
+  --text-h3: clamp(14px, 0.782rem + 0.381vw, 18px);
+  --text-body: 13px;
+  --text-small: 12px;
+  --text-nav: 14px;
+
+  --radius-sm: 20px;
+  --radius-md: 32px;
+  --radius-full: 9999px;
+  --shadow-sm: 0 0 0 1px rgba(0, 0, 0, 0.02), 0 2px 6px rgba(0, 0, 0, 0.04), 0 4px 8px rgba(0, 0, 0, 0.1);
+  --shadow-md: 0 -6px 15px rgba(0, 0, 0, 0.5), 0 4px 4px rgba(0, 0, 0, 0.08), 0 12px 15px rgba(0, 0, 0, 0.18);
+  --shadow-lg: 0 0 0 1px rgba(0, 0, 0, 0.02), 0 8px 24px rgba(0, 0, 0, 0.1);
+  --space-xs: 4px;
+  --space-sm: 6px;
+  --space-md: 8px;
+  --space-lg: 10px;
+  --transition: 250ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+/* The page in these tokens. Take what you need. */
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font: 500 var(--text-body)/1.23 var(--font-body);
+}
+h1 {
+  font: 600 var(--text-display)/1.2 var(--font-heading);
+  letter-spacing: -0.009em;
+  text-wrap: balance;
+}
+h2 {
+  font: 600 var(--text-h2)/1.2 var(--font-heading);
+  letter-spacing: -0.009em;
+  text-wrap: balance;
+}
+h3 {
+  font: 600 var(--text-h3)/1.33 var(--font-heading);
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+small {
+  color: var(--color-muted);
+  font: 400 var(--text-small)/1.33 var(--font-body);
+}
+.card {
+  padding: 12px;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: #dddddd;
+}

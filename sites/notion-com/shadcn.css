@@ -1,0 +1,40 @@
+/* shadcn/ui theme of notion.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.75rem;
+  --background: #ffffff;
+  --foreground: #2c2c2b;
+  --card: #f6f5f4;
+  --card-foreground: #2c2c2b;
+  --popover: #f6f5f4;
+  --popover-foreground: #2c2c2b;
+  --primary: #000000;
+  --primary-foreground: #ffffff;
+  --secondary: #f6f5f4;
+  --secondary-foreground: #000000;
+  --muted: #f9f8f7;
+  --muted-foreground: #5f5e59;
+  --accent: #f9f8f7;
+  --accent-foreground: #2c2c2b;
+  --destructive: #dc2626;
+  --border: #f0efed;
+  --input: #f0efed;
+  --ring: #000000;
+  --chart-1: #000000;
+  --chart-2: #387dc9;
+  --chart-3: #553b69;
+  --chart-4: #9a6bb4;
+  --chart-5: #2c8b9e;
+  --sidebar: #f9f8f7;
+  --sidebar-foreground: #2c2c2b;
+  --sidebar-primary: #000000;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #eeeeee;
+  --sidebar-accent-foreground: #2c2c2b;
+  --sidebar-border: #f0efed;
+  --sidebar-ring: #000000;
+}
+
+@theme inline {
+  --font-sans: "Die Grotesk", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

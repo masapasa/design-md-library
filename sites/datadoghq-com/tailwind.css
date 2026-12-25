@@ -1,0 +1,55 @@
+/* Tailwind CSS v4 theme of datadoghq.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #ffffff;
+  --color-surface: #f6f5f4;
+  --color-inverse: #110617;
+  --color-text: #000000;
+  --color-muted: #616161;
+  --color-border: #e0e0e0;
+  --color-primary: #000000;
+  --color-on-primary: #ffffff;
+  --color-accent-1: #0e0029;
+  --color-accent-2: #00204f;
+  --color-accent-3: #b37bff;
+  --color-accent-4: #c3b5ff;
+  --color-accent-5: #5cb6ff;
+
+  --font-sans: "National", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "National", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(54px, 2.771rem + 2.476vw, 80px);
+  --text-display--line-height: 0.9;
+  --text-display--letter-spacing: -0.02em;
+  --text-display--font-weight: 700;
+  --text-h2: clamp(36px, 1.693rem + 2.286vw, 60px);
+  --text-h2--line-height: 0.93;
+  --text-h2--letter-spacing: -0.02em;
+  --text-h2--font-weight: 700;
+  --text-h3: clamp(24px, 1.407rem + 0.381vw, 28px);
+  --text-h3--line-height: 1;
+  --text-h3--letter-spacing: -0.01em;
+  --text-h3--font-weight: 700;
+  --text-body: clamp(16px, 0.907rem + 0.381vw, 20px);
+  --text-body--line-height: 1.4;
+  --text-body--font-weight: 400;
+  --text-small: 14px;
+  --text-small--line-height: 1.29;
+  --text-small--font-weight: 400;
+  --text-nav: 18px;
+  --text-nav--line-height: 1.5;
+  --text-nav--font-weight: 600;
+  --text-button: 16px;
+  --text-button--line-height: 1.5;
+  --text-button--letter-spacing: 0.02em;
+  --text-button--font-weight: 700;
+
+  --radius-none: 0px;
+  --radius-md: 4px;
+  --radius-full: 9999px;
+  --shadow-md: 0 0 8px 8px rgba(0, 0, 0, 0.07);
+  --spacing: 4px;
+}
+
+/* Example: <a class="inline-flex items-center rounded-full bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

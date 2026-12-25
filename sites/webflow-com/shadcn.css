@@ -1,0 +1,74 @@
+/* shadcn/ui theme of webflow.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.25rem;
+  --background: #ffffff;
+  --foreground: #080808;
+  --card: #ffffff;
+  --card-foreground: #080808;
+  --popover: #ffffff;
+  --popover-foreground: #080808;
+  --primary: #146ef5;
+  --primary-foreground: #ffffff;
+  --secondary: #f0f0f0;
+  --secondary-foreground: #080808;
+  --muted: #f0f0f0;
+  --muted-foreground: #5a5a5a;
+  --accent: #f0f0f0;
+  --accent-foreground: #080808;
+  --destructive: #dc2626;
+  --border: #d8d8d8;
+  --input: #d8d8d8;
+  --ring: #146ef5;
+  --chart-1: #146ef5;
+  --chart-2: #4f92f8;
+  --chart-3: #7eaffa;
+  --chart-4: #a1c5fb;
+  --chart-5: #c4dbfd;
+  --sidebar: #f0f0f0;
+  --sidebar-foreground: #080808;
+  --sidebar-primary: #146ef5;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #ebebeb;
+  --sidebar-accent-foreground: #080808;
+  --sidebar-border: #d8d8d8;
+  --sidebar-ring: #146ef5;
+}
+
+.dark {
+  --background: #080808;
+  --foreground: #ffffff;
+  --card: #171717;
+  --card-foreground: #ffffff;
+  --popover: #171717;
+  --popover-foreground: #ffffff;
+  --primary: #146ef5;
+  --primary-foreground: #ffffff;
+  --secondary: #171717;
+  --secondary-foreground: #ffffff;
+  --muted: #171717;
+  --muted-foreground: #ababab;
+  --accent: #171717;
+  --accent-foreground: #ffffff;
+  --destructive: #f87171;
+  --border: #363636;
+  --input: #363636;
+  --ring: #146ef5;
+  --chart-1: #146ef5;
+  --chart-2: #3b89ff;
+  --chart-3: #1155ba;
+  --chart-4: #0f408a;
+  --chart-5: #0d3167;
+  --sidebar: #171717;
+  --sidebar-foreground: #ffffff;
+  --sidebar-primary: #146ef5;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #1c1c1c;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #363636;
+  --sidebar-ring: #146ef5;
+}
+
+@theme inline {
+  --font-sans: "WF Visual Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

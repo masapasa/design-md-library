@@ -1,0 +1,59 @@
+/* Tailwind CSS v4 theme of framer.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #000000;
+  --color-text: #ffffff;
+  --color-muted: #999999;
+  --color-border: #0f0f0f;
+  --color-primary: #ffffff;
+  --color-on-primary: #000000;
+  --color-accent-1: #d67a5c;
+  --color-accent-2: #0099ff;
+  --color-accent-3: #00bb88;
+
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "GT Walsheim", "Poppins", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace;
+
+  --text-display: clamp(36px, 1.832rem + 1.714vw, 54px);
+  --text-display--line-height: 1;
+  --text-display--letter-spacing: -0.04em;
+  --text-display--font-weight: 500;
+  --text-h2: clamp(28px, 1.379rem + 1.524vw, 44px);
+  --text-h2--line-height: 1.1;
+  --text-h2--letter-spacing: -0.04em;
+  --text-h2--font-weight: 500;
+  --text-body: 18px;
+  --text-body--line-height: 1.35;
+  --text-body--letter-spacing: -0.011em;
+  --text-body--font-weight: 400;
+  --text-small: 12px;
+  --text-small--line-height: 1.33;
+  --text-small--font-weight: 400;
+  --text-nav: 54px;
+  --text-nav--line-height: 1;
+  --text-nav--letter-spacing: -0.04em;
+  --text-nav--font-weight: 500;
+  --text-button: 14px;
+  --text-button--line-height: 1;
+  --text-button--letter-spacing: -0.02em;
+  --text-button--font-weight: 400;
+  --text-code: 13px;
+  --text-code--line-height: 1.3;
+  --text-code--letter-spacing: -0.001em;
+  --text-code--font-weight: 400;
+
+  --radius-xs: 5px;
+  --radius-sm: 8px;
+  --radius-md: 15px;
+  --radius-lg: 18px;
+  --radius-xl: 20px;
+  --radius-full: 9999px;
+  --shadow-sm: 0 10px 20px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 37.4068px 59.8509px rgba(0, 0, 0, 0.2);
+  --shadow-lg: 0 39.8054px 63.6886px rgba(0, 0, 0, 0.2);
+  --spacing: 5px;
+}
+
+/* Example: <a class="inline-flex items-center rounded-sm bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

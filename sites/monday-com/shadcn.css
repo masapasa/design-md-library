@@ -1,0 +1,40 @@
+/* shadcn/ui theme of monday.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 1.5rem;
+  --background: #ffffff;
+  --foreground: #000000;
+  --card: #ffffff;
+  --card-foreground: #000000;
+  --popover: #ffffff;
+  --popover-foreground: #000000;
+  --primary: #6161ff;
+  --primary-foreground: #ffffff;
+  --secondary: #000000;
+  --secondary-foreground: #ffffff;
+  --muted: #f3f4f5;
+  --muted-foreground: #7c7b7b;
+  --accent: #f3f4f5;
+  --accent-foreground: #000000;
+  --destructive: #dc2626;
+  --border: #eeeef0;
+  --input: #eeeef0;
+  --ring: #6161ff;
+  --chart-1: #6161ff;
+  --chart-2: #9450fd;
+  --chart-3: #8989ff;
+  --chart-4: #a8a8ff;
+  --chart-5: #c0c0ff;
+  --sidebar: #f3f4f5;
+  --sidebar-foreground: #000000;
+  --sidebar-primary: #6161ff;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #ebebeb;
+  --sidebar-accent-foreground: #000000;
+  --sidebar-border: #eeeef0;
+  --sidebar-ring: #6161ff;
+}
+
+@theme inline {
+  --font-sans: "Poppins", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

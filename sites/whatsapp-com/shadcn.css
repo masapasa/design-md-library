@@ -1,0 +1,40 @@
+/* shadcn/ui theme of whatsapp.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.625rem;
+  --background: #fcf5eb;
+  --foreground: #1c1e21;
+  --card: #fcf5eb;
+  --card-foreground: #1c1e21;
+  --popover: #fcf5eb;
+  --popover-foreground: #1c1e21;
+  --primary: #25d366;
+  --primary-foreground: #1c1e21;
+  --secondary: #ffffff;
+  --secondary-foreground: #1c1e21;
+  --muted: #f3ece3;
+  --muted-foreground: #5e5e5e;
+  --accent: #f3ece3;
+  --accent-foreground: #1c1e21;
+  --destructive: #dc2626;
+  --border: #e1dbd3;
+  --input: #0a1014;
+  --ring: #25d366;
+  --chart-1: #25d366;
+  --chart-2: #5bdc87;
+  --chart-3: #86e2a2;
+  --chart-4: #a6e7b6;
+  --chart-5: #c6edca;
+  --sidebar: #f3ece3;
+  --sidebar-foreground: #1c1e21;
+  --sidebar-primary: #25d366;
+  --sidebar-primary-foreground: #1c1e21;
+  --sidebar-accent: #eae4db;
+  --sidebar-accent-foreground: #1c1e21;
+  --sidebar-border: #e1dbd3;
+  --sidebar-ring: #25d366;
+}
+
+@theme inline {
+  --font-sans: "WhatsApp Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

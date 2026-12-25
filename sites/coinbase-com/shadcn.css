@@ -1,0 +1,41 @@
+/* shadcn/ui theme of coinbase.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 2rem;
+  --background: #ffffff;
+  --foreground: #0a0b0d;
+  --card: #f7f8f9;
+  --card-foreground: #0a0b0d;
+  --popover: #f7f8f9;
+  --popover-foreground: #0a0b0d;
+  --primary: #0052ff;
+  --primary-foreground: #ffffff;
+  --secondary: #0a0b0d;
+  --secondary-foreground: #ffffff;
+  --muted: #eef0f3;
+  --muted-foreground: #5b616e;
+  --accent: #eef0f3;
+  --accent-foreground: #0a0b0d;
+  --destructive: #f0616d;
+  --border: #dedfe2;
+  --input: #dedfe2;
+  --ring: #0052ff;
+  --chart-1: #0052ff;
+  --chart-2: #f0616d;
+  --chart-3: #27ad75;
+  --chart-4: #11206b;
+  --chart-5: #407dff;
+  --sidebar: #eef0f3;
+  --sidebar-foreground: #0a0b0d;
+  --sidebar-primary: #0052ff;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #ebebec;
+  --sidebar-accent-foreground: #0a0b0d;
+  --sidebar-border: #dedfe2;
+  --sidebar-ring: #0052ff;
+}
+
+@theme inline {
+  --font-sans: "Coinbase Text", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Coinbase Display", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

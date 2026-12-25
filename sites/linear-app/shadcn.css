@@ -1,0 +1,74 @@
+/* shadcn/ui theme of linear.app, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 0.625rem;
+  --background: #08090a;
+  --foreground: #f7f8f8;
+  --card: #08090a;
+  --card-foreground: #f7f8f8;
+  --popover: #08090a;
+  --popover-foreground: #f7f8f8;
+  --primary: #e5e5e6;
+  --primary-foreground: #08090a;
+  --secondary: #1b1c1d;
+  --secondary-foreground: #e3e4e6;
+  --muted: #1a1a1b;
+  --muted-foreground: #8a8f98;
+  --accent: #1a1a1b;
+  --accent-foreground: #f7f8f8;
+  --destructive: #f87171;
+  --border: #1c1d1e;
+  --input: #1c1d1e;
+  --ring: #e5e5e6;
+  --chart-1: #e5e5e6;
+  --chart-2: #e4f222;
+  --chart-3: #00b8cc;
+  --chart-4: #aeaeaf;
+  --chart-5: #828283;
+  --sidebar: #1a1a1b;
+  --sidebar-foreground: #f7f8f8;
+  --sidebar-primary: #e5e5e6;
+  --sidebar-primary-foreground: #08090a;
+  --sidebar-accent: #1b1c1d;
+  --sidebar-accent-foreground: #f7f8f8;
+  --sidebar-border: #1c1d1e;
+  --sidebar-ring: #e5e5e6;
+}
+
+.dark {
+  --background: #08090a;
+  --foreground: #f7f8f8;
+  --card: #08090a;
+  --card-foreground: #f7f8f8;
+  --popover: #08090a;
+  --popover-foreground: #f7f8f8;
+  --primary: #e5e5e6;
+  --primary-foreground: #08090a;
+  --secondary: #1b1c1d;
+  --secondary-foreground: #e3e4e6;
+  --muted: #1a1a1b;
+  --muted-foreground: #8a8f98;
+  --accent: #1a1a1b;
+  --accent-foreground: #f7f8f8;
+  --destructive: #f87171;
+  --border: #1c1d1e;
+  --input: #1c1d1e;
+  --ring: #e5e5e6;
+  --chart-1: #e5e5e6;
+  --chart-2: #e4f222;
+  --chart-3: #00b8cc;
+  --chart-4: #aeaeaf;
+  --chart-5: #828283;
+  --sidebar: #1a1a1b;
+  --sidebar-foreground: #f7f8f8;
+  --sidebar-primary: #e5e5e6;
+  --sidebar-primary-foreground: #08090a;
+  --sidebar-accent: #1b1c1d;
+  --sidebar-accent-foreground: #f7f8f8;
+  --sidebar-border: #1c1d1e;
+  --sidebar-ring: #e5e5e6;
+}
+
+@theme inline {
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

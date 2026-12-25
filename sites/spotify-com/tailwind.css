@@ -1,0 +1,32 @@
+/* Tailwind CSS v4 theme of open.spotify.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #000000;
+  --color-text: #ffffff;
+  --color-muted: #b3b3b3;
+  --color-primary: #ffffff;
+  --color-on-primary: #000000;
+
+  --font-sans: "Spotify Mix UI", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Spotify Mix UI", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: 16px;
+  --text-display--font-weight: 700;
+  --text-body: clamp(13px, 0.743rem + 0.286vw, 16px);
+  --text-body--font-weight: 400;
+  --text-small: 14px;
+  --text-small--font-weight: 400;
+  --text-nav: 16px;
+  --text-nav--font-weight: 700;
+  --text-button: 16px;
+  --text-button--font-weight: 700;
+
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-full: 9999px;
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.5);
+  --spacing: 4px;
+}
+
+/* Example: <a class="inline-flex items-center rounded-full bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

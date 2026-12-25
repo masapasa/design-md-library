@@ -1,0 +1,71 @@
+/* Tailwind CSS v4 theme of tailwindcss.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #ffffff;
+  --color-surface: #f2f2f3;
+  --color-inverse: #1d202a;
+  --color-text: #030712;
+  --color-muted: #4a5565;
+  --color-border: #e5e6e7;
+  --color-primary: #000000;
+  --color-on-primary: #ffffff;
+  --color-link: #00598a;
+  --color-accent-1: #74d4ff;
+  --color-accent-2: #96f7e4;
+  --color-accent-3: #fb64b6;
+  --color-accent-4: #00a6f4;
+  --color-accent-5: #e60076;
+
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+
+  --text-display: clamp(36px, 0.857rem + 5.714vw, 96px);
+  --text-display--line-height: 1;
+  --text-display--letter-spacing: -0.05em;
+  --text-display--font-weight: 400;
+  --text-h2: clamp(20px, 0.786rem + 1.905vw, 40px);
+  --text-h2--line-height: 1;
+  --text-h2--letter-spacing: -0.05em;
+  --text-h2--font-weight: 500;
+  --text-h3: 16px;
+  --text-h3--line-height: 1.5;
+  --text-h3--font-weight: 600;
+  --text-body: 14px;
+  --text-body--line-height: 2;
+  --text-body--font-weight: 400;
+  --text-small: 12px;
+  --text-small--line-height: 2;
+  --text-small--font-weight: 400;
+  --text-button: 14px;
+  --text-button--line-height: 1.71;
+  --text-button--font-weight: 600;
+  --text-code: 13px;
+  --text-code--line-height: 1.85;
+  --text-code--font-weight: 400;
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 9999px;
+  --spacing: 4px;
+}
+
+@layer theme {
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --color-background: #030712;
+      --color-surface: #1d202a;
+      --color-text: #ffffff;
+      --color-muted: #99a1af;
+      --color-border: #1d202a;
+      --color-primary: #364153;
+      --color-on-primary: #ffffff;
+      --color-link: #74d4ff;
+    }
+  }
+}
+
+/* Example: <a class="inline-flex items-center rounded-full bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

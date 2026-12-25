@@ -1,0 +1,98 @@
+/* Design tokens of jetbrains.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+:root {
+  color-scheme: dark;
+
+  --color-background: #000000;
+  --color-text: #ffffff;
+  --color-muted: #808080;
+  --color-border: #333333;
+  --color-primary: #ffffff;
+  --color-on-primary: #19191c;
+  --color-accent-1: #6b57ff;
+  --color-accent-2: #00d886;
+  --color-accent-3: #089e8c;
+
+  --font-heading: "JetBrains Modul", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "JetBrains Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(32px, 1.721rem + 1.143vw, 44px);
+  --text-h2: clamp(28px, 1.587rem + 0.667vw, 35px);
+  --text-h4: 20px;
+  --text-body: 20px;
+  --text-small: 16px;
+  --text-nav: 20px;
+  --text-button: 16px;
+
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 16px;
+  --radius-full: 9999px;
+  --space-2xs: 6px;
+  --space-xs: 8px;
+  --space-sm: 10px;
+  --space-md: 16px;
+  --space-lg: 22px;
+  --space-xl: 32px;
+  --space-2xl: 64px;
+  --space-3xl: 96px;
+  --transition: 100ms ease;
+}
+
+/* The page in these tokens. Take what you need. */
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font: 400 var(--text-body)/1.4 var(--font-body);
+}
+h1 {
+  font: 250 var(--text-display)/1 var(--font-heading);
+  text-transform: lowercase;
+  text-wrap: balance;
+}
+h2 {
+  font: 600 var(--text-h2)/1.2 var(--font-body);
+  text-wrap: balance;
+}
+h4 {
+  font: 600 var(--text-h4)/1.4 var(--font-body);
+  text-wrap: balance;
+}
+small {
+  color: var(--color-muted);
+  font: 400 var(--text-small)/1.5 var(--font-body);
+  letter-spacing: 0.002em;
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  padding: 8px 24px;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font: 400 16px "JetBrains Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.button-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  padding: 8px 24px;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: #19191c;
+  color: #ffffff;
+  font: 400 16px "JetBrains Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+.card {
+  padding: 24px;
+  border: 1px solid #757577;
+  border-radius: var(--radius-lg);
+  background: #19191c;
+}

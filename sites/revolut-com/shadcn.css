@@ -1,0 +1,74 @@
+/* shadcn/ui theme of revolut.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+/* Replace the :root and .dark blocks in your globals.css with these. */
+:root {
+  --radius: 1.25rem;
+  --background: #ffffff;
+  --foreground: #1f1f1f;
+  --card: #000000;
+  --card-foreground: #ffffff;
+  --popover: #000000;
+  --popover-foreground: #ffffff;
+  --primary: #1f1f1f;
+  --primary-foreground: #ffffff;
+  --secondary: #1a1a1a;
+  --secondary-foreground: #ffffff;
+  --muted: #f6f6f6;
+  --muted-foreground: #4c4c4c;
+  --accent: #f6f6f6;
+  --accent-foreground: #1f1f1f;
+  --destructive: #dc2626;
+  --border: #e4e4e4;
+  --input: #e4e4e4;
+  --ring: #1f1f1f;
+  --chart-1: #1f1f1f;
+  --chart-2: #575757;
+  --chart-3: #848484;
+  --chart-4: #a5a5a5;
+  --chart-5: #c7c7c7;
+  --sidebar: #f6f6f6;
+  --sidebar-foreground: #1f1f1f;
+  --sidebar-primary: #1f1f1f;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #ededed;
+  --sidebar-accent-foreground: #1f1f1f;
+  --sidebar-border: #e4e4e4;
+  --sidebar-ring: #1f1f1f;
+}
+
+.dark {
+  --background: #000000;
+  --foreground: #ffffff;
+  --card: #0a0a0a;
+  --card-foreground: #ffffff;
+  --popover: #0a0a0a;
+  --popover-foreground: #ffffff;
+  --primary: #ffffff;
+  --primary-foreground: #000000;
+  --secondary: #0a0a0a;
+  --secondary-foreground: #ffffff;
+  --muted: #0a0a0a;
+  --muted-foreground: #d9d9d9;
+  --accent: #0a0a0a;
+  --accent-foreground: #ffffff;
+  --destructive: #f87171;
+  --border: #040404;
+  --input: #040404;
+  --ring: #ffffff;
+  --chart-1: #ffffff;
+  --chart-2: #bfbfbf;
+  --chart-3: #8c8c8c;
+  --chart-4: #666666;
+  --chart-5: #404040;
+  --sidebar: #0a0a0a;
+  --sidebar-foreground: #ffffff;
+  --sidebar-primary: #ffffff;
+  --sidebar-primary-foreground: #000000;
+  --sidebar-accent: #141414;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #040404;
+  --sidebar-ring: #ffffff;
+}
+
+@theme inline {
+  --font-sans: "Aeonik", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

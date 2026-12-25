@@ -1,0 +1,65 @@
+/* Tailwind CSS v4 theme of revolut.com, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #ffffff;
+  --color-inverse: #1a1a1a;
+  --color-text: #1f1f1f;
+  --color-muted: #4c4c4c;
+  --color-border: #e4e4e4;
+  --color-primary: #1f1f1f;
+  --color-on-primary: #ffffff;
+
+  --font-sans: "Aeonik", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Aeonik", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(48px, 2.081rem + 3.771vw, 87.6px);
+  --text-display--line-height: 1;
+  --text-display--letter-spacing: -0.024em;
+  --text-display--font-weight: 500;
+  --text-h2: clamp(36px, 1.883rem + 1.505vw, 51.8px);
+  --text-h2--line-height: 1;
+  --text-h2--letter-spacing: -0.012em;
+  --text-h2--font-weight: 500;
+  --text-h3: clamp(22px, 1.329rem + 0.19vw, 24px);
+  --text-h3--line-height: 1.17;
+  --text-h3--letter-spacing: -0.01em;
+  --text-h3--font-weight: 500;
+  --text-h4: 18px;
+  --text-h4--line-height: 1.33;
+  --text-h4--font-weight: 500;
+  --text-body: 18px;
+  --text-body--line-height: 1.33;
+  --text-body--font-weight: 500;
+  --text-small: 12px;
+  --text-small--line-height: 1.5;
+  --text-small--letter-spacing: 0.015em;
+  --text-small--font-weight: 400;
+  --text-nav: 16px;
+  --text-nav--line-height: 1.38;
+  --text-nav--font-weight: 500;
+  --text-button: 16px;
+  --text-button--line-height: 1.38;
+  --text-button--font-weight: 500;
+
+  --radius-sm: 20px;
+  --radius-md: 22.5px;
+  --radius-full: 9999px;
+  --container-page: 1000px;
+  --spacing: 4px;
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer theme {
+  .dark {
+    --color-background: #000000;
+    --color-text: #ffffff;
+    --color-muted: #d9d9d9;
+    --color-border: #040404;
+    --color-primary: #ffffff;
+    --color-on-primary: #000000;
+  }
+}
+
+/* Example: <a class="inline-flex items-center rounded-full bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */

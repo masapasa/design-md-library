@@ -1,0 +1,62 @@
+/* Tailwind CSS v4 theme of developer.mozilla.org, measured on December 25, 2026 with StyleGrab (stylegrab.dev) */
+@import "tailwindcss";
+
+@theme {
+  --color-background: #ffffff;
+  --color-surface: #f7f7f8;
+  --color-inverse: #212426;
+  --color-text: #000000;
+  --color-muted: #51565d;
+  --color-border: #c3c7cb;
+  --color-primary: #000000;
+  --color-on-primary: #ffffff;
+  --color-accent-1: #a4cefe;
+  --color-primary-hover: #c3c7cb;
+
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: 40px;
+  --text-display--line-height: 1.5;
+  --text-display--font-weight: 400;
+  --text-h2: 24px;
+  --text-h2--line-height: 1.5;
+  --text-h2--font-weight: 500;
+  --text-h4: 16px;
+  --text-h4--line-height: 1.5;
+  --text-h4--font-weight: 500;
+  --text-body: 16px;
+  --text-body--line-height: 1.5;
+  --text-body--font-weight: 400;
+  --text-small: 12.8px;
+  --text-small--line-height: 1.2;
+  --text-small--font-weight: 400;
+  --text-nav: 16px;
+  --text-nav--line-height: 1;
+  --text-nav--font-weight: 400;
+  --text-button: 14px;
+  --text-button--line-height: 1;
+  --text-button--font-weight: 450;
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-full: 9999px;
+  --spacing: 4px;
+}
+
+@layer theme {
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --color-background: #18191b;
+      --color-surface: #212426;
+      --color-text: #ffffff;
+      --color-muted: #c3c7cb;
+      --color-border: #51565d;
+      --color-primary: #ffffff;
+      --color-on-primary: #000000;
+      --color-link: #a4cefe;
+    }
+  }
+}
+
+/* Example: <a class="inline-flex items-center rounded-sm bg-primary px-6 py-3 text-button text-on-primary">Get started</a> */
