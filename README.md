@@ -25,6 +25,8 @@ It works in Claude Code, Codex, Cursor and every other agent that reads `SKILL.m
 /plugin install website-design-system@design-md-library
 ```
 
+In Gemini CLI it is an extension: `gemini extensions install https://github.com/masapasa/design-md-library`.
+
 We asked Claude Code for the same pricing page in the style of three websites, once with the skill and once without, and measured the results in a browser on January 2, 2027:
 
 | | The website | With the skill | Without |

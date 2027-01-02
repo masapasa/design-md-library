@@ -1,0 +1,5 @@
+{
+  "name": "website-design-system",
+  "version": "1.0.0",
+  "description": "Give it a web address and build in that style: measures the page in a real browser and writes DESIGN.md, CSS variables, a Tailwind CSS 4 theme, shadcn/ui variables and design tokens, in light and dark. No account, nothing to install."
+}
