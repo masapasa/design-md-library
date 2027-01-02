@@ -123,7 +123,7 @@ Measured with StyleGrab on https://penpot.app/ on December 25, 2026, on a 1440 p
 ## Colors
 
 - **Background (#f5f8fb):** cool off-white, the page itself, about 73 % of the page.
-- **Inverse (#151035):** deep indigo, sections that switch to the opposite tone, about 20 % of the page. The site calls it `--antd-colorTextBase`.
+- **Inverse (#151035):** deep indigo, sections that switch to the opposite tone, about 20 % of the page.
 - **Text (#151035):** deep indigo, headlines and running text. The site calls it `--antd-colorTextBase`.
 - **Muted (#6b7280):** cool gray, secondary text, captions and labels.
 - **Border (#d1d5db):** cool light gray, hairlines between areas.

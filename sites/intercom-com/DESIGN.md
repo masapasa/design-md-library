@@ -136,10 +136,10 @@ Measured with StyleGrab on https://www.intercom.com/ on December 25, 2026, on a 
 
 - **Background (#faf9f6):** warm off-white, the page itself, about 28 % of the page. The site calls it `--color-off-white`.
 - **Surface (#ffffff):** white, panels and cards that sit on the page, about 57 % of the page. The site calls it `--color-white`.
-- **Text (#111111):** near-black, headlines and running text. The site calls it `--button-secondary-foreground`.
+- **Text (#111111):** near-black, headlines and running text. The site calls it `--color-off-black`.
 - **Muted (#414141):** dark gray, secondary text, captions and labels.
 - **Border (#e1e0dd):** warm very light gray, hairlines between areas.
-- **Primary (#111111):** near-black, the main button and other actions; text on it is #ffffff. The site calls it `--button-secondary-border`.
+- **Primary (#111111):** near-black, the main button and other actions; text on it is #ffffff. The site calls it `--button-primary-background`.
 - **Accent 1 (#0007cb):** deep blue, an accent for highlights and illustrations. The site calls it `--color-helpdesk`.
 - **Accent 2 (#165fc6):** vivid blue, an accent for highlights and illustrations.
 

@@ -136,9 +136,9 @@ Measured with StyleGrab on https://www.grammarly.com/ on December 25, 2026, on a
 - **Background (#ffffff):** white, the page itself, about 88 % of the page. The site calls it `--white`.
 - **Inverse (#027e6f):** teal, sections that switch to the opposite tone, about 11 % of the page. The site calls it `--color-background-brand-default`.
 - **Text (#1f243c):** deep indigo, headlines and running text.
-- **Muted (#545454):** dark gray, secondary text, captions and labels. The site calls it `--button-tertiary-text-hover`.
+- **Muted (#545454):** dark gray, secondary text, captions and labels. The site calls it `--color-text-business-default`.
 - **Border (#d9d9d9):** light gray, hairlines between areas. The site calls it `--color-border-base-subdued`.
-- **Primary (#027e6f):** teal, the main button and other actions; text on it is #ffffff. The site calls it `--color-icon-brand-default`.
+- **Primary (#027e6f):** teal, the main button and other actions; text on it is #ffffff. The site calls it `--color-logo-grammarly-primary`.
 
 Largest gradient on the page: `linear-gradient(to right, rgb(255, 255, 255), rgba(0, 0, 0, 0))`.
 

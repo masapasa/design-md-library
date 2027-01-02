@@ -1,7 +1,7 @@
 ---
 version: alpha
 name: "OpenAI"
-description: "Design system of openai.com, measured on the page on December 25, 2026"
+description: "Design system of openai.com, measured by stylegrab.dev on December 25, 2026"
 colors:
   background: "#ffffff"
   text: "#000000"

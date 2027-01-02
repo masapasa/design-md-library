@@ -121,10 +121,10 @@ Measured with StyleGrab on https://www.hubspot.com/ on December 25, 2026, on a 1
 
 - **Background (#ffffff):** white, the page itself, about 72 % of the page. The site calls it `--hubspot-2025-white`.
 - **Surface (#fcded2):** peach, panels and cards that sit on the page, about 10 % of the page.
-- **Inverse (#1f1f1f):** near-black, sections that switch to the opposite tone, about 12 % of the page. The site calls it `--cl-color-background-footer-01`.
+- **Inverse (#1f1f1f):** near-black, sections that switch to the opposite tone, about 12 % of the page. The site calls it `--hubspot-2025-neutral-13`.
 - **Text (#1f1f1f):** near-black, headlines and running text. The site calls it `--cl-text-color`.
 - **Border (#e3e3e3):** very light gray, hairlines between areas.
-- **Primary (#ff4800):** vivid red-orange, the main button and other actions; text on it is #ffffff. The site calls it `--cl-color-border-brand-01`.
+- **Primary (#ff4800):** vivid red-orange, the main button and other actions; text on it is #ffffff. The site calls it `--cl-color-hubspot-brand-01`.
 
 Largest gradient on the page: `linear-gradient(257deg, rgba(251, 221, 208, 0.3) -32.4%, rgba(255, 165, 129, 0.3) -3.42%, rgba(255, 73, 0, 0.3) 23.87%, rgba(251, 223, 233, 0.3) 50.46%, rgba(253, 191, 219, 0.3) 79.15%, rgba(249, 57, 166, 0.3) 103.64%)`.
 

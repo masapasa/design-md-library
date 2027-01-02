@@ -1,7 +1,7 @@
 ---
 version: alpha
 name: "Replit"
-description: "Design system of Replit.com, measured by stylegrab.dev on December 25, 2026"
+description: "Design system of replit.com, measured by stylegrab.dev on December 25, 2026"
 colors:
   background: "#faf6f1"
   surface: "#ffffff"
@@ -127,7 +127,7 @@ components:
 
 Replit has a light interface: warm near-black (#312e2e) text on warm off-white (#faf6f1), with vivid red-orange (#ff3c00) for actions. Everything is set in ABC Diatype.
 
-Measured with StyleGrab on https://Replit.com/ on December 25, 2026, on a 1440 px wide screen. Every value was read from the visible page.
+Measured with StyleGrab on https://replit.com/ on December 25, 2026, on a 1440 px wide screen. Every value was read from the visible page.
 
 ## Colors
 
@@ -137,7 +137,7 @@ Measured with StyleGrab on https://Replit.com/ on December 25, 2026, on a 1440 p
 - **Muted (#6f6c6a):** warm dark gray, secondary text, captions and labels.
 - **Border (#dcdcdc):** light gray, hairlines between areas. The site calls it `--default-surface-color-700`.
 - **Primary (#ff3c00):** vivid red-orange, the main button and other actions; text on it is #ffffff. The site calls it `--background-color-brand`.
-- **Accent 1 (#ffb199):** red-orange, an accent for highlights and illustrations. The site calls it `--brand-text-color-1300`.
+- **Accent 1 (#ffb199):** red-orange, an accent for highlights and illustrations.
 - **Accent 2 (#ff764d):** vivid red-orange, an accent for highlights and illustrations.
 
 Largest gradient on the page: `linear-gradient(rgba(0, 0, 0, 0) 0%, rgb(243, 242, 238) 74%)`.

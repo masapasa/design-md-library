@@ -106,10 +106,10 @@ Measured with StyleGrab on https://www.behance.net/ on December 25, 2026, on a 1
 
 ## Colors
 
-- **Background (#ffffff):** white, the page itself, about 68 % of the page. The site calls it `--be-input-bg`.
+- **Background (#ffffff):** white, the page itself, about 68 % of the page. The site calls it `--be-color-white`.
 - **Surface (#f9f9f9):** off-white, panels and cards that sit on the page, about 3 % of the page. The site calls it `--be-bg-secondary`.
-- **Inverse (#191919):** near-black, sections that switch to the opposite tone, about 25 % of the page. The site calls it `--be-badge-bg-black`.
-- **Text (#191919):** near-black, headlines and running text. The site calls it `--be-input-text`.
+- **Inverse (#191919):** near-black, sections that switch to the opposite tone, about 25 % of the page. The site calls it `--be-color-grey-900`.
+- **Text (#191919):** near-black, headlines and running text. The site calls it `--be-text-primary`.
 - **Border (#e8e8e8):** very light gray, hairlines between areas. The site calls it `--be-border-primary`.
 - **Primary (#0057ff):** vivid blue, the main button and other actions; text on it is #ffffff. The site calls it `--be-brand-color`.
 

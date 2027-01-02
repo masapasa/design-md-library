@@ -95,8 +95,8 @@ Measured with StyleGrab on https://www.nike.com/ on December 25, 2026, on a 1440
 
 - **Background (#ffffff):** white, the page itself, about 97 % of the page. The site calls it `--pds-color-white`.
 - **Surface (#f5f5f5):** off-white, panels and cards that sit on the page, about 3 % of the page. The site calls it `--podium-cds-color-bg-image`.
-- **Text (#111111):** near-black, headlines and running text. The site calls it `--pds-color-text-accent`.
-- **Primary (#111111):** near-black, the strongest color on the page, for actions; text on it is #ffffff. The site calls it `--pds-color-text-accent`.
+- **Text (#111111):** near-black, headlines and running text. The site calls it `--pds-color-text-primary`.
+- **Primary (#111111):** near-black, the strongest color on the page, for actions; text on it is #ffffff. The site calls it `--pds-color-text-primary`.
 - **Accent 1 (#ff7334):** vivid red-orange, an accent for highlights and illustrations.
 
 ## Typography

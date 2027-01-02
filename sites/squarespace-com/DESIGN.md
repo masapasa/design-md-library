@@ -130,7 +130,7 @@ Measured with StyleGrab on https://www.squarespace.com/ on December 25, 2026, on
 - **Inverse (#ffffff):** white, sections that switch to the opposite tone, about 24 % of the page. The site calls it `--primitive-white`.
 - **Text (#ffffff):** white, headlines and running text. The site calls it `--cta-primary-fg`.
 - **Muted (#898989):** gray, secondary text, captions and labels. The site calls it `--color-gray-500`.
-- **Primary (#ffffff):** white, the main button and other actions; text on it is #000000. The site calls it `--cta-primary-fg`.
+- **Primary (#ffffff):** white, the main button and other actions; text on it is #000000. The site calls it `--primitive-white`.
 
 Largest gradient on the page: `linear-gradient(rgba(0, 0, 0, 0) 85%, rgb(0, 0, 0) 100%)`.
 

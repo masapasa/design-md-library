@@ -246,7 +246,7 @@ Links and buttons change state in `200ms cubic-bezier(0.19, 1, 0.22, 1)`. Honour
 ## Components
 
 - **Main button:** background #ff7038, text #ffffff, fully rounded, 50px high, border 1px solid #ff7f4c, 16px weight 500; the page shows it on #ff5e1f.
-- **Second button:** background #ffffff, text #1f1f1f, fully rounded, 50px high, border 1px solid #ffffff, 16px weight 500; the page shows it on a picture.
+- **Second button:** background #ffffff, text #1f1f1f, fully rounded, 50px high, border 1px solid #ffffff, 16px weight 500; the page shows it on a picture; on the page's own background (#ffffff) it would not show, so turn it around there (background #1f1f1f, text #ffffff).
 - **Card:** background #ffffff, square, border 1px solid #f0f0f0, 24px padding.
 - **Navigation bar:** 72px high, background #ffffff, stays at the top while scrolling.
 

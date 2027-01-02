@@ -188,7 +188,7 @@ Links and buttons change state in `180ms ease-out`. Honour `prefers-reduced-moti
 ## Components
 
 - **Main button:** background `linear-gradient(-90deg, rgba(119, 89, 194, 0.3), rgba(229, 60, 151, 0.3) 34%, rgba(252, 109, 38, 0.3)), #18171d`, text #fcfbfc, square, 72px high, border 1px solid #46454a, 18px weight 580; the page shows it on #18171d.
-- **Second button:** background #fcfbfc, text #18171d, square, 46px high, border 1px solid #fcfbfc, 18px weight 580; the page shows it on #18171d.
+- **Second button:** background #fcfbfc, text #18171d, square, 46px high, border 1px solid #fcfbfc, 18px weight 580; the page shows it on #18171d; on the page's own background (#fcfbfc) it would not show, so turn it around there (background #18171d, text #fcfbfc).
 - **Card:** background #fcfbfc, square, border 1px solid #d1d0d3, 32px padding.
 - **Navigation bar:** 69px high, background #18171d, stays at the top while scrolling.
 

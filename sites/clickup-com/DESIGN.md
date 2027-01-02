@@ -1,7 +1,7 @@
 ---
 version: alpha
 name: "ClickUp"
-description: "Design system of clickup.com, measured on the page on December 25, 2026"
+description: "Design system of clickup.com, measured by stylegrab.dev on December 25, 2026"
 colors:
   background: "#ffffff"
   surface: "#f8f9fa"

@@ -167,10 +167,10 @@ Measured with StyleGrab on https://astro.build/ on December 25, 2026, on a 1440 
 
 - **Background (#060913):** cool near-black, the page itself, about 63 % of the page.
 - **Surface (#0d0f14):** cool near-black, panels and cards that sit on the page, about 29 % of the page.
-- **Text (#ffffff):** white, headlines and running text. The site calls it `--tw-ring-offset-color`.
+- **Text (#ffffff):** white, headlines and running text.
 - **Muted (#bfc1c9):** cool light gray, secondary text, captions and labels.
 - **Border (#1f232e):** cool near-black, hairlines between areas.
-- **Primary (#ffffff):** white, the main button and other actions; text on it is #7545f6. The site calls it `--tw-ring-offset-color`.
+- **Primary (#ffffff):** white, the main button and other actions; text on it is #7545f6.
 - **Accent 1 (#4af2c8):** teal, an accent for highlights and illustrations.
 - **Accent 2 (#ffd493):** peach, an accent for highlights and illustrations.
 - **Accent 3 (#3178c6):** blue, an accent for highlights and illustrations.

@@ -173,10 +173,10 @@ Measured with StyleGrab on https://claude.com/ on December 25, 2026, on a 1440 p
 
 - **Background (#faf9f5):** warm off-white, the page itself, about 49 % of the page. The site calls it `--theme-background-primary`.
 - **Surface (#ffffff):** white, panels and cards that sit on the page, about 18 % of the page. The site calls it `--theme-checkbox-bg-unselected`.
-- **Inverse (#141413):** near-black, sections that switch to the opposite tone, about 33 % of the page. The site calls it `--theme-button-primary-bg`.
+- **Inverse (#141413):** near-black, sections that switch to the opposite tone, about 33 % of the page. The site calls it `--color-gray-950`.
 - **Text (#30302e):** warm near-black, headlines and running text. The site calls it `--theme-brand-ink-muted`.
-- **Heading (#141413):** near-black, headlines. The site calls it `--theme-input-text`.
-- **Muted (#5e5d59):** warm dark gray, secondary text, captions and labels. The site calls it `--theme-button-tertiary-fg`.
+- **Heading (#141413):** near-black, headlines. The site calls it `--color-gray-950`.
+- **Muted (#5e5d59):** warm dark gray, secondary text, captions and labels. The site calls it `--theme-foreground-tertiary`.
 - **Border (#d1cfc5):** warm light gray, hairlines between areas. The site calls it `--theme-border-secondary`.
 - **Primary (#141413):** near-black, the main button and other actions; text on it is #faf9f5. The site calls it `--theme-brand-ink`.
 - **Link (#5e5d59):** warm dark gray, links in running text. The site calls it `--color-gray-600`.

@@ -125,7 +125,7 @@ Measured with StyleGrab on https://www.figma.com/ on December 25, 2026, on a 144
 ## Colors
 
 - **Background (#ffffff):** white, the page itself, about 73 % of the page. The site calls it `--fig-theme-bg`.
-- **Inverse (#000000):** black, sections that switch to the opposite tone, about 27 % of the page. The site calls it `--fig-theme-btn-primary-bg`.
+- **Inverse (#000000):** black, sections that switch to the opposite tone, about 27 % of the page.
 - **Text (#000000):** black, headlines and running text. The site calls it `--fig-theme-fg`.
 - **Muted (#757575):** gray, secondary text, captions and labels.
 - **Border (#d6d6d6):** light gray, hairlines between areas.

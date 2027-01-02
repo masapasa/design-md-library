@@ -1,7 +1,7 @@
 ---
 version: alpha
 name: "Revolut"
-description: "Design system of revolut.com, measured on the page on December 25, 2026"
+description: "Design system of revolut.com, measured by stylegrab.dev on December 25, 2026"
 colors:
   background: "#ffffff"
   inverse: "#1a1a1a"

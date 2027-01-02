@@ -113,9 +113,9 @@ Measured with StyleGrab on https://www.airbnb.com/ on December 25, 2026, on a 14
 - **Surface (#f8f8f8):** off-white, panels and cards that sit on the page, about 4 % of the page.
 - **Inverse (#282828):** near-black, sections that switch to the opposite tone, about 6 % of the page.
 - **Text (#222222):** near-black, headlines and running text. The site calls it `--palette-text-primary`.
-- **Muted (#6c6c6c):** dark gray, secondary text, captions and labels. The site calls it `--palette-icon-secondary`.
+- **Muted (#6c6c6c):** dark gray, secondary text, captions and labels. The site calls it `--palette-text-secondary`.
 - **Border (#dddddd):** light gray, hairlines between areas. The site calls it `--palette-border-tertiary`.
-- **Primary (#da1249):** vivid red, icon buttons and other actions; text on it is #ffffff. The site calls it `--palette-border-brand`.
+- **Primary (#da1249):** vivid red, icon buttons and other actions; text on it is #ffffff. The site calls it `--palette-status-brand`.
 
 Largest gradient on the page: `linear-gradient(in srgb, rgb(255, 255, 255) 39.9%, color(srgb 0.972471 0.972471 0.972471) 100%)`.
 

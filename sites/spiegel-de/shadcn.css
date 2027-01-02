@@ -70,6 +70,6 @@
 }
 
 @theme inline {
-  --font-sans: "DER SPIEGEL Sans UI", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-heading: "DER SPIEGEL Slab Cd UI", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-sans: "Spiegel Sans UI", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Spiegel Slab Cd UI", system-ui, -apple-system, "Segoe UI", sans-serif;
 }

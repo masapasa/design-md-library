@@ -140,7 +140,7 @@ Measured with StyleGrab on https://www.ikea.com/ on December 25, 2026, on a 1440
 
 - **Background (#fffefb):** warm off-white, the page itself, about 13 % of the page. The site calls it `--color-off-white`.
 - **Surface (#dbefff):** cool very light gray, panels and cards that sit on the page, about 21 % of the page.
-- **Inverse (#000000):** black, sections that switch to the opposite tone, about 14 % of the page. The site calls it `--footer-background-color-override`.
+- **Inverse (#000000):** black, sections that switch to the opposite tone, about 14 % of the page.
 - **Text (#111111):** near-black, headlines and running text. The site calls it `--text-color`.
 - **Primary (#111111):** near-black, the main button and other actions; text on it is #ffffff. The site calls it `--dark-onetrust`.
 - **Accent 1 (#390400):** brown, an accent for highlights and illustrations.

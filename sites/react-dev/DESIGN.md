@@ -184,12 +184,12 @@ Measured with StyleGrab on https://react.dev/ on December 25, 2026, on a 1440 px
 
 ## Colors
 
-- **Background (#ffffff):** white, the page itself, about 97 % of the page. The site calls it `--docsearch-hit-background`.
+- **Background (#ffffff):** white, the page itself, about 97 % of the page.
 - **Text (#404756):** cool dark gray, headlines and running text.
 - **Heading (#23272f):** cool near-black, headlines.
 - **Muted (#5e687e):** muted blue, secondary text, captions and labels.
 - **Border (#ebebeb):** very light gray, hairlines between areas.
-- **Primary (#087ea4):** cyan, the main button and other actions; text on it is #ffffff. The site calls it `--docsearch-highlight-color`.
+- **Primary (#087ea4):** cyan, the main button and other actions; text on it is #ffffff.
 - **Accent 1 (#6f42c1):** vivid violet, an accent for highlights and illustrations.
 - **Accent 2 (#58c4dc):** cyan, an accent for highlights and illustrations.
 - **Accent 3 (#005cc5):** vivid blue, an accent for highlights and illustrations.

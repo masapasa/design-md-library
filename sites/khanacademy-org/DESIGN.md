@@ -143,10 +143,10 @@ Measured with StyleGrab on https://www.khanacademy.org/ on December 25, 2026, on
 - **Border (#cbcbcd):** light gray, hairlines between areas. The site calls it `--wb-graphicsPalette-gray_60`.
 - **Primary (#5753fa):** vivid indigo, the main button and other actions; text on it is #ffffff. The site calls it `--lightBlue`.
 - **Accent 1 (#252368):** deep indigo, an accent for highlights and illustrations. The site calls it `--wb-graphicsPalette-blue_05`.
-- **Accent 2 (#a9dafd):** muted blue, an accent for highlights and illustrations. The site calls it `--wb-semanticColor-learning-border-due-default`.
+- **Accent 2 (#a9dafd):** muted blue, an accent for highlights and illustrations. The site calls it `--wb-semanticColor-learning-background-due-default`.
 - **Accent 3 (#fcc539):** yellow, an accent for highlights and illustrations. The site calls it `--wb-semanticColor-dataVisualization-heatmap-mastery-background-band_040`.
-- **Accent 4 (#72bb82):** green, an accent for highlights and illustrations. The site calls it `--wb-semanticColor-graphics-characters-flesh-green-border-subtle`.
-- **Accent 5 (#f97b4f):** red-orange, an accent for highlights and illustrations. The site calls it `--wb-semanticColor-graphics-characters-flesh-orange-border-subtle`.
+- **Accent 4 (#72bb82):** green, an accent for highlights and illustrations. The site calls it `--wb-semanticColor-graphics-characters-flesh-green-background-subtle`.
+- **Accent 5 (#f97b4f):** red-orange, an accent for highlights and illustrations. The site calls it `--wb-semanticColor-graphics-characters-flesh-orange-background-subtle`.
 
 ## Typography
 

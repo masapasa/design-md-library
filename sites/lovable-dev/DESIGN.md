@@ -1,7 +1,7 @@
 ---
 version: alpha
 name: "Lovable"
-description: "Design system of lovable.dev, measured on the page on December 25, 2026"
+description: "Design system of lovable.dev, measured by stylegrab.dev on December 25, 2026"
 colors:
   background: "#fcfbf8"
   surface: "#f7f4ed"
@@ -190,7 +190,7 @@ Links and buttons change state in `150ms cubic-bezier(0.4, 0, 0.2, 1)`. Honour `
 ## Components
 
 - **Main button:** background #1f1f1e, text #fafafa, fully rounded, 42px high, border 1px solid #000000, 16px weight 400.
-- **Second button:** background #ffffff, text #1b1b1b, fully rounded, 42px high, 16px weight 400; the page shows it on a picture.
+- **Second button:** background #ffffff, text #1b1b1b, fully rounded, 42px high, 16px weight 400; the page shows it on a picture; on the page's own background (#fcfbf8) it would not show, so turn it around there (background #1b1b1b, text #fcfbf8).
 - **Card:** background #f7f6f1, 26px radius, 28px padding.
 - **Navigation bar:** 56px high, background #fbfaf8, stays at the top while scrolling.
 

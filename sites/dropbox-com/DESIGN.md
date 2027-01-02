@@ -135,8 +135,8 @@ Measured with StyleGrab on https://www.dropbox.com/ on December 25, 2026, on a 1
 - **Inverse (#000000):** black, sections that switch to the opposite tone, about 8 % of the page. The site calls it `--DWG__TEMP__color__brand__graphite_600`.
 - **Text (#1e1919):** warm near-black, headlines and running text. The site calls it `--dig-color__glyph__primary`.
 - **Muted (#716b61):** warm dark gray, secondary text, captions and labels.
-- **Border (#f7f5f2):** warm off-white, hairlines between areas. The site calls it `--dig-color__disabled__on-base`.
-- **Primary (#0061fe):** vivid blue, the main button and other actions; text on it is #f7f5f2. The site calls it `--dig-color__icon__accent`.
+- **Border (#f7f5f2):** warm off-white, hairlines between areas. The site calls it `--dig-color__secondary__on-base`.
+- **Primary (#0061fe):** vivid blue, the main button and other actions; text on it is #f7f5f2. The site calls it `--dig-color__glyph__accent`.
 - **Link (#0044af):** vivid blue, links in running text.
 - **Accent 1 (#dff29f):** yellow, an accent for highlights and illustrations. The site calls it `--dig-color__highlight__green`.
 - **Accent 2 (#cd2f7b):** vivid pink, an accent for highlights and illustrations. The site calls it `--dig-color__accent__magenta`.

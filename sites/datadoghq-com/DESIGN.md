@@ -209,7 +209,7 @@ Links and buttons change state in `240ms cubic-bezier(0, 0, 0.2, 1)`. Honour `pr
 ## Components
 
 - **Main button:** background #000000, text #ffffff, fully rounded, 40px high, 16px weight 700, capital letters.
-- **Second button:** background #ffffff, text #000000, fully rounded, 40px high, 16px weight 700, capital letters.
+- **Second button:** background #ffffff, text #000000, fully rounded, 40px high, 16px weight 700, capital letters; on the page's own background (#ffffff) it would not show, so turn it around there (background #000000, text #ffffff).
 - **Card:** background #fafafa, square, border 1px solid #e0e0e0, 28px padding.
 - **Navigation bar:** 130px high, background #ffffff, stays at the top while scrolling.
 

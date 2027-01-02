@@ -103,9 +103,9 @@ Measured with StyleGrab on https://dribbble.com/ on December 25, 2026, on a 1440
 
 ## Colors
 
-- **Background (#ffffff):** white, the page itself, about 91 % of the page. The site calls it `--sl-input-background-color`.
+- **Background (#ffffff):** white, the page itself, about 91 % of the page. The site calls it `--sl-color-neutral-0`.
 - **Surface (#fcf3fb):** cool off-white, panels and cards that sit on the page, about 2 % of the page.
-- **Text (#0d0c22):** deep indigo, headlines and running text. The site calls it `--btn-bg-color`.
+- **Text (#0d0c22):** deep indigo, headlines and running text.
 - **Muted (#524b63):** muted violet, secondary text, captions and labels.
 - **Border (#e7e7e9):** very light gray, hairlines between areas.
 - **Primary (#0d0c22):** deep indigo, the main button and other actions; text on it is #ffffff. The site calls it `--btn-bg-color`.

@@ -143,8 +143,8 @@ Measured with StyleGrab on https://github.com/ on December 25, 2026, on a 1440 p
 - **Surface (#f2f5f3):** cool very light gray, panels and cards that sit on the page, about 19 % of the page. The site calls it `--brand-color-canvas-subtle`.
 - **Text (#000000):** black, headlines and running text. The site calls it `--brand-color-text-default`.
 - **Muted (#58635b):** cool dark gray, secondary text, captions and labels. The site calls it `--brand-color-text-muted`.
-- **Border (#e4ebe6):** cool very light gray, hairlines between areas. The site calls it `--brand-InlineCode-bgColor`.
-- **Primary (#08872b):** green, the main button and other actions; text on it is #ffffff. The site calls it `--brand-Icon-color-green`.
+- **Border (#e4ebe6):** cool very light gray, hairlines between areas. The site calls it `--brand-color-border-muted`.
+- **Primary (#08872b):** green, the main button and other actions; text on it is #ffffff. The site calls it `--brand-Token-bgColor-accent`.
 - **Accent 1 (#0055d5):** vivid blue, an accent for highlights and illustrations. The site calls it `--base-color-scale-blue-6`.
 
 ## Typography

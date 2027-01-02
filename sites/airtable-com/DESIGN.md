@@ -143,10 +143,10 @@ Measured with StyleGrab on https://www.airtable.com/ on December 25, 2026, on a 
 - **Text (#181d26):** cool near-black, headlines and running text. The site calls it `--theme_upsell-text`.
 - **Heading (#333840):** cool near-black, headlines. The site calls it `--theme_text`.
 - **Muted (#41454d):** cool dark gray, secondary text, captions and labels. The site calls it `--theme_upsell-text-weak`.
-- **Border (#e0e2e6):** cool very light gray, hairlines between areas. The site calls it `--theme_background-strong`.
-- **Primary (#181d26):** cool near-black, the main button and other actions; text on it is #ffffff. The site calls it `--color-icon-primary`.
+- **Border (#e0e2e6):** cool very light gray, hairlines between areas.
+- **Primary (#181d26):** cool near-black, the main button and other actions; text on it is #ffffff. The site calls it `--color-surface-inverse-primary`.
 - **Accent 1 (#912e1f):** red, an accent for highlights and illustrations.
-- **Accent 2 (#254fad):** blue, an accent for highlights and illustrations. The site calls it `--theme_button-background-primary-focus`.
+- **Accent 2 (#254fad):** blue, an accent for highlights and illustrations.
 - **Accent 3 (#fa91e0):** magenta, an accent for highlights and illustrations.
 - **Accent 4 (#fcb42a):** amber, an accent for highlights and illustrations.
 

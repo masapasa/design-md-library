@@ -157,7 +157,7 @@ Measured with StyleGrab on https://www.todoist.com/ on December 25, 2026, on a 1
 
 - **Background (#fefdfc):** off-white, the page itself, about 88 % of the page. The site calls it `--composition-background-neutral`.
 - **Surface (#f9f7f6):** off-white, panels and cards that sit on the page, about 7 % of the page. The site calls it `--grey-100`.
-- **Text (#25221e):** warm near-black, headlines and running text. The site calls it `--osano-info-dialog-foreground-color`.
+- **Text (#25221e):** warm near-black, headlines and running text. The site calls it `--grey-900`.
 - **Muted (#6f6d6a):** warm dark gray, secondary text, captions and labels.
 - **Border (#d7d5d4):** light gray, hairlines between areas.
 - **Primary (#e34432):** vivid red, the main button and other actions; text on it is #ffffff. The site calls it `--brand-600`.

@@ -137,7 +137,7 @@ Measured with StyleGrab on https://www.anthropic.com/ on December 25, 2026, on a
 
 - **Background (#faf9f5):** warm off-white, the page itself, about 31 % of the page. The site calls it `--theme-background-primary`.
 - **Surface (#f5f4ed):** warm very light gray, panels and cards that sit on the page, about 15 % of the page. The site calls it `--theme-background-secondary`.
-- **Inverse (#141413):** near-black, sections that switch to the opposite tone, about 53 % of the page. The site calls it `--theme-foreground-body`.
+- **Inverse (#141413):** near-black, sections that switch to the opposite tone, about 53 % of the page. The site calls it `--color-gray-950`.
 - **Text (#30302e):** warm near-black, headlines and running text. The site calls it `--theme-foreground-secondary`.
 - **Heading (#141413):** near-black, headlines. The site calls it `--color-gray-950`.
 - **Muted (#5e5d59):** warm dark gray, secondary text, captions and labels. The site calls it `--theme-foreground-tertiary`.

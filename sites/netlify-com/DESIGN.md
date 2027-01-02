@@ -177,7 +177,7 @@ Measured with StyleGrab on https://www.netlify.com/ on December 25, 2026, on a 1
 - **Border (#e7e5e0):** warm very light gray, hairlines between areas. The site calls it `--color-stroke`.
 - **Primary (#01d4e5):** cyan, the main button and other actions; text on it is #131619. The site calls it `--color-brand-accent`.
 - **Accent 1 (#317149):** green, an accent for highlights and illustrations.
-- **Accent 2 (#065eff):** vivid blue, an accent for highlights and illustrations. The site calls it `--color-info-border`.
+- **Accent 2 (#065eff):** vivid blue, an accent for highlights and illustrations. The site calls it `--blockquote-accent-color`.
 
 ### Dark theme
 

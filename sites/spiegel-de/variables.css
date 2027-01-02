@@ -10,8 +10,8 @@
   --color-primary: #e64415;
   --color-on-primary: #ffffff;
 
-  --font-heading: "DER SPIEGEL Slab Cd UI", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-body: "DER SPIEGEL Sans UI", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Spiegel Slab Cd UI", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "Spiegel Sans UI", system-ui, -apple-system, "Segoe UI", sans-serif;
 
   --text-display: clamp(28px, 1.564rem + 0.762vw, 36px);
   --text-h2: clamp(24px, 1.314rem + 0.762vw, 32px);
@@ -76,7 +76,7 @@ small {
   border-radius: var(--radius-md);
   background: #ffffff;
   color: #e64415;
-  font: 700 14px "DER SPIEGEL Sans UI", system-ui, -apple-system, "Segoe UI", sans-serif;
+  font: 700 14px "Spiegel Sans UI", system-ui, -apple-system, "Segoe UI", sans-serif;
   cursor: pointer;
 }
 input,

@@ -139,7 +139,7 @@ Measured with StyleGrab on https://miro.com/ on December 25, 2026, on a 1440 px 
 - **Inverse (#191812):** warm near-black, sections that switch to the opposite tone, about 9 % of the page. The site calls it `--token-dSJYjHwew`.
 - **Text (#1c1c1e):** warm near-black, headlines and running text. The site calls it `--tw-color-text-primary`.
 - **Muted (#666666):** dark gray, secondary text, captions and labels.
-- **Border (#c7cad5):** cool light gray, hairlines between areas. The site calls it `--token-3f1b767d-bea8-416a-a77b-2c7275d47bbd`.
+- **Border (#c7cad5):** cool light gray, hairlines between areas. The site calls it `--tw-color-gray-300`.
 - **Primary (#1c1c1e):** warm near-black, the main button and other actions; text on it is #ffffff. The site calls it `--tw-color-primary`.
 - **Link (#0000ee):** vivid blue, links in running text.
 - **Accent 1 (#db4f4f):** vivid red, an accent for highlights and illustrations.

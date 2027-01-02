@@ -162,9 +162,9 @@ Measured with StyleGrab on https://render.com/ on December 25, 2026, on a 1440 p
 - **Text (#0d0d0d):** near-black, headlines and running text. The site calls it `--color-text-primary`.
 - **Muted (#4d4d4d):** dark gray, secondary text, captions and labels. The site calls it `--color-text-secondary`.
 - **Border (#e6e6e6):** very light gray, hairlines between areas.
-- **Primary (#0d0d0d):** near-black, the main button and other actions; text on it is #ffffff. The site calls it `--color-text-primary`.
+- **Primary (#0d0d0d):** near-black, the main button and other actions; text on it is #ffffff. The site calls it `--color-gray-900`.
 - **Link (#581ccb):** vivid violet, links in running text. The site calls it `--color-link`.
-- **Accent 1 (#6c35f5):** vivid violet, an accent for highlights and illustrations. The site calls it `--color-focus`.
+- **Accent 1 (#6c35f5):** vivid violet, an accent for highlights and illustrations. The site calls it `--color-iris-600`.
 - **Accent 2 (#0b7d55):** green, an accent for highlights and illustrations. The site calls it `--color-product-success`.
 - **Accent 3 (#5cffb8):** green, an accent for highlights and illustrations. The site calls it `--color-green-200`.
 - **Accent 4 (#009e7a):** green, an accent for highlights and illustrations. The site calls it `--color-green-500`.

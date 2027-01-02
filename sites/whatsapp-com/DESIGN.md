@@ -129,7 +129,7 @@ Measured with StyleGrab on https://www.whatsapp.com/ on December 25, 2026, on a 
 
 - **Background (#fcf5eb):** warm off-white, the page itself, about 68 % of the page.
 - **Inverse (#111b21):** cool near-black, sections that switch to the opposite tone, about 23 % of the page.
-- **Text (#1c1e21):** cool near-black, headlines and running text. The site calls it `--fds-primary-text`.
+- **Text (#1c1e21):** cool near-black, headlines and running text.
 - **Muted (#5e5e5e):** dark gray, secondary text, captions and labels.
 - **Primary (#25d366):** vivid green, the main button and other actions; text on it is #1c1e21.
 

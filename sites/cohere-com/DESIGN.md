@@ -147,7 +147,7 @@ Measured with StyleGrab on https://cohere.com/ on December 25, 2026, on a 1440 p
 
 ## Colors
 
-- **Background (#ffffff):** white, the page itself, about 47 % of the page. The site calls it `--tw-ring-offset-color`.
+- **Background (#ffffff):** white, the page itself, about 47 % of the page.
 - **Surface (#f0eee9):** warm very light gray, panels and cards that sit on the page, about 16 % of the page.
 - **Inverse (#17171c):** cool near-black, sections that switch to the opposite tone, about 12 % of the page.
 - **Text (#17171c):** cool near-black, headlines and running text.

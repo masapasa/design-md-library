@@ -1,0 +1,19 @@
+{
+  "name": "design-md-library",
+  "owner": { "name": "Nubri GmbH", "url": "https://stylegrab.dev/" },
+  "metadata": { "description": "Measure the design system of any public website and build with it", "version": "1.0.0" },
+  "plugins": [
+    {
+      "name": "website-design-system",
+      "source": "./",
+      "description": "Gets the design system of any public website from its address, measured in a real browser: DESIGN.md, CSS variables, Tailwind CSS 4 theme, shadcn/ui variables and design tokens. Then builds your page or app with it.",
+      "version": "1.0.0",
+      "author": { "name": "Nubri GmbH" },
+      "homepage": "https://stylegrab.dev/claude/",
+      "license": "MIT",
+      "keywords": ["design-md", "design-system", "design-tokens", "tailwind", "shadcn"],
+      "strict": false,
+      "skills": ["./skills/website-design-system"]
+    }
+  ]
+}

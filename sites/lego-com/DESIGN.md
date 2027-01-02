@@ -1,7 +1,7 @@
 ---
 version: alpha
 name: "LEGO"
-description: "Design system of lego.com, measured on the page on December 25, 2026"
+description: "Design system of lego.com, measured by stylegrab.dev on December 25, 2026"
 colors:
   background: "#ffffff"
   surface: "#f2f2f2"
@@ -143,7 +143,7 @@ Measured with StyleGrab on https://www.lego.com/en-de on December 25, 2026, on a
 ## Colors
 
 - **Background (#ffffff):** white, the page itself, about 50 % of the page. The site calls it `--st-color-white`.
-- **Surface (#f2f2f2):** very light gray, panels and cards that sit on the page, about 4 % of the page. The site calls it `--ds-color-layer-secondary-hovered`.
+- **Surface (#f2f2f2):** very light gray, panels and cards that sit on the page, about 4 % of the page. The site calls it `--ds-color-action-secondary-enabled`.
 - **Inverse (#141414):** near-black, sections that switch to the opposite tone, about 28 % of the page. The site calls it `--ds-color-core-off-black`.
 - **Text (#141414):** near-black, headlines and running text. The site calls it `--ds-color-text-default`.
 - **Muted (#636363):** dark gray, secondary text, captions and labels. The site calls it `--ds-color-text-subdued`.

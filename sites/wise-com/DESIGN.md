@@ -167,8 +167,8 @@ Measured with StyleGrab on https://wise.com/ on December 25, 2026, on a 1440 px 
 
 - **Background (#ffffff):** white, the page itself, about 55 % of the page. The site calls it `--color-white`.
 - **Surface (#f1f1ee):** warm very light gray, panels and cards that sit on the page, about 24 % of the page.
-- **Inverse (#163300):** deep lime green, sections that switch to the opposite tone, about 3 % of the page. The site calls it `--color-content-link`.
-- **Text (#163300):** deep lime green, headlines and running text. The site calls it `--color-content-link`.
+- **Inverse (#163300):** deep lime green, sections that switch to the opposite tone, about 3 % of the page. The site calls it `--color-forest-green`.
+- **Text (#163300):** deep lime green, headlines and running text. The site calls it `--color-forest-green`.
 - **Muted (#454745):** cool dark gray, secondary text, captions and labels. The site calls it `--color-content-secondary`.
 - **Border (#e2e2e2):** very light gray, hairlines between areas.
 - **Primary (#163300):** deep lime green, the main button and other actions; text on it is #9fe870. The site calls it `--color-interactive-primary`.

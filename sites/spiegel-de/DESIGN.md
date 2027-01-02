@@ -18,48 +18,48 @@ colors:
     on-primary: "#e64415"
 typography:
   display:
-    fontFamily: DER SPIEGEL Slab Cd UI
+    fontFamily: Spiegel Slab Cd UI
     fontSize: 36px
     fontWeight: 800
     lineHeight: 1.08
   h2:
-    fontFamily: DER SPIEGEL Slab Cd UI
+    fontFamily: Spiegel Slab Cd UI
     fontSize: 32px
     fontWeight: 700
     lineHeight: 1.08
   h3:
-    fontFamily: DER SPIEGEL Sans UI
+    fontFamily: Spiegel Sans UI
     fontSize: 20px
     fontWeight: 700
     lineHeight: 1.26
   body:
-    fontFamily: DER SPIEGEL Sans UI
+    fontFamily: Spiegel Sans UI
     fontSize: 16px
     fontWeight: 400
     lineHeight: 1.38
   small:
-    fontFamily: DER SPIEGEL Sans UI
+    fontFamily: Spiegel Sans UI
     fontSize: 14px
     fontWeight: 400
     lineHeight: 1.26
   nav:
-    fontFamily: DER SPIEGEL Sans UI
+    fontFamily: Spiegel Sans UI
     fontSize: 16px
     fontWeight: 700
     lineHeight: 1.26
   button:
-    fontFamily: DER SPIEGEL Sans UI
+    fontFamily: Spiegel Sans UI
     fontSize: 14px
     fontWeight: 700
     lineHeight: 1.29
   phone:
     display:
-      fontFamily: DER SPIEGEL Slab Cd UI
+      fontFamily: Spiegel Slab Cd UI
       fontSize: 28px
       fontWeight: 800
       lineHeight: 1.08
     h2:
-      fontFamily: DER SPIEGEL Slab Cd UI
+      fontFamily: Spiegel Slab Cd UI
       fontSize: 24px
       fontWeight: 700
       lineHeight: 1.08
@@ -119,14 +119,14 @@ components:
 
 ## Overview
 
-DER SPIEGEL has a light interface: black (#000000) text on very light gray (#f1efed), with vivid red-orange (#e64415) for actions. Headlines are set in DER SPIEGEL Slab Cd UI, running text in DER SPIEGEL Sans UI. There is a dark theme too, which follows the visitor's system setting.
+DER SPIEGEL has a light interface: black (#000000) text on very light gray (#f1efed), with vivid red-orange (#e64415) for actions. Headlines are set in Spiegel Slab Cd UI, running text in Spiegel Sans UI. There is a dark theme too, which follows the visitor's system setting.
 
 Measured with StyleGrab on https://www.spiegel.de/ on December 25, 2026, on a 1440 px wide screen. Every value was read from the visible page.
 
 ## Colors
 
 - **Background (#f1efed):** very light gray, the page itself, about 39 % of the page.
-- **Surface (#ffffff):** white, panels and cards that sit on the page, about 58 % of the page. The site calls it `--richtext-inverted-text-color`.
+- **Surface (#ffffff):** white, panels and cards that sit on the page, about 58 % of the page.
 - **Text (#000000):** black, headlines and running text. The site calls it `--ml-elf-color-dark`.
 - **Muted (#5c5a58):** warm dark gray, secondary text, captions and labels.
 - **Border (#dddbd9):** light gray, hairlines between areas. The site calls it `--border-color-separator-secondary`.
@@ -143,19 +143,19 @@ Largest gradient on the page: `linear-gradient(to top, rgb(0, 0, 0), rgba(0, 0, 
 
 ## Typography
 
-- **DER SPIEGEL Sans UI** for headings, body text and navigation, weights 400, 700 and 800. Check its license before you use it.
-- **DER SPIEGEL Slab Cd UI** for headings, weights 700 and 800. Check its license before you use it.
-- **DER SPIEGEL Serif UI** for small parts of the page, weight 700. Check its license before you use it.
+- **Spiegel Sans UI** for headings, body text and navigation, weights 400, 700 and 800. Check its license before you use it.
+- **Spiegel Slab Cd UI** for headings, weights 700 and 800. Check its license before you use it.
+- **Spiegel Serif UI** for small parts of the page, weight 700. Check its license before you use it.
 
 | Style | Font | Size | Weight | Line height | Letter spacing | On phones |
 |---|---|---|---|---|---|---|
-| Main headline | DER SPIEGEL Slab Cd UI | 36px | 800 | 1.08 | 0 | 28px |
-| Section headline | DER SPIEGEL Slab Cd UI | 32px | 700 | 1.08 | 0 | 24px |
-| Card headline | DER SPIEGEL Sans UI | 20px | 700 | 1.26 | 0 | same |
-| Running text | DER SPIEGEL Sans UI | 16px | 400 | 1.38 | 0 | same |
-| Small text | DER SPIEGEL Sans UI | 14px | 400 | 1.26 | 0 | same |
-| Navigation | DER SPIEGEL Sans UI | 16px | 700 | 1.26 | 0 | same |
-| Buttons | DER SPIEGEL Sans UI | 14px | 700 | 1.29 | 0 | same |
+| Main headline | Spiegel Slab Cd UI | 36px | 800 | 1.08 | 0 | 28px |
+| Section headline | Spiegel Slab Cd UI | 32px | 700 | 1.08 | 0 | 24px |
+| Card headline | Spiegel Sans UI | 20px | 700 | 1.26 | 0 | same |
+| Running text | Spiegel Sans UI | 16px | 400 | 1.38 | 0 | same |
+| Small text | Spiegel Sans UI | 14px | 400 | 1.26 | 0 | same |
+| Navigation | Spiegel Sans UI | 16px | 700 | 1.26 | 0 | same |
+| Buttons | Spiegel Sans UI | 14px | 700 | 1.29 | 0 | same |
 
 ## Layout
 

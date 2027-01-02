@@ -132,13 +132,13 @@ Measured with StyleGrab on https://www.framer.com/ on December 25, 2026, on a 14
 
 ## Colors
 
-- **Background (#000000):** black, the page itself, about 70 % of the page. The site calls it `--token-08cb9138-e90e-4825-9f55-0aaa0c506cd8`.
-- **Text (#ffffff):** white, headlines and running text. The site calls it `--token-04559ace-7e44-4c4d-840f-2a7fa788cfc1`.
-- **Muted (#999999):** gray, secondary text, captions and labels. The site calls it `--token-0bbc462f-c085-4179-9156-b00e91445d4f`.
+- **Background (#000000):** black, the page itself, about 70 % of the page.
+- **Text (#ffffff):** white, headlines and running text.
+- **Muted (#999999):** gray, secondary text, captions and labels.
 - **Border (#0f0f0f):** near-black, hairlines between areas.
-- **Primary (#ffffff):** white, the main button and other actions; text on it is #000000. The site calls it `--token-04559ace-7e44-4c4d-840f-2a7fa788cfc1`.
+- **Primary (#ffffff):** white, the main button and other actions; text on it is #000000.
 - **Accent 1 (#d67a5c):** red-orange, an accent for highlights and illustrations.
-- **Accent 2 (#0099ff):** vivid blue, an accent for highlights and illustrations. The site calls it `--token-154bc5ce-1968-4967-b0aa-4c77d33ca01f`.
+- **Accent 2 (#0099ff):** vivid blue, an accent for highlights and illustrations.
 - **Accent 3 (#00bb88):** green, an accent for highlights and illustrations.
 
 Largest gradient on the page: `linear-gradient(90deg, rgba(0, 0, 0, 0) 0%, rgb(0, 0, 0) 96.7656%)`.

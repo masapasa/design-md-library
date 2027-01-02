@@ -143,7 +143,7 @@ Measured with StyleGrab on https://www.mongodb.com/ on December 25, 2026, on a 1
 ## Colors
 
 - **Background (#fdfeec):** cool off-white, the page itself, about 40 % of the page. The site calls it `--color-black-10`.
-- **Surface (#f3f5e6):** cool very light gray, panels and cards that sit on the page, about 6 % of the page. The site calls it `--color-card-border`.
+- **Surface (#f3f5e6):** cool very light gray, panels and cards that sit on the page, about 6 % of the page. The site calls it `--color-background-surface-mist`.
 - **Inverse (#001e2b):** navy, sections that switch to the opposite tone, about 30 % of the page. The site calls it `--color-background-shape-primary`.
 - **Text (#061621):** cool near-black, headlines and running text. The site calls it `--mdb-br-ink`.
 - **Muted (#3d4f58):** cool dark gray, secondary text, captions and labels.

@@ -157,13 +157,13 @@ Measured with StyleGrab on https://mistral.ai/ on December 25, 2026, on a 1440 p
 
 - **Background (#fbfbf8):** warm off-white, the page itself, about 73 % of the page. The site calls it `--color-surface-brand-primary`.
 - **Surface (#f5f4ef):** warm very light gray, panels and cards that sit on the page, about 8 % of the page. The site calls it `--color-surface-brand-secondary`.
-- **Inverse (#151524):** cool near-black, sections that switch to the opposite tone, about 11 % of the page. The site calls it `--color-chart-black`.
+- **Inverse (#151524):** cool near-black, sections that switch to the opposite tone, about 11 % of the page. The site calls it `--color-black-strong`.
 - **Text (#18181b):** cool near-black, headlines and running text. The site calls it `--color-text-primary`.
 - **Muted (#71717b):** cool gray, secondary text, captions and labels. The site calls it `--color-text-muted`.
 - **Border (#e4e3de):** warm very light gray, hairlines between areas. The site calls it `--color-border-primary`.
 - **Primary (#09090b):** cool near-black, the main button and other actions; text on it is #ffffff. The site calls it `--color-action-primary`.
 - **Accent 1 (#c4001d):** vivid red, an accent for highlights and illustrations. The site calls it `--color-red-contrast`.
-- **Accent 2 (#ff8204):** vivid orange, an accent for highlights and illustrations. The site calls it `--color-chart-brand-2`.
+- **Accent 2 (#ff8204):** vivid orange, an accent for highlights and illustrations. The site calls it `--color-orange-medium`.
 - **Accent 3 (#ff5229):** vivid red-orange, an accent for highlights and illustrations. The site calls it `--color-orange-500`.
 - **Accent 4 (#ffaf01):** vivid amber, an accent for highlights and illustrations. The site calls it `--color-yellow-500`.
 

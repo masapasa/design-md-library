@@ -103,10 +103,10 @@ Measured with StyleGrab on https://www.theguardian.com/us on December 25, 2026, 
 
 - **Background (#ffffff):** white, the page itself, about 77 % of the page. The site calls it `--stuck-background`.
 - **Surface (#f6f6f6):** off-white, panels and cards that sit on the page, about 19 % of the page. The site calls it `--card-media-background`.
-- **Text (#121212):** near-black, headlines and running text. The site calls it `--tabs--text`.
+- **Text (#121212):** near-black, headlines and running text. The site calls it `--follow-text`.
 - **Muted (#707070):** dark gray, secondary text, captions and labels. The site calls it `--caption-text`.
 - **Border (#bababa):** light gray, hairlines between areas. The site calls it `--card-border-top`.
-- **Primary (#ffe500):** vivid yellow, the main button and other actions; text on it is #052962. The site calls it `--apps-epic-border`.
+- **Primary (#ffe500):** vivid yellow, the main button and other actions; text on it is #052962.
 - **Accent 1 (#052962):** navy, an accent for highlights and illustrations. The site calls it `--storylines-titles`.
 - **Accent 2 (#c74600):** vivid red-orange, an accent for highlights and illustrations. The site calls it `--article-section-title-opinion`.
 - **Accent 3 (#0077b6):** blue, an accent for highlights and illustrations. The site calls it `--cricket-scorecard-first-team-color`.

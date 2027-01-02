@@ -167,8 +167,8 @@ Measured with StyleGrab on https://evernote.com/ on December 25, 2026, on a 1440
 - **Surface (#f4eee5):** warm very light gray, panels and cards that sit on the page, about 36 % of the page. The site calls it `--color-bg-secondary`.
 - **Text (#141414):** near-black, headlines and running text. The site calls it `--color-text-primary`.
 - **Muted (#4e4d4c):** dark gray, secondary text, captions and labels. The site calls it `--color-text-tertiary`.
-- **Border (#a1a1a1):** gray, hairlines between areas. The site calls it `--color-stroke-buttons`.
-- **Primary (#141414):** near-black, the main button and other actions; text on it is #ffffff. The site calls it `--color-text-primary`.
+- **Border (#a1a1a1):** gray, hairlines between areas.
+- **Primary (#141414):** near-black, the main button and other actions; text on it is #ffffff.
 - **Link (#000000):** black, links in running text.
 - **Accent 1 (#94e130):** vivid lime green, an accent for highlights and illustrations.
 

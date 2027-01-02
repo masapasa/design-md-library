@@ -1,7 +1,7 @@
 ---
 version: alpha
 name: "Wix"
-description: "Design system of Wix, measured by stylegrab.dev on December 25, 2026"
+description: "Design system of wix.com, measured by stylegrab.dev on December 25, 2026"
 colors:
   background: "#ffffff"
   text: "#000000"
@@ -105,14 +105,14 @@ components:
 
 Wix has a light interface: black (#000000) text on white (#ffffff). Actions are black (#000000), so color comes from pictures and small accents. Headlines are set in Wix Madefor Display, running text in Wix Madefor Text.
 
-Measured with StyleGrab on https://www.Wix/ on December 25, 2026, on a 1440 px wide screen. Every value was read from the visible page.
+Measured with StyleGrab on https://www.wix.com/ on December 25, 2026, on a 1440 px wide screen. Every value was read from the visible page.
 
 ## Colors
 
 - **Background (#ffffff):** white, the page itself, about 94 % of the page. The site calls it `--wst-color-fill-base-1`.
 - **Text (#000000):** black, headlines and running text. The site calls it `--wst-color-text-primary`.
 - **Border (#eaeaea):** very light gray, hairlines between areas.
-- **Primary (#000000):** black, the main button and other actions; text on it is #ffffff. The site calls it `--wst-color-text-primary`.
+- **Primary (#000000):** black, the main button and other actions; text on it is #ffffff. The site calls it `--wst-color-title`.
 - **Accent 1 (#9feaff):** pale cyan, an accent for highlights and illustrations. The site calls it `--c2-color`.
 - **Accent 2 (#1e56c3):** vivid blue, an accent for highlights and illustrations.
 

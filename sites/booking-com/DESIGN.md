@@ -127,11 +127,11 @@ Measured with StyleGrab on https://www.booking.com/ on December 25, 2026, on a 1
 - **Surface (#f5f5f5):** off-white, panels and cards that sit on the page, about 13 % of the page. The site calls it `--bui_color_background_alt`.
 - **Inverse (#003b95):** deep blue, sections that switch to the opposite tone, about 9 % of the page. The site calls it `--bui_color_brand_primary_background`.
 - **Text (#1a1a1a):** near-black, headlines and running text. The site calls it `--bui_color_black`.
-- **Muted (#595959):** dark gray, secondary text, captions and labels. The site calls it `--bui_color_background`.
+- **Muted (#595959):** dark gray, secondary text, captions and labels. The site calls it `--bui_color_foreground_alt`.
 - **Border (#e7e7e7):** very light gray, hairlines between areas. The site calls it `--bui_color_border_alt`.
-- **Primary (#006ce4):** vivid blue, the main button and other actions; text on it is #ffffff. The site calls it `--bui_color_action_border`.
+- **Primary (#006ce4):** vivid blue, the main button and other actions; text on it is #ffffff. The site calls it `--bui_color_cta_background`.
 - **Accent 1 (#003b95):** deep blue, an accent for highlights and illustrations. The site calls it `--bui_color_brand_primary_background`.
-- **Accent 2 (#ffb700):** vivid amber, an accent for highlights and illustrations. The site calls it `--bui_color_accent_border`.
+- **Accent 2 (#ffb700):** vivid amber, an accent for highlights and illustrations. The site calls it `--bui_color_accent_background`.
 
 Largest gradient on the page: `linear-gradient(0deg, rgba(0, 0, 0, 0.44) 0%, rgba(0, 0, 0, 0.51) 13.81%, rgba(0, 0, 0, 0.58) 28.27%, rgba(0, 0, 0, 0.65) 42.12%, rgba(0, 0, 0, 0.7) 56.28%, rgba(0, 0, 0, 0.74) 70.13%, rgba(0, 0, 0, 0.77) 84.88%, rgba(0, 0, 0, 0.78) 100%)`.
 
@@ -172,7 +172,7 @@ Shadows in use, strongest first:
 ## Components
 
 - **Main button:** background #006ce4, text #ffffff, 4px radius, 50px high, border 1px solid #006ce4, 20px weight 500; the page shows it on #ffb700.
-- **Second button:** background #ffffff, text #006ce4, 4px radius, 36px high, 14px weight 500; the page shows it on #003b95.
+- **Second button:** background #ffffff, text #006ce4, 4px radius, 36px high, 14px weight 500; the page shows it on #003b95; on the page's own background (#ffffff) it would not show, so turn it around there (background #006ce4, text #ffffff).
 - **Card:** background #ffffff, 8px radius, shadow `0 2px 8px rgba(26, 26, 26, 0.16)`, 8px padding.
 - **Navigation bar:** 124px high, background #003b95.
 

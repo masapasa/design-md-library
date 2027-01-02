@@ -145,7 +145,7 @@ Measured with StyleGrab on https://www.typeform.com/ on December 25, 2026, on a 
 - **Inverse (#2a222b):** cool near-black, sections that switch to the opposite tone, about 58 % of the page. The site calls it `--tag--bg-colour-1`.
 - **Text (#2a222b):** cool near-black, headlines and running text. The site calls it `--tokens--tag--tag-text-idle`.
 - **Primary (#2a222b):** cool near-black, the main button and other actions; text on it is #faf9fb. The site calls it `--tokens--button--tertiary-idle`.
-- **Accent 1 (#a25fba):** magenta, an accent for highlights and illustrations. The site calls it `--tokens--button--tertiary-hover`.
+- **Accent 1 (#a25fba):** magenta, an accent for highlights and illustrations. The site calls it `--_colour-primitives---primitives--purple--600`.
 
 ### Dark theme
 

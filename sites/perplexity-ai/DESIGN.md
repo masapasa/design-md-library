@@ -1,7 +1,7 @@
 ---
 version: alpha
 name: "Perplexity"
-description: "Design system of perplexity.ai, measured on the page on December 25, 2026"
+description: "Design system of perplexity.ai, measured by stylegrab.dev on December 25, 2026"
 colors:
   background: "#fbfbfb"
   surface: "#efefef"

@@ -1,7 +1,7 @@
 ---
 version: alpha
 name: "Gusto"
-description: "Design system of gusto.com, measured on the page on December 25, 2026"
+description: "Design system of gusto.com, measured by stylegrab.dev on December 25, 2026"
 colors:
   background: "#fdfdfb"
   surface: "#f7f5f2"
@@ -138,8 +138,8 @@ Measured with StyleGrab on https://gusto.com/ on December 25, 2026, on a 1440 px
 - **Background (#fdfdfb):** off-white, the page itself, about 78 % of the page.
 - **Surface (#f7f5f2):** warm off-white, panels and cards that sit on the page, about 1 % of the page.
 - **Inverse (#03393d):** deep cyan, sections that switch to the opposite tone, about 14 % of the page.
-- **Text (#1c1b1a):** near-black, headlines and running text. The site calls it `--gwb-button-tertiary-color-text-default`.
-- **Muted (#6f6965):** warm dark gray, secondary text, captions and labels. The site calls it `--gwb-color-neutral-tertiary-icon-default`.
+- **Text (#1c1b1a):** near-black, headlines and running text. The site calls it `--gwb-color-neutral-primary-text-default`.
+- **Muted (#6f6965):** warm dark gray, secondary text, captions and labels. The site calls it `--gwb-color-neutral-tertiary-text-default`.
 - **Border (#d1cecc):** warm light gray, hairlines between areas. The site calls it `--gwb-data-viz-neutral-primary-color-border-default`.
 - **Primary (#0f6469):** muted cyan, the main button and other actions; text on it is #ffffff.
 - **Accent 1 (#84dbc5):** teal, an accent for highlights and illustrations. The site calls it `--gwb-color-brand-400`.
@@ -191,7 +191,7 @@ Links and buttons change state in `200ms ease`. Honour `prefers-reduced-motion`.
 ## Components
 
 - **Main button:** background #0f6469, text #ffffff, 12px radius, 56px high, 16px weight 500.
-- **Second button:** background #ffffff, text #03393d, 12px radius, 42px high, 16px weight 500; the page shows it on a picture.
+- **Second button:** background #ffffff, text #03393d, 12px radius, 42px high, 16px weight 500; the page shows it on a picture; on the page's own background (#fdfdfb) it would not show, so turn it around there (background #03393d, text #fdfdfb).
 - **Card:** background #00535c, 16px radius, 24px padding.
 - **Navigation bar:** 88px high, background #ffffff, stays at the top while scrolling.
 

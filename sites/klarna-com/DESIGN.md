@@ -139,7 +139,7 @@ Measured with StyleGrab on https://www.klarna.com/us/ on December 25, 2026, on a
 
 ## Colors
 
-- **Background (#ffffff):** white, the page itself, about 96 % of the page. The site calls it `--colors-bg-page`.
+- **Background (#ffffff):** white, the page itself, about 96 % of the page. The site calls it `--backgroundPage`.
 - **Surface (#f3f3f5):** very light gray, panels and cards that sit on the page, about 3 % of the page. The site calls it `--colors-bg-subtle`.
 - **Text (#282636):** cool near-black, headlines and running text. The site calls it `--colors-text-body`.
 - **Heading (#0b051d):** deep violet, headlines. The site calls it `--textCta`.

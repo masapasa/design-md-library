@@ -121,7 +121,7 @@ Measured with StyleGrab on https://squareup.com/us/en on December 25, 2026, on a
 - **Text (#000000):** black, headlines and running text. The site calls it `--color-text`.
 - **Muted (#707070):** dark gray, secondary text, captions and labels. The site calls it `--color-text-muted`.
 - **Border (#cccccc):** light gray, hairlines between areas. The site calls it `--border-color`.
-- **Primary (#006aff):** vivid blue, the strongest color of the brand on this page; text on it is #ffffff. The site calls it `--onetrust-primary-button-bg-color`.
+- **Primary (#006aff):** vivid blue, the strongest color of the brand on this page; text on it is #ffffff.
 
 Largest gradient on the page: `linear-gradient(rgb(255, 255, 255) 0%, rgb(255, 255, 255) 50%, rgb(0, 0, 0) 50%, rgba(0, 0, 0, 0))`.
 

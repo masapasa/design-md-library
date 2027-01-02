@@ -166,7 +166,7 @@ Measured with StyleGrab on https://fly.io/ on December 25, 2026, on a 1440 px wi
 - **Muted (#564c73):** muted violet, secondary text, captions and labels. The site calls it `--color-fg-muted`.
 - **Border (#e7e6f4):** cool very light gray, hairlines between areas. The site calls it `--color-line`.
 - **Primary (#f86d60):** vivid red, the main button and other actions; text on it is #ffffff.
-- **Link (#6d28d9):** vivid violet, links in running text. The site calls it `--color-accent-strong`.
+- **Link (#6d28d9):** vivid violet, links in running text. The site calls it `--color-fg-accent`.
 - **Accent 1 (#5b21b6):** vivid violet, an accent for highlights and illustrations. The site calls it `--color-violet-800`.
 - **Accent 2 (#6ee7b7):** green, an accent for highlights and illustrations. The site calls it `--color-emerald-300`.
 

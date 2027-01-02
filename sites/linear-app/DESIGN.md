@@ -159,7 +159,7 @@ Measured with StyleGrab on https://linear.app/ on December 25, 2026, on a 1440 p
 - **Muted (#8a8f98):** cool gray, secondary text, captions and labels. The site calls it `--color-fg-tertiary`.
 - **Border (#1c1d1e):** near-black, hairlines between areas.
 - **Primary (#e5e5e6):** very light gray, the main button and other actions; text on it is #08090a. The site calls it `--color-button-invert-bg`.
-- **Link (#828fff):** indigo, links in running text. The site calls it `--color-accent-hover`.
+- **Link (#828fff):** indigo, links in running text. The site calls it `--color-link-primary`.
 - **Accent 1 (#e4f222):** vivid yellow, an accent for highlights and illustrations.
 - **Accent 2 (#00b8cc):** cyan, an accent for highlights and illustrations. The site calls it `--color-teal`.
 

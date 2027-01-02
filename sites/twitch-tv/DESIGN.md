@@ -123,12 +123,12 @@ Measured with StyleGrab on https://www.twitch.tv/ on December 25, 2026, on a 144
 
 - **Background (#f7f7f8):** off-white, the page itself, about 64 % of the page. The site calls it `--color-background-body`.
 - **Surface (#ededef):** very light gray, panels and cards that sit on the page, about 19 % of the page.
-- **Inverse (#451093):** deep violet, sections that switch to the opposite tone, about 11 % of the page. The site calls it `--color-background-accent-alt`.
+- **Inverse (#451093):** deep violet, sections that switch to the opposite tone, about 11 % of the page. The site calls it `--color-twitch-purple-6`.
 - **Text (#0e0e10):** cool near-black, headlines and running text. The site calls it `--color-text-alt`.
-- **Heading (#5c16c5):** vivid violet, headlines. The site calls it `--color-text-link`.
+- **Heading (#5c16c5):** vivid violet, headlines. The site calls it `--color-text-brand`.
 - **Muted (#3b3b44):** cool near-black, secondary text, captions and labels. The site calls it `--color-text-alt-2`.
 - **Primary (#9147ff):** vivid violet, the main button and other actions; text on it is #ffffff. The site calls it `--color-accent`.
-- **Link (#5c16c5):** vivid violet, links in running text. The site calls it `--color-background-accent`.
+- **Link (#5c16c5):** vivid violet, links in running text. The site calls it `--color-text-link`.
 - **Accent 1 (#451093):** deep violet, an accent for highlights and illustrations. The site calls it `--color-twitch-purple-6`.
 - **Accent 2 (#eb0400):** vivid red, an accent for highlights and illustrations. The site calls it `--color-error`.
 

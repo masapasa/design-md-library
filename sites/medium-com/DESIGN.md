@@ -1,7 +1,7 @@
 ---
 version: alpha
 name: "Medium"
-description: "Design system of medium.com, measured on the page on December 25, 2026"
+description: "Design system of medium.com, measured by stylegrab.dev on December 25, 2026"
 colors:
   background: "#f7f4ed"
   text: "#242424"
@@ -108,7 +108,7 @@ Measured with StyleGrab on https://medium.com/ on December 25, 2026, on a 1440 p
 
 - **Background (#f7f4ed):** warm very light gray, the page itself, about 99 % of the page.
 - **Text (#242424):** near-black, headlines and running text.
-- **Heading (#000000):** black, headlines. The site calls it `--k-modal-header-title-color`.
+- **Heading (#000000):** black, headlines.
 - **Muted (#6b6b6b):** dark gray, secondary text, captions and labels.
 - **Primary (#191919):** near-black, the main button and other actions; text on it is #ffffff.
 

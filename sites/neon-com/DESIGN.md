@@ -138,7 +138,7 @@ Measured with StyleGrab on https://neon.com/ on December 25, 2026, on a 1440 px 
 
 ## Colors
 
-- **Background (#000000):** black, the page itself, about 56 % of the page. The site calls it `--error-tooltip-bg`.
+- **Background (#000000):** black, the page itself, about 56 % of the page.
 - **Inverse (#e4f1eb):** cool very light gray, sections that switch to the opposite tone, about 12 % of the page.
 - **Text (#ffffff):** white, headlines and running text. The site calls it `--shiki-token-embed`.
 - **Muted (#797d86):** cool gray, secondary text, captions and labels. The site calls it `--shiki-token-comment`.

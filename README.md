@@ -10,6 +10,33 @@ Put one into your project and tell Claude Code, Cursor, Codex or another coding 
 curl -O https://raw.githubusercontent.com/masapasa/design-md-library/main/sites/linear-app/DESIGN.md
 ```
 
+## Any other website: the skill for coding agents
+
+```sh
+npx skills add masapasa/design-md-library
+```
+
+Then ask your agent: “Make this app match https://example.com.” The skill [website-design-system](skills/website-design-system/SKILL.md) opens the page in a real browser on StyleGrab’s side, writes the same five files into your project and builds with them: roles instead of loose numbers, light and dark, a free font in place of a commercial one. At the end it tells you what it took over and what it had to work out itself.
+
+It works in Claude Code, Codex, Cursor and every other agent that reads `SKILL.md`. You need Node.js 18, but no account, no key and no browser download: five new pages a day are free, with a free account 50 a month. Only the address of the page is sent. In Claude Code you can also install it as a plugin:
+
+```
+/plugin marketplace add masapasa/design-md-library
+/plugin install website-design-system@design-md-library
+```
+
+We asked Claude Code for the same pricing page in the style of three websites, once with the skill and once without, and measured the results in a browser on January 2, 2027:
+
+| | The website | With the skill | Without |
+|---|---|---|---|
+| getkirby.com, headline | 48 px, weight 400 | 48 px, weight 400 | 64 px, weight 600 |
+| getkirby.com, button | black, 39 px high, corners 4 px, monospace 14 px | the same | black, 48 px high, corners 3 px, sans-serif 16 px |
+| plausible.io, headline | system font, 48 px, #161e2e | the same | Inter, 56 px, #111827 |
+| plausible.io, main button | #5850ec, 58 px high, text 18 px | the same | #4f46e5, 42 px high, text 15 px |
+| zed.dev | page #101115, serif headline | close | just as close, because the agent had read the style sheet itself |
+
+That is one run each, so take it as an example, not as a statistic.
+
 ## What is in a file
 
 - Colors by role (page, panels, text, main button, links, accents), under the site’s own variable names where it has them

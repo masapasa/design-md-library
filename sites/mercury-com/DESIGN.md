@@ -148,8 +148,8 @@ Measured with StyleGrab on https://mercury.com/ on December 25, 2026, on a 1440 
 - **Text (#272735):** cool near-black, headlines and running text. The site calls it `--text-default`.
 - **Muted (#535461):** cool dark gray, secondary text, captions and labels. The site calls it `--text-subdued`.
 - **Border (#e0e1ec):** cool very light gray, hairlines between areas.
-- **Primary (#5266eb):** vivid indigo, the main button and other actions; text on it is #ffffff. The site calls it `--icon-primary`.
-- **Link (#272735):** cool near-black, links in running text. The site calls it `--icon-default`.
+- **Primary (#5266eb):** vivid indigo, the main button and other actions; text on it is #ffffff. The site calls it `--surface-primary`.
+- **Link (#272735):** cool near-black, links in running text.
 
 Largest gradient on the page: `linear-gradient(rgba(0, 0, 0, 0) 524.62px, rgb(23, 23, 33) 764.62px), radial-gradient(2070px at 50% 2514.62px, rgb(31, 29, 45) 2064px, rgba(0, 0, 0, 0) 2080px), radial-gradient(48% 42% at 50% 444.62px, rgb(85, 78, 123) 0%, rgba(0, 0, 0, 0) 100%), linear-gradient(rgb(24, 22, 35) 0%, rgb(24, 22, 35) 100%)`.
 

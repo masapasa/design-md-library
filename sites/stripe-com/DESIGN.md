@@ -159,8 +159,8 @@ Measured with StyleGrab on https://stripe.com/ on December 25, 2026, on a 1440 p
 - **Text (#061b31):** navy, headlines and running text. The site calls it `--hds-color-text-solid`.
 - **Muted (#50617a):** muted blue, secondary text, captions and labels. The site calls it `--hds-color-text-soft`.
 - **Border (#e5edf5):** cool very light gray, hairlines between areas. The site calls it `--hds-canary-ui-mini-stroke`.
-- **Primary (#533afd):** vivid indigo, the main button and other actions; text on it is #ffffff. The site calls it `--hds-color-button-ui-icon`.
-- **Link (#061b31):** navy, links in running text. The site calls it `--hds-color-util-black`.
+- **Primary (#533afd):** vivid indigo, the main button and other actions; text on it is #ffffff. The site calls it `--hds-color-core-brand-600`.
+- **Link (#061b31):** navy, links in running text. The site calls it `--hds-color-text-solid`.
 - **Accent 1 (#81b81a):** vivid lime green, an accent for highlights and illustrations.
 - **Accent 2 (#8087ff):** vivid indigo, an accent for highlights and illustrations.
 - **Accent 3 (#ff6118):** vivid red-orange, an accent for highlights and illustrations. The site calls it `--hds-color-core-orange-350`.

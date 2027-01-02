@@ -163,7 +163,7 @@ Measured with StyleGrab on https://www.docker.com/ on December 25, 2026, on a 14
 - **Muted (#3f4348):** cool dark gray, secondary text, captions and labels. The site calls it `--copyColor`.
 - **Border (#eceae7):** warm very light gray, hairlines between areas.
 - **Primary (#475bff):** vivid indigo, the main button and other actions; text on it is #ffffff. The site calls it `--color-primary`.
-- **Accent 1 (#6172ff):** vivid indigo, an accent for highlights and illustrations. The site calls it `--iconColor`.
+- **Accent 1 (#6172ff):** vivid indigo, an accent for highlights and illustrations. The site calls it `--color-check`.
 
 ### Dark theme
 

@@ -100,10 +100,10 @@ Measured with StyleGrab on https://www.gov.uk/ on December 25, 2026, on a 1440 p
 
 - **Background (#ffffff):** white, the page itself, about 73 % of the page. The site calls it `--background-color`.
 - **Surface (#f4f8fb):** cool off-white, panels and cards that sit on the page, about 18 % of the page. The site calls it `--govuk-surface-background-colour`.
-- **Inverse (#1d70b8):** blue, sections that switch to the opposite tone, about 9 % of the page. The site calls it `--content-link-color`.
+- **Inverse (#1d70b8):** blue, sections that switch to the opposite tone, about 9 % of the page. The site calls it `--govuk-brand-colour`.
 - **Text (#0b0c0c):** near-black, headlines and running text. The site calls it `--foreground-color`.
 - **Border (#cecece):** light gray, hairlines between areas. The site calls it `--app-border-color`.
-- **Primary (#1a65a6):** blue, links and other actions; text on it is #ffffff. The site calls it `--govuk-link-colour`.
+- **Primary (#1a65a6):** blue, links and other actions; text on it is #ffffff.
 
 ## Typography
 

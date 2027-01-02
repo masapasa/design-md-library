@@ -152,7 +152,7 @@ Measured with StyleGrab on https://asana.com/ on December 25, 2026, on a 1440 px
 - **Text (#0d0d0d):** near-black, headlines and running text. The site calls it `--text`.
 - **Muted (#3d3d3d):** dark gray, secondary text, captions and labels. The site calls it `--text-medium`.
 - **Border (#e7e7e7):** very light gray, hairlines between areas. The site calls it `--border`.
-- **Primary (#0d0d0d):** near-black, the main button and other actions; text on it is #ffffff. The site calls it `--btn-secondary-icon`.
+- **Primary (#0d0d0d):** near-black, the main button and other actions; text on it is #ffffff. The site calls it `--btn-primary-background`.
 
 ## Typography
 

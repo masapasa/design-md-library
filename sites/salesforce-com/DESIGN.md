@@ -147,16 +147,16 @@ Measured with StyleGrab on https://www.salesforce.com/ on December 25, 2026, on 
 ## Colors
 
 - **Background (#ffffff):** white, the page itself, about 90 % of the page. The site calls it `--sds-g-color-brand-base-1`.
-- **Surface (#eaf5fe):** cool very light gray, panels and cards that sit on the page, about 3 % of the page. The site calls it `--sds-c-button-secondary-color-background-focus`.
+- **Surface (#eaf5fe):** cool very light gray, panels and cards that sit on the page, about 3 % of the page. The site calls it `--pbc-g-cloud-blue-95`.
 - **Inverse (#520170):** deep magenta, sections that switch to the opposite tone, about 6 % of the page.
 - **Text (#023248):** navy, headlines and running text. The site calls it `--pbc-g-cloud-blue-20`.
 - **Primary (#066afe):** vivid blue, the main button and other actions; text on it is #ffffff. The site calls it `--pbc-g-brand-default-color`.
 - **Link (#023248):** navy, links in running text. The site calls it `--pbc-g-cloud-blue-20`.
 - **Accent 1 (#520170):** deep magenta, an accent for highlights and illustrations.
-- **Accent 2 (#001e5b):** navy, an accent for highlights and illustrations. The site calls it `--pbc-accordion-icon-color`.
+- **Accent 2 (#001e5b):** navy, an accent for highlights and illustrations. The site calls it `--pbc-g-link-brandlabel-color`.
 - **Accent 3 (#04e1cb):** teal, an accent for highlights and illustrations. The site calls it `--sds-g-color-palette-teal-80`.
 - **Accent 4 (#730393):** vivid magenta, an accent for highlights and illustrations.
-- **Accent 5 (#022ac0):** deep blue, an accent for highlights and illustrations. The site calls it `--sds-c-button-secondary-color-border`.
+- **Accent 5 (#022ac0):** deep blue, an accent for highlights and illustrations. The site calls it `--q-launcher-background`.
 
 Largest gradient on the page: `linear-gradient(rgb(2, 42, 192) 5%, rgb(6, 106, 254) 29%)`.
 
@@ -203,7 +203,7 @@ Links and buttons change state in `150ms cubic-bezier(0.4, 0, 0.2, 1)`. Honour `
 ## Components
 
 - **Main button:** background #066afe, text #ffffff, fully rounded, 48px high, border 1px solid #2b80fe, 16px weight 400; on hover background #022ac0.
-- **Second button:** background #ffffff, text #023248, fully rounded, 56px high, 16px weight 400; the page shows it on #520170.
+- **Second button:** background #ffffff, text #023248, fully rounded, 56px high, 16px weight 400; the page shows it on #520170; on the page's own background (#ffffff) it would not show, so turn it around there (background #023248, text #ffffff).
 - **Navigation bar:** 96px high, background #ffffff, stays at the top while scrolling.
 
 ## Do's and Don'ts

@@ -104,7 +104,7 @@ Measured with StyleGrab on https://ghost.org/ on December 25, 2026, on a 1440 px
 
 ## Colors
 
-- **Background (#ffffff):** white, the page itself, about 51 % of the page. The site calls it `--tw-ring-offset-color`.
+- **Background (#ffffff):** white, the page itself, about 51 % of the page.
 - **Surface (#e2e8f0):** cool very light gray, panels and cards that sit on the page, about 23 % of the page.
 - **Inverse (#0f172a):** navy, sections that switch to the opposite tone, about 15 % of the page.
 - **Text (#000000):** black, headlines and running text.

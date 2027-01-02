@@ -142,17 +142,17 @@ Measured with StyleGrab on https://www.atlassian.com/ on December 25, 2026, on a
 
 ## Colors
 
-- **Background (#ffffff):** white, the page itself, about 76 % of the page. The site calls it `--ds-background-input`.
+- **Background (#ffffff):** white, the page itself, about 76 % of the page. The site calls it `--ds-surface`.
 - **Surface (#f8f8f8):** off-white, panels and cards that sit on the page, about 7 % of the page. The site calls it `--ds-surface-sunken`.
 - **Text (#292a2e):** cool near-black, headlines and running text. The site calls it `--ds-text`.
 - **Heading (#101214):** cool near-black, headlines. The site calls it `--wac-color-heading`.
-- **Border (#dddee1):** cool very light gray, hairlines between areas. The site calls it `--ds-surface-pressed`.
-- **Primary (#1868db):** vivid blue, the main button and other actions; text on it is #ffffff. The site calls it `--ds-icon-brand`.
-- **Accent 1 (#4c6b1f):** lime green, an accent for highlights and illustrations. The site calls it `--ds-background-accent-lime-bolder-hovered`.
+- **Border (#dddee1):** cool very light gray, hairlines between areas.
+- **Primary (#1868db):** vivid blue, the main button and other actions; text on it is #ffffff. The site calls it `--ds-background-brand-bold`.
+- **Accent 1 (#4c6b1f):** lime green, an accent for highlights and illustrations.
 - **Accent 2 (#c75300):** orange, an accent for highlights and illustrations.
 - **Accent 3 (#d3f1a7):** lime green, an accent for highlights and illustrations. The site calls it `--ds-background-accent-lime-subtler`.
-- **Accent 4 (#1558bc):** vivid blue, an accent for highlights and illustrations. The site calls it `--ds-background-brand-bold-hovered`.
-- **Accent 5 (#803fa5):** purple, an accent for highlights and illustrations. The site calls it `--ds-background-accent-purple-bolder-hovered`.
+- **Accent 4 (#1558bc):** vivid blue, an accent for highlights and illustrations.
+- **Accent 5 (#803fa5):** purple, an accent for highlights and illustrations. The site calls it `--ds-link-visited`.
 
 ## Typography
 

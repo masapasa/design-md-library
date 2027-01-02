@@ -123,7 +123,7 @@ Measured with StyleGrab on https://www.adyen.com/ on December 25, 2026, on a 144
 - **Text (#001222):** navy, headlines and running text. The site calls it `--main-solid`.
 - **Muted (#636f7a):** cool dark gray, secondary text, captions and labels. The site calls it `--color-black-1800`.
 - **Border (#ecedef):** very light gray, hairlines between areas. The site calls it `--color-black-200`.
-- **Primary (#00d16a):** vivid green, the main button and other actions; text on it is #001222. The site calls it `--active-primary`.
+- **Primary (#00d16a):** vivid green, the main button and other actions; text on it is #001222. The site calls it `--color-green`.
 
 Largest gradient on the page: `radial-gradient(oklab(0.175542 -0.0189601 -0.0389445 / 0.7) 0%, rgba(0, 0, 0, 0) 100%)`.
 

@@ -148,7 +148,7 @@ The design is flat: no drop shadows. Areas are separated by hairlines in #e6e8ea
 ## Components
 
 - **Main button:** background #0071f1, text #ffffff, square, 34px high, border 2px solid #0071f1, 16px weight 500; on hover background #0051ad and border 2px solid #0051ad.
-- **Second button:** background #ffffff, text #000000, square, 44px high, border 2px solid #ffffff, 16px weight 500; the page shows it on a picture.
+- **Second button:** background #ffffff, text #000000, square, 44px high, border 2px solid #ffffff, 16px weight 500; the page shows it on a picture; on the page's own background (#ffffff) it would not show, so turn it around there (background #000000, text #ffffff).
 - **Navigation bar:** 80px high, background #ffffff, stays at the top while scrolling, bottom line 1px solid #e6e8ea.
 
 ## Do's and Don'ts

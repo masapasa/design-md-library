@@ -108,6 +108,7 @@ Measured with StyleGrab on https://www.wired.com/ on December 25, 2026, on a 144
 - **Text (#000000):** black, headlines and running text. The site calls it `--color-text-byline`.
 - **Muted (#333333):** near-black, secondary text, captions and labels. The site calls it `--color-text-dek`.
 - **Border (#e5e5e5):** very light gray, hairlines between areas. The site calls it `--color-divider`.
+- **Primary (#000000):** black, the main button and other actions; text on it is #ffffff. The site calls it `--color-logo-accent`.
 
 ## Typography
 
